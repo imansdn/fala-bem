@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<!--
+  LESSON: Palavras em Contexto Turístico
+  NUMBER: 05
+  TOPIC: Vocabulary
+  LEVEL: B1
+  SOURCE: Exercise — identify meaning of highlighted words in tourist context sentences
+  CREATED: 2026-05-21
+  AUTHOR: Claude (Anthropic)
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 05 — Palavras em Contexto</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  :root { --primary:#c0392b; --primary-light:#e74c3c; --accent:#f39c12; --bg:#fdfaf6; --surface:#ffffff; --text:#2c2c2c; --text-muted:#7f8c8d; --success:#27ae60; --error:#e74c3c; --border:#e8e0d5; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
+  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+  .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; } .top-nav a:hover { opacity:1; } .top-nav span { color:white; opacity:0.4; }
+  .hero { background:linear-gradient(135deg,#e67e22,#c0392b); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
+  .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(1.8rem,4vw,3rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
+  .hero h1 em { color:#fff3cd; font-style:italic; }
+  .hero p { opacity:0.8; font-size:1rem; }
+  main { max-width:800px; margin:0 auto; padding:50px 40px; }
+  .section { margin-bottom:48px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+  .word-card { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:28px; margin-bottom:20px; }
+  .word-card .source-sentence { font-size:1.05rem; line-height:1.7; margin-bottom:16px; padding:16px; background:#fef9f0; border-radius:8px; border-left:3px solid var(--accent); }
+  .highlight { color:var(--primary); font-weight:700; font-style:italic; }
+  .word-breakdown { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:10px; margin-bottom:16px; }
+  .word-box { border-radius:8px; padding:12px 14px; }
+  .word-box.root { background:#e8f4f8; }
+  .word-box.meaning { background:#e8f4e8; }
+  .word-box.usage { background:#fff3e0; }
+  .word-box .wb-label { font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; opacity:0.6; margin-bottom:4px; }
+  .word-box .wb-val { font-weight:600; font-size:0.95rem; }
+  .usage-examples { margin-top:10px; }
+  .usage-ex { font-size:0.875rem; padding:8px 12px; background:var(--bg); border-radius:6px; margin-bottom:6px; }
+  .usage-ex .pt { font-weight:600; }
+  .usage-ex .en { color:var(--text-muted); font-style:italic; }
+
+  /* MCQ exercise */
+  .mcq-container { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:32px; }
+  .mcq-q { margin-bottom:28px; padding-bottom:28px; border-bottom:1px solid var(--border); }
+  .mcq-q:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+  .mcq-sentence { font-size:1rem; line-height:1.7; margin-bottom:6px; padding:12px; background:#fef9f0; border-radius:6px; }
+  .mcq-question { font-weight:600; margin-bottom:12px; font-size:0.95rem; color:var(--text-muted); }
+  .mcq-opts { display:flex; flex-direction:column; gap:8px; }
+  .mcq-btn { background:var(--bg); border:1.5px solid var(--border); border-radius:8px; padding:12px 18px; text-align:left; cursor:pointer; font-family:'Open Sans',sans-serif; font-size:0.9rem; transition:all 0.2s; color:var(--text); }
+  .mcq-btn:hover:not(:disabled) { border-color:var(--primary); background:#fef3f2; }
+  .mcq-btn.correct { background:#d4edda; border-color:var(--success); color:#155724; }
+  .mcq-btn.wrong { background:#f8d7da; border-color:var(--error); color:#721c24; }
+  .mcq-feedback { margin-top:10px; font-size:0.875rem; min-height:18px; }
+  .mcq-feedback.ok { color:var(--success); font-weight:600; }
+  .mcq-feedback.no { color:var(--error); }
+  .final-score { background:var(--bg); border-radius:8px; padding:20px; text-align:center; margin-top:16px; display:none; }
+  .final-score .big { font-family:'Nunito',sans-serif; font-size:3rem; font-weight:900; color:var(--primary); }
+
+  .back-btn { display:inline-flex; align-items:center; gap:6px; background:var(--primary); color:white; text-decoration:none; padding:10px 20px; border-radius:8px; font-size:0.875rem; font-weight:600; margin-top:20px; transition:background 0.2s; }
+  .back-btn:hover { background:var(--primary-light); }
+  footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="top-nav"><a href="index.html">← Índice</a><span>/</span><a href="#">Lição 05</a></div>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="lesson-badge">📖 Lição 05 · Vocabulário · B1</div>
+    <h1>Palavras em<br><em>Contexto Turístico</em></h1>
+    <p>Aprender o significado de palavras difíceis a partir do contexto da frase</p>
+  </div>
+</div>
+<main>
+  <div class="section">
+    <div class="section-label">Análise de Vocabulário</div>
+
+    <div class="word-card">
+      <div class="source-sentence">"O World Travel Awards <span class="highlight">consagrou</span> a Madeira como o melhor destino insular."</div>
+      <div class="word-breakdown">
+        <div class="word-box root"><div class="wb-label">Infinitivo</div><div class="wb-val">consagrar</div></div>
+        <div class="word-box meaning"><div class="wb-label">Significado</div><div class="wb-val">to consecrate / officially recognise</div></div>
+        <div class="word-box usage"><div class="wb-label">Sinónimo</div><div class="wb-val">aclamar, reconhecer</div></div>
+      </div>
+      <div class="usage-examples">
+        <div class="usage-ex"><div class="pt">Este chef foi consagrado como o melhor de Portugal.</div><div class="en">This chef was recognised as the best in Portugal.</div></div>
+        <div class="usage-ex"><div class="pt">O prémio consagrou a cidade como destino turístico de excelência.</div><div class="en">The award established the city as a top tourist destination.</div></div>
+      </div>
+    </div>
+
+    <div class="word-card">
+      <div class="source-sentence">"O que <span class="highlight">distingue</span> o nosso país dos outros destinos?"</div>
+      <div class="word-breakdown">
+        <div class="word-box root"><div class="wb-label">Infinitivo</div><div class="wb-val">distinguir</div></div>
+        <div class="word-box meaning"><div class="wb-label">Significado</div><div class="wb-val">to distinguish / set apart</div></div>
+        <div class="word-box usage"><div class="wb-label">Sinónimo</div><div class="wb-val">diferenciar, separar</div></div>
+      </div>
+      <div class="usage-examples">
+        <div class="usage-ex"><div class="pt">O que distingue este vinho dos outros?</div><div class="en">What sets this wine apart from the others?</div></div>
+        <div class="usage-ex"><div class="pt">Portugal distingue-se pela hospitalidade.</div><div class="en">Portugal is distinguished by its hospitality.</div></div>
+      </div>
+    </div>
+
+    <div class="word-card">
+      <div class="source-sentence">"Portugal tem uma extensa costa litoral continental e <span class="highlight">insular</span>."</div>
+      <div class="word-breakdown">
+        <div class="word-box root"><div class="wb-label">Origem</div><div class="wb-val">ilha → insular</div></div>
+        <div class="word-box meaning"><div class="wb-label">Significado</div><div class="wb-val">relating to islands</div></div>
+        <div class="word-box usage"><div class="wb-label">Oposto</div><div class="wb-val">continental</div></div>
+      </div>
+      <div class="usage-examples">
+        <div class="usage-ex"><div class="pt">As regiões insulares de Portugal são os Açores e a Madeira.</div><div class="en">Portugal's island regions are the Azores and Madeira.</div></div>
+        <div class="usage-ex"><div class="pt">A Madeira é o melhor destino insular do mundo.</div><div class="en">Madeira is the best island destination in the world.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Exercício de Escolha Múltipla</div>
+    <div class="mcq-container">
+      <div id="mcq-quiz"></div>
+      <div style="margin-top:12px">
+        <button class="btn-answer" onclick="showAllAnswers()">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAllAnswers()">✕ Limpar</button>
+      </div>
+      <div class="final-score" id="final-score">
+        <div class="big" id="fs-num"></div>
+        <p id="fs-msg"></p>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Voltar ao índice</a>
+</main>
+<footer>Português Europeu · Lição 05 · 2026-05-21</footer>
+<script>
+const qs = [
+  { sentence: '"O festival consagrou a cantora como a melhor voz de Portugal."', q: 'Qual é o significado de "consagrou" nesta frase?', opts:['criticou','reconheceu e celebrou oficialmente','descreveu','apresentou pela primeira vez'], ans:1, exp:'"Consagrar" = to officially recognise/acclaim. Here the festival proclaimed her the best voice.' },
+  { sentence: '"O que distingue a gastronomia portuguesa da espanhola?"', q: 'Qual é o sinónimo de "distingue" neste contexto?', opts:['explica','une','diferencia / separa','aproxima'], ans:2, exp:'"Distinguir" = to distinguish/differentiate. Synonym: diferenciar.' },
+  { sentence: '"Portugal tem belezas naturais insulares e continentais."', q: 'O que significa "insulares"?', opts:['das montanhas','das cidades','das ilhas','das florestas'], ans:2, exp:'"Insular" comes from "ilha" (island). Insular = relating to islands.' },
+  { sentence: '"O chef foi consagrado com uma estrela Michelin."', q: '"Consagrado" is used here as:', opts:['a verb in the present tense','a past participle used as adjective','a noun','an adverb'], ans:1, exp:'"Consagrado" is the past participle of "consagrar", used as an adjective here — "was awarded/acclaimed".' },
+  { sentence: '"Este vinho distingue-se pela sua qualidade excepcional."', q: '"Distingue-se" means:', opts:['hides itself','sets itself apart','explains itself','copies itself'], ans:1, exp:'"Distinguir-se" (reflexive) = to distinguish oneself / stand out / set itself apart.' },
+];
+
+let answered=0, correct=0;
+function buildMCQ(){
+  const c=document.getElementById('mcq-quiz');
+  qs.forEach((q,i)=>{
+    const d=document.createElement('div');
+    d.className='mcq-q';
+    d.id='mq'+i;
+    d.innerHTML=`<div class="mcq-sentence">${q.sentence}</div>
+      <div class="mcq-question">${i+1}. ${q.q}</div>
+      <div class="mcq-opts">${q.opts.map((o,j)=>`<button class="mcq-btn" onclick="mpick(${i},${j})">${o}</button>`).join('')}</div>
+      <div class="mcq-feedback" id="mf${i}"></div>`;
+    c.appendChild(d);
+  });
+}
+function mpick(qi,oi){
+  const q=qs[qi];
+  const btns=document.querySelectorAll(`#mq${qi} .mcq-btn`);
+  btns.forEach(b=>b.disabled=true);
+  btns[oi].classList.add(oi===q.ans?'correct':'wrong');
+  if(oi!==q.ans) btns[q.ans].classList.add('correct');
+  const fb=document.getElementById('mf'+qi);
+  fb.className='mcq-feedback '+(oi===q.ans?'ok':'no');
+  fb.textContent=(oi===q.ans?'✓ ':'✗ ')+q.exp;
+  if(oi===q.ans) correct++;
+  answered++;
+  if(answered===qs.length){
+    const fs=document.getElementById('final-score');
+    fs.style.display='block';
+    document.getElementById('fs-num').textContent=correct+'/'+qs.length;
+    const m=['Continua! 💪','Bom trabalho! 👍','Muito bem! ⭐','Perfeito! 🎉'];
+    document.getElementById('fs-msg').textContent=m[Math.min(Math.floor(correct/qs.length*4),3)];
+  }
+}
+buildMCQ();
+
+function showAllAnswers() {
+  qs.forEach(function(q, i) {
+    var btns = document.querySelectorAll('#mq' + i + ' .mcq-btn');
+    btns.forEach(function(b) { b.disabled = true; });
+    if (btns[q.ans]) btns[q.ans].classList.add('correct');
+  });
+}
+
+function clearAllAnswers() {
+  qs.forEach(function(q, i) {
+    var btns = document.querySelectorAll('#mq' + i + ' .mcq-btn');
+    btns.forEach(function(b) { b.disabled = false; b.classList.remove('correct', 'wrong'); });
+    var fb = document.getElementById('mf' + i);
+    if (fb) { fb.textContent = ''; fb.className = 'mcq-feedback'; }
+  });
+  answered = 0; correct = 0;
+  var bar = document.getElementById('final-score');
+  if (bar) bar.style.display = 'none';
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

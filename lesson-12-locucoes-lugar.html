@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<!--
+  LESSON: Locuções Preposicionais de Lugar
+  NUMBER: 12
+  TOPIC: Grammar
+  LEVEL: A1/A2
+  SOURCE: CESAE Digital — Exercício Preposições (pp. 2–3)
+  CREATED: 2026-05-21
+  AUTHOR: Claude (Anthropic)
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 12 — Locuções de Lugar</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #c0392b; --primary-light: #e74c3c; --accent: #f39c12;
+    --bg: #fdfaf6; --surface: #ffffff; --text: #2c2c2c; --text-muted: #7f8c8d;
+    --success: #27ae60; --error: #e74c3c; --border: #e8e0d5;
+    --trans-bg: #eaf6f0; --trans-border: #a8d8bb;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
+
+  .top-nav { background: var(--primary); padding: 14px 40px; display: flex; align-items: center; gap: 16px; }
+  .top-nav a { color: white; text-decoration: none; opacity: 0.75; font-size: 0.9rem; }
+  .top-nav a:hover { opacity: 1; }
+  .top-nav span { color: white; opacity: 0.4; }
+
+  .hero { background: linear-gradient(135deg, #1a1a2e, #16213e, #c0392b); color: white; padding: 56px 40px 44px; position: relative; overflow: hidden; }
+  .hero-inner { max-width: 820px; margin: 0 auto; position: relative; z-index: 2; }
+  .lesson-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.15); padding: 6px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 18px; }
+  .hero h1 { font-family: 'Nunito', sans-serif; font-size: clamp(2rem,5vw,3.4rem); font-weight: 900; line-height: 1.1; margin-bottom: 14px; }
+  .hero h1 em { color: var(--accent); font-style: italic; }
+  .hero p { opacity: 0.82; font-size: 1.05rem; line-height: 1.6; }
+  .hero-bg { position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-size: 10rem; opacity: 0.05; pointer-events: none; line-height: 1; }
+
+  main { max-width: 820px; margin: 0 auto; padding: 56px 40px; }
+  .section { margin-bottom: 56px; }
+  .section-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--primary); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+  .section-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+  .rule-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; padding: 28px 32px; margin-bottom: 16px; }
+  .rule-card h3 { font-family: 'Nunito', sans-serif; font-size: 1.25rem; font-weight: 700; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; line-height: 1.3; }
+  .rule-tag { background: var(--primary); color: white; font-size: 0.72rem; padding: 3px 10px; border-radius: 4px; font-family: 'Open Sans', sans-serif; font-weight: 700; letter-spacing: 0.06em; white-space: nowrap; }
+
+  /* Visual preposition grid */
+  .prep-visual-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+  @media(max-width:500px){ .prep-visual-grid { grid-template-columns: repeat(2,1fr); } }
+  .prep-visual-card { background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; padding: 16px 12px; text-align: center; }
+  .prep-visual-card svg { display: block; margin: 0 auto 10px; }
+  .prep-visual-card .prep-name { font-weight: 700; color: var(--primary); font-size: 1rem; margin-bottom: 4px; }
+  .prep-visual-card .prep-en { font-size: 0.82rem; color: var(--text-muted); font-style: italic; }
+
+  /* Contraction note */
+  .contr-note { background: #fef9f0; border: 1.5px solid #f5e6c8; border-left: 4px solid var(--accent); border-radius: 8px; padding: 14px 18px; font-size: 0.95rem; margin-bottom: 16px; line-height: 1.7; }
+  .contr-inline { display: inline-flex; gap: 14px; flex-wrap: wrap; }
+  .ci { background: var(--surface); border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 10px; font-size: 0.9rem; }
+  .ci strong { color: var(--primary); }
+
+  /* Example table */
+  .ex-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  .ex-table th { background: var(--bg); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); padding: 10px 14px; border-bottom: 2px solid var(--border); text-align: left; }
+  .ex-table td { padding: 12px 14px; border-bottom: 1px solid var(--border); line-height: 1.55; vertical-align: top; }
+  .ex-table tr:last-child td { border-bottom: none; }
+  .ex-table .prep { font-weight: 700; color: var(--primary); }
+
+  /* Translation list */
+  .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+  .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
+  .btn-showall:hover { border-color: var(--success); color: var(--success); }
+  .ex-list { list-style: none; }
+  .ex-item { border-bottom: 1px solid var(--border); padding: 2px 0; }
+  .ex-item:last-child { border-bottom: none; }
+  .ex-row { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0 4px; }
+  .ex-pt { flex: 1; font-size: 1.05rem; font-weight: 500; line-height: 1.6; }
+  .ex-pt .prep { color: var(--primary); font-weight: 700; }
+  .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
+  .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
+  .ex-en { font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 8px 0; display: none; line-height: 1.5; }
+  .ex-en.visible { display: block; }
+
+  /* Street scene SVG wrapper */
+  .scene-wrapper { background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; overflow-x: auto; }
+  .scene-wrapper svg { display: block; margin: 0 auto; max-width: 100%; }
+
+  /* T/F exercise */
+  .tf-item { display: flex; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 1.05rem; }
+  .tf-item:last-child { border-bottom: none; }
+  .tf-sentence { flex: 1; line-height: 1.6; }
+  .tf-btns { display: flex; gap: 8px; flex-shrink: 0; }
+  .tf-btn { border: 1.5px solid var(--border); border-radius: 6px; padding: 6px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.95rem; font-weight: 700; cursor: pointer; background: var(--bg); color: var(--text); transition: all 0.18s; }
+  .tf-btn.v-btn:hover { border-color: var(--success); background: #eafff3; color: var(--success); }
+  .tf-btn.f-btn:hover { border-color: var(--error); background: #fff0f0; color: var(--error); }
+  .tf-btn.correct-ans { background: #d4edda; border-color: var(--success); color: #155724; }
+  .tf-btn.wrong-ans { background: #f8d7da; border-color: var(--error); color: #721c24; }
+  .tf-feedback { font-size: 0.85rem; margin-top: 6px; }
+  .tf-feedback.ok { color: var(--success); }
+  .tf-feedback.no { color: var(--error); }
+
+  /* Desk scene */
+  .desk-scene { background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 20px; }
+
+  /* Exercises */
+  .exercise-block { background: var(--surface); border: 1.5px solid var(--border); border-radius: 14px; padding: 32px 36px; margin-bottom: 24px; }
+  .exercise-block h4 { font-family: 'Nunito', sans-serif; font-size: 1.15rem; font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  .ex-instruction { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 20px; line-height: 1.5; }
+  .fitb-list { list-style: none; }
+  .fitb-item-ex { font-size: 1.05rem; line-height: 2.2; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+  .fitb-num { font-weight: 700; color: var(--text-muted); font-size: 0.88rem; min-width: 20px; }
+  .blank-input { border: none; border-bottom: 2.5px solid var(--primary); background: transparent; width: 130px; text-align: center; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; color: var(--primary); padding: 2px 4px; outline: none; }
+  .blank-input.correct { color: var(--success); border-color: var(--success); background: #f0faf3; border-radius: 4px 4px 0 0; }
+  .blank-input.wrong { color: var(--error); border-color: var(--error); background: #fff0f0; border-radius: 4px 4px 0 0; }
+  .btn-row { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+  .btn-check { background: var(--primary); color: white; border: none; padding: 11px 26px; border-radius: 8px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+  .btn-check:hover { background: var(--primary-light); }
+  .btn-reset { background: var(--bg); color: var(--text); border: 1.5px solid var(--border); padding: 11px 22px; border-radius: 8px; font-family: 'Open Sans', sans-serif; font-size: 1rem; cursor: pointer; }
+  .btn-reset:hover { background: var(--border); }
+  .score-display { display: none; background: var(--bg); border-radius: 10px; padding: 18px 24px; margin-top: 16px; text-align: center; }
+  .score-display .big { font-family: 'Nunito', sans-serif; font-size: 3rem; font-weight: 900; color: var(--primary); line-height: 1; }
+  .score-display .label { font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; }
+  .score-display .msg { font-size: 0.95rem; color: var(--text-muted); margin-top: 6px; }
+
+  .back-btn { display: inline-flex; align-items: center; gap: 6px; background: var(--primary); color: white; text-decoration: none; padding: 11px 22px; border-radius: 8px; font-size: 0.95rem; font-weight: 600; margin-top: 24px; transition: background 0.2s; }
+  .back-btn:hover { background: var(--primary-light); }
+  footer { border-top: 1px solid var(--border); padding: 24px 40px; text-align: center; color: var(--text-muted); font-size: 0.85rem; }
+
+  @media(max-width:560px){ .top-nav, main { padding-left: 20px; padding-right: 20px; } .hero { padding: 40px 20px 32px; } .exercise-block, .rule-card { padding: 22px 18px; } .tf-item { flex-direction: column; align-items: flex-start; } }
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="top-nav">
+  <a href="index.html">← Índice</a>
+  <span>/</span>
+  <a href="#">Lição 12</a>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="lesson-badge">📐 Lição 12 · Gramática · A1/A2</div>
+    <h1>Locuções <em>Preposicionais</em><br>de Lugar</h1>
+    <p>Dentro de, em cima de, debaixo de, ao lado de, em frente de, atrás de, entre</p>
+  </div>
+  <div class="hero-bg">📍</div>
+</div>
+
+<main>
+
+  <!-- SECTION 1: THE 7 PREPOSITIONS -->
+  <div class="section">
+    <div class="section-label">1 — As 7 locuções preposicionais de lugar</div>
+    <div class="rule-card">
+      <h3><span class="rule-tag">REFERÊNCIA</span> Where things are in relation to other things</h3>
+
+      <div class="prep-visual-grid">
+
+        <!-- 1. dentro de -->
+        <div class="prep-visual-card">
+          <svg width="70" height="50" viewBox="0 0 70 50">
+            <rect x="5" y="8" width="60" height="38" rx="4" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <circle cx="35" cy="27" r="10" fill="#c0392b"/>
+          </svg>
+          <div class="prep-name">dentro de</div>
+          <div class="prep-en">inside</div>
+        </div>
+
+        <!-- 2. em cima de -->
+        <div class="prep-visual-card">
+          <svg width="70" height="50" viewBox="0 0 70 50">
+            <rect x="5" y="25" width="60" height="20" rx="3" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <circle cx="35" cy="14" r="10" fill="#c0392b"/>
+          </svg>
+          <div class="prep-name">em cima de</div>
+          <div class="prep-en">on top of / above</div>
+        </div>
+
+        <!-- 3. debaixo de -->
+        <div class="prep-visual-card">
+          <svg width="70" height="50" viewBox="0 0 70 50">
+            <rect x="5" y="5" width="60" height="20" rx="3" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <circle cx="35" cy="38" r="10" fill="#c0392b"/>
+          </svg>
+          <div class="prep-name">debaixo de</div>
+          <div class="prep-en">under / below</div>
+        </div>
+
+        <!-- 4. ao lado de -->
+        <div class="prep-visual-card">
+          <svg width="70" height="50" viewBox="0 0 70 50">
+            <rect x="5" y="10" width="24" height="30" rx="3" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <circle cx="52" cy="25" r="12" fill="#c0392b"/>
+          </svg>
+          <div class="prep-name">ao lado de</div>
+          <div class="prep-en">next to / beside</div>
+        </div>
+
+        <!-- 5. em frente de -->
+        <div class="prep-visual-card">
+          <svg width="70" height="50" viewBox="0 0 70 50">
+            <rect x="22" y="5" width="26" height="40" rx="3" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <circle cx="35" cy="43" r="6" fill="#c0392b"/>
+            <line x1="35" y1="37" x2="35" y2="44" stroke="#c0392b" stroke-width="2"/>
+          </svg>
+          <div class="prep-name">em frente de</div>
+          <div class="prep-en">in front of</div>
+        </div>
+
+        <!-- 6. atrás de -->
+        <div class="prep-visual-card">
+          <svg width="70" height="50" viewBox="0 0 70 50">
+            <rect x="22" y="10" width="26" height="30" rx="3" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <circle cx="35" cy="8" r="6" fill="#c0392b" opacity="0.5"/>
+          </svg>
+          <div class="prep-name">atrás de</div>
+          <div class="prep-en">behind</div>
+        </div>
+
+        <!-- 7. entre -->
+        <div class="prep-visual-card">
+          <svg width="70" height="50" viewBox="0 0 70 50">
+            <rect x="2" y="10" width="20" height="30" rx="3" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <rect x="48" y="10" width="20" height="30" rx="3" fill="#e8e8f8" stroke="#7080c0" stroke-width="2"/>
+            <circle cx="35" cy="25" r="10" fill="#c0392b"/>
+          </svg>
+          <div class="prep-name">entre</div>
+          <div class="prep-en">between</div>
+        </div>
+
+      </div>
+
+      <div class="contr-note">
+        <strong>💡 Contraction reminder:</strong> These prepositions end in <em>de</em>, which contracts with definite articles:<br>
+        <div class="contr-inline" style="margin-top:8px">
+          <span class="ci">de + o → <strong>do</strong></span>
+          <span class="ci">de + a → <strong>da</strong></span>
+          <span class="ci">de + os → <strong>dos</strong></span>
+          <span class="ci">de + as → <strong>das</strong></span>
+        </div><br>
+        Example: <em>ao lado <strong>do</strong> café</em> (ao lado de + o café) · <em>em frente <strong>da</strong> escola</em>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: EXAMPLES TABLE -->
+  <div class="section">
+    <div class="section-label">2 — Exemplos com tradução</div>
+    <div class="rule-card">
+      <h3><span class="rule-tag">EXEMPLOS</span> Spatial prepositions in sentences</h3>
+
+      <div class="trans-controls">
+        <button class="btn-showall" onclick="toggleAll(this,'.ex2-list')">👁 Show all translations</button>
+      </div>
+
+      <ul class="ex-list ex2-list">
+        <li class="ex-item">
+          <div class="ex-row"><div class="ex-pt">A minha casa é <span class="prep">ao lado da</span> escola.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+          <div class="ex-en">My house is next to the school.</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-row"><div class="ex-pt">O meu trabalho fica <span class="prep">em frente do</span> café.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+          <div class="ex-en">My workplace is in front of the café.</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-row"><div class="ex-pt">A escola fica <span class="prep">atrás do</span> jardim.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+          <div class="ex-en">The school is behind the garden.</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-row"><div class="ex-pt">A sala fica <span class="prep">entre</span> a cozinha e o quarto.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+          <div class="ex-en">The living room is between the kitchen and the bedroom.</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-row"><div class="ex-pt">O livro está <span class="prep">dentro da</span> pasta.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+          <div class="ex-en">The book is inside the bag.</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-row"><div class="ex-pt">A caneta está <span class="prep">em cima da</span> mesa.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+          <div class="ex-en">The pen is on top of the table.</div>
+        </li>
+        <li class="ex-item">
+          <div class="ex-row"><div class="ex-pt">O gato está <span class="prep">debaixo da</span> cadeira.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+          <div class="ex-en">The cat is under the chair.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION 3: EXERCISES -->
+  <div class="section">
+    <div class="section-label">3 — Exercícios</div>
+
+    <!-- Exercise 4: Street scene T/F -->
+    <div class="exercise-block">
+      <h4 data-en="Exercise 4 — True or False?">🏙️ Exercício 4 — Verdadeiro ou Falso?</h4>
+      <p class="ex-instruction">Observe a imagem da rua e indica se as frases são Verdadeiras (V) ou Falsas (F).</p>
+
+      <!-- SVG Street Scene -->
+      <div class="scene-wrapper">
+        <svg viewBox="0 0 620 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:620px;font-family:'Open Sans',sans-serif">
+          <!-- Sky -->
+          <rect width="620" height="200" fill="#e8f4ff"/>
+          <!-- Ground -->
+          <rect y="155" width="620" height="45" fill="#c8d0c8"/>
+          <!-- Pavement line -->
+          <line x1="0" y1="155" x2="620" y2="155" stroke="#aaa" stroke-width="1.5"/>
+
+          <!-- CINEMA (left) -->
+          <rect x="10" y="60" width="90" height="95" fill="#d4c0b8" stroke="#8a6a60" stroke-width="1.5"/>
+          <rect x="10" y="60" width="90" height="20" fill="#c0392b"/>
+          <text x="55" y="75" text-anchor="middle" font-size="9" font-weight="700" fill="white">CINEMA</text>
+          <!-- cinema door -->
+          <rect x="40" y="110" width="30" height="45" rx="2" fill="#8a6a60"/>
+
+          <!-- CAFÉ (next to cinema) -->
+          <rect x="105" y="75" width="75" height="80" fill="#f0e8d8" stroke="#8a6a60" stroke-width="1.5"/>
+          <rect x="105" y="75" width="75" height="18" fill="#2980b9"/>
+          <text x="142" y="88" text-anchor="middle" font-size="9" font-weight="700" fill="white">CAFÉ</text>
+          <rect x="122" y="115" width="40" height="40" rx="2" fill="#8a6a60"/>
+
+          <!-- Tree -->
+          <rect x="193" y="120" width="8" height="35" fill="#8B5E3C"/>
+          <circle cx="197" cy="108" r="22" fill="#2ecc71"/>
+          <circle cx="183" cy="115" r="15" fill="#27ae60"/>
+          <circle cx="211" cy="115" r="15" fill="#27ae60"/>
+
+          <!-- CORREIOS -->
+          <rect x="220" y="65" width="80" height="90" fill="#fdfaf6" stroke="#8a6a60" stroke-width="1.5"/>
+          <rect x="220" y="65" width="80" height="18" fill="#c0392b"/>
+          <text x="260" y="78" text-anchor="middle" font-size="8" font-weight="700" fill="white">CORREIOS</text>
+          <rect x="243" y="110" width="34" height="45" rx="2" fill="#8a6a60"/>
+
+          <!-- BANCO -->
+          <rect x="310" y="50" width="85" height="105" fill="#e8f0f8" stroke="#7080a0" stroke-width="1.5"/>
+          <rect x="310" y="50" width="85" height="20" fill="#2c5282"/>
+          <text x="353" y="64" text-anchor="middle" font-size="9" font-weight="700" fill="white">BANCO</text>
+          <rect x="335" y="110" width="36" height="45" rx="2" fill="#7080a0"/>
+
+          <!-- SUPERMERCADO -->
+          <rect x="400" y="60" width="100" height="95" fill="#f8f0e8" stroke="#8a7060" stroke-width="1.5"/>
+          <rect x="400" y="60" width="100" height="20" fill="#e67e22"/>
+          <text x="450" y="74" text-anchor="middle" font-size="8" font-weight="700" fill="white">SUPERMERCADO</text>
+          <rect x="430" y="110" width="40" height="45" rx="2" fill="#8a7060"/>
+
+          <!-- FARMÁCIA -->
+          <rect x="505" y="70" width="105" height="85" fill="#e8f8e8" stroke="#608060" stroke-width="1.5"/>
+          <rect x="505" y="70" width="105" height="18" fill="#27ae60"/>
+          <text x="557" y="83" text-anchor="middle" font-size="9" font-weight="700" fill="white">FARMÁCIA</text>
+          <!-- cross symbol -->
+          <rect x="550" y="92" width="14" height="4" fill="#27ae60"/>
+          <rect x="555" y="88" width="4" height="12" fill="#27ae60"/>
+          <rect x="532" y="110" width="46" height="45" rx="2" fill="#608060"/>
+
+          <!-- Road markings -->
+          <line x1="0" y1="175" x2="620" y2="175" stroke="white" stroke-width="2" stroke-dasharray="20,15"/>
+        </svg>
+      </div>
+
+      <div id="tf-items">
+        <div class="tf-item" data-correct="F">
+          <div>
+            <div class="tf-sentence">1 — O supermercado é ao lado do Café.</div>
+            <div class="tf-feedback"></div>
+          </div>
+          <div class="tf-btns">
+            <button class="tf-btn v-btn" onclick="tfAnswer(this,'V')">V</button>
+            <button class="tf-btn f-btn" onclick="tfAnswer(this,'F')">F</button>
+          </div>
+        </div>
+        <div class="tf-item" data-correct="V">
+          <div>
+            <div class="tf-sentence">2 — O Café fica ao lado do cinema.</div>
+            <div class="tf-feedback"></div>
+          </div>
+          <div class="tf-btns">
+            <button class="tf-btn v-btn" onclick="tfAnswer(this,'V')">V</button>
+            <button class="tf-btn f-btn" onclick="tfAnswer(this,'F')">F</button>
+          </div>
+        </div>
+        <div class="tf-item" data-correct="F">
+          <div>
+            <div class="tf-sentence">3 — O Banco fica atrás do supermercado.</div>
+            <div class="tf-feedback"></div>
+          </div>
+          <div class="tf-btns">
+            <button class="tf-btn v-btn" onclick="tfAnswer(this,'V')">V</button>
+            <button class="tf-btn f-btn" onclick="tfAnswer(this,'F')">F</button>
+          </div>
+        </div>
+        <div class="tf-item" data-correct="V">
+          <div>
+            <div class="tf-sentence">4 — O jardim fica entre os Correios e o Café.</div>
+            <div class="tf-feedback"></div>
+          </div>
+          <div class="tf-btns">
+            <button class="tf-btn v-btn" onclick="tfAnswer(this,'V')">V</button>
+            <button class="tf-btn f-btn" onclick="tfAnswer(this,'F')">F</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Exercise 5: Desk scene -->
+    <div class="exercise-block">
+      <h4 data-en="Exercise 5 — Observe and complete">🪑 Exercício 5 — Observe e complete</h4>
+      <p class="ex-instruction">Observe a imagem e complete as frases com as locuções preposicionais corretas. Use: <strong>dentro da · em cima da · ao lado da · debaixo da · entre a … e a</strong></p>
+
+      <!-- Simple desk scene illustration -->
+      <div class="desk-scene">
+        <svg viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:480px;display:block;margin:0 auto;font-family:'Open Sans',sans-serif">
+          <!-- Floor -->
+          <rect y="185" width="480" height="35" fill="#e0d8cc"/>
+          <!-- Table top -->
+          <rect x="100" y="110" width="280" height="14" rx="3" fill="#b8894a" stroke="#8a6030" stroke-width="1.5"/>
+          <!-- Table legs -->
+          <rect x="110" y="124" width="12" height="61" fill="#8a6030"/>
+          <rect x="358" y="124" width="12" height="61" fill="#8a6030"/>
+
+          <!-- Chair -->
+          <rect x="190" y="148" width="80" height="8" rx="2" fill="#8a6030"/><!-- seat -->
+          <rect x="198" y="100" width="8" height="48" fill="#8a6030"/><!-- left back leg -->
+          <rect x="274" y="100" width="8" height="48" fill="#8a6030"/><!-- right back leg -->
+          <rect x="194" y="100" width="92" height="8" rx="2" fill="#c0a060"/><!-- backrest -->
+          <rect x="198" y="156" width="8" height="29" fill="#8a6030"/>
+          <rect x="274" y="156" width="8" height="29" fill="#8a6030"/>
+
+          <!-- BAG/PASTA on chair seat -->
+          <rect x="206" y="128" width="60" height="20" rx="4" fill="#2980b9" stroke="#1a5fa8" stroke-width="1.5"/>
+          <path d="M220 128 Q230 118 250 118 Q270 118 280 128" fill="none" stroke="#1a5fa8" stroke-width="2"/>
+          <!-- BOOK inside bag (peeking) -->
+          <rect x="214" y="130" width="20" height="14" rx="2" fill="#e74c3c" stroke="#c0392b" stroke-width="1"/>
+          <text x="224" y="141" text-anchor="middle" font-size="7" fill="white" font-weight="700">LIVRO</text>
+
+          <!-- CAT under chair -->
+          <ellipse cx="230" cy="180" rx="28" ry="12" fill="#f39c12"/>
+          <circle cx="218" cy="170" r="10" fill="#f39c12"/>
+          <circle cx="215" cy="167" r="3" fill="#2c2c2c"/><!-- eye -->
+          <circle cx="221" cy="167" r="3" fill="#2c2c2c"/>
+          <!-- ears -->
+          <polygon points="210,161 213,154 217,161" fill="#f39c12"/>
+          <polygon points="219,161 222,154 226,161" fill="#f39c12"/>
+          <text x="230" y="195" text-anchor="middle" font-size="8" fill="#7f8c8d" font-style="italic">gato</text>
+
+          <!-- PEN on table -->
+          <rect x="320" y="103" width="40" height="6" rx="3" fill="#27ae60" stroke="#1a8a50" stroke-width="1"/>
+          <polygon points="360,103 365,106 360,109" fill="#1a8a50"/>
+          <text x="340" y="96" text-anchor="middle" font-size="8" fill="#7f8c8d" font-style="italic">caneta</text>
+
+          <!-- KEYS on table -->
+          <circle cx="160" cy="106" r="6" fill="#f39c12" stroke="#b06000" stroke-width="1.5"/>
+          <rect x="164" y="103" width="14" height="3" rx="1" fill="#b06000"/>
+          <rect x="174" y="100" width="3" height="9" rx="1" fill="#b06000"/>
+          <rect x="178" y="100" width="3" height="6" rx="1" fill="#b06000"/>
+          <text x="160" y="97" text-anchor="middle" font-size="8" fill="#7f8c8d" font-style="italic">chaves</text>
+
+          <!-- Labels -->
+          <text x="236" y="143" text-anchor="middle" font-size="8" fill="#1a5fa8" font-weight="700" font-style="italic">pasta</text>
+          <text x="240" y="165" text-anchor="middle" font-size="8" fill="#2c5282" font-weight="700" font-style="italic">cadeira</text>
+          <text x="240" y="108" text-anchor="middle" font-size="8" fill="#8a6030" font-weight="700" font-style="italic">mesa</text>
+        </svg>
+      </div>
+
+      <ul class="fitb-list">
+        <li class="fitb-item-ex"><span class="fitb-num">1</span> O livro está <input class="blank-input" data-answer="dentro da" placeholder="___________" autocomplete="off" spellcheck="false"> pasta.</li>
+        <li class="fitb-item-ex"><span class="fitb-num">2</span> A pasta está <input class="blank-input" data-answer="em cima da" placeholder="___________" autocomplete="off" spellcheck="false"> cadeira.</li>
+        <li class="fitb-item-ex"><span class="fitb-num">3</span> A cadeira está <input class="blank-input" data-answer="ao lado da" placeholder="___________" autocomplete="off" spellcheck="false"> mesa.</li>
+        <li class="fitb-item-ex"><span class="fitb-num">4</span> O gato está <input class="blank-input" data-answer="debaixo da" placeholder="___________" autocomplete="off" spellcheck="false"> cadeira.</li>
+        <li class="fitb-item-ex"><span class="fitb-num">5</span> A caneta está <input class="blank-input" data-answer="em cima da" placeholder="___________" autocomplete="off" spellcheck="false"> mesa.</li>
+        <li class="fitb-item-ex"><span class="fitb-num">6</span> As chaves estão <input class="blank-input" data-answer="em cima da" placeholder="___________" autocomplete="off" spellcheck="false"> mesa.</li>
+      </ul>
+
+      <div class="btn-row">
+        <button class="btn-check" onclick="checkFITB(this)">Verificar respostas</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+        <button class="btn-reset" onclick="resetFITB(this)">Recomeçar</button>
+      </div>
+      <div class="score-display">
+        <div class="big score-val"></div>
+        <div class="label">respostas corretas</div>
+        <div class="msg score-msg"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="index.html" class="back-btn">← Voltar ao Índice</a>
+</main>
+<footer>Português Europeu · Lição 12 · CESAE Digital · Criado em 2026-05-21 · Claude (Anthropic)</footer>
+
+<script>
+function toggleTrans(btn) {
+  const item = btn.closest('.ex-item');
+  const en = item.querySelector('.ex-en');
+  const vis = en.classList.contains('visible');
+  en.classList.toggle('visible', !vis);
+  btn.classList.toggle('active', !vis);
+  btn.textContent = vis ? 'EN' : 'PT';
+}
+function toggleAll(btn, sel) {
+  const lists = document.querySelectorAll(sel);
+  const allVis = [...lists].every(l => [...l.querySelectorAll('.ex-en')].every(e => e.classList.contains('visible')));
+  lists.forEach(l => {
+    l.querySelectorAll('.ex-en').forEach(e => e.classList.toggle('visible', !allVis));
+    l.querySelectorAll('.trans-btn').forEach(b => { b.classList.toggle('active', !allVis); b.textContent = allVis ? 'EN' : 'PT'; });
+  });
+  btn.textContent = allVis ? '👁 Show all translations' : '🙈 Hide all translations';
+}
+
+// True / False
+function tfAnswer(btn, answer) {
+  const item = btn.closest('.tf-item');
+  if (item.dataset.done) return;
+  item.dataset.done = '1';
+  const correct = item.dataset.correct;
+  const isRight = answer === correct;
+  item.querySelectorAll('.tf-btn').forEach(b => b.disabled = true);
+  btn.classList.add(isRight ? 'correct-ans' : 'wrong-ans');
+  if (!isRight) {
+    item.querySelectorAll('.tf-btn').forEach(b => { if (b.textContent === correct) b.classList.add('correct-ans'); });
+  }
+  const fb = item.querySelector('.tf-feedback');
+  fb.textContent = isRight ? '✓ Correto!' : '✗ Falso — a resposta correta é: ' + correct;
+  fb.className = 'tf-feedback ' + (isRight ? 'ok' : 'no');
+}
+
+// Fill-in-the-blank
+function checkFITB(btn) {
+  const block = btn.closest('.exercise-block');
+  const inputs = block.querySelectorAll('.blank-input');
+  let correct = 0;
+  inputs.forEach(inp => {
+    const val = inp.value.trim().toLowerCase();
+    const ans = inp.dataset.answer.toLowerCase();
+    inp.classList.remove('correct','wrong');
+    if (val === ans) { inp.classList.add('correct'); correct++; }
+    else if (val !== '') inp.classList.add('wrong');
+  });
+  const msgs = ['Continua a estudar! 📚', 'Bom começo! 👍', 'Muito bem! ⭐', 'Perfeito! 🎉'];
+  block.querySelector('.score-val').textContent = correct + ' / ' + inputs.length;
+  block.querySelector('.score-msg').textContent = msgs[Math.min(Math.floor(correct / inputs.length * 3.99), 3)];
+  block.querySelector('.score-display').style.display = 'block';
+}
+function resetFITB(btn) {
+  const block = btn.closest('.exercise-block');
+  block.querySelectorAll('.blank-input').forEach(i => { i.value = ''; i.classList.remove('correct','wrong'); });
+  block.querySelector('.score-display').style.display = 'none';
+}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

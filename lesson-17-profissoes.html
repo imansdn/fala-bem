@@ -1,0 +1,771 @@
+<!--
+  LESSON: Profissões — Jobs and Work Vocabulary
+  NUMBER: 17
+  TOPIC: Vocabulary
+  LEVEL: A1
+  SOURCE: CESAE Digital — Exercício 1: Profissões
+  CREATED: 2026-06-25
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lição 17 — Profissões</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #c0392b;
+      --primary-light: #e74c3c;
+      --accent: #f39c12;
+      --bg: #fdfaf6;
+      --surface: #ffffff;
+      --text: #2c2c2c;
+      --text-muted: #7f8c8d;
+      --success: #27ae60;
+      --border: #e8e0d5;
+      --trans-bg: #eaf6f0;
+      --trans-border: #a8d8bb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
+
+    /* HEADER */
+    .lesson-header { background: linear-gradient(135deg, #1a5276 0%, #0f3460 100%); color: white; padding: 48px 24px 36px; text-align: center; }
+    .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
+    .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+    .lesson-subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 20px; }
+    .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .badge { padding: 4px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; }
+    .badge-level { background: rgba(255,255,255,0.2); }
+    .badge-topic { background: var(--accent); color: #5d3a00; }
+    .back-link { display: inline-block; margin-top: 20px; color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.88rem; }
+    .back-link:hover { color: white; }
+
+    /* LAYOUT */
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+    .section { background: var(--surface); border-radius: 14px; padding: 32px; margin-bottom: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .section-title { font-family: 'Nunito', sans-serif; font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .section-title::after { content: ''; flex: 1; height: 2px; background: var(--border); }
+
+    /* SELF-DESCRIPTION CARD */
+    .desc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+    @media (max-width: 600px) { .desc-grid { grid-template-columns: 1fr; } }
+    .desc-field { background: var(--bg); border-radius: 10px; padding: 14px 18px; border: 1.5px solid var(--border); }
+    .desc-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 6px; }
+    .desc-input { width: 100%; border: none; border-bottom: 2px solid var(--border); background: transparent; font-family: 'Open Sans', sans-serif; font-size: 1rem; color: var(--text); outline: none; padding: 4px 0; transition: border-color 0.2s; }
+    .desc-input:focus { border-bottom-color: var(--primary); }
+    .desc-field.wide { grid-column: 1 / -1; }
+
+    /* PROFESSIONS GRID */
+    .prof-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-top: 16px; }
+    .prof-card { background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+    .prof-icon { font-size: 1.6rem; flex-shrink: 0; }
+    .prof-info { flex: 1; min-width: 0; }
+    .prof-pt { font-weight: 700; color: var(--primary); font-size: 0.95rem; }
+    .prof-en { font-size: 0.8rem; color: var(--text-muted); font-style: italic; }
+
+    /* GRAMMAR SPOTLIGHT */
+    .spotlight { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 16px 0; }
+    .spotlight h4 { font-weight: 700; color: #7d5800; margin-bottom: 8px; font-size: 1rem; }
+    .spotlight p { font-size: 0.95rem; color: #5d4200; }
+
+    /* TRANSLATION TOGGLE */
+    .ex-list { list-style: none; padding: 0; }
+    .ex-item { margin-bottom: 8px; }
+    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
+    .ex-pt { flex: 1; }
+    .pt-word { color: var(--primary); font-weight: 700; }
+    .ex-en { display: none; }
+    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
+    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
+    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
+    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
+    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+
+    /* EXERCISE BLOCKS */
+    .exercise-block { background: var(--bg); border-radius: 10px; padding: 24px; margin-top: 16px; border: 1.5px solid var(--border); }
+    .exercise-block h4 { font-weight: 700; color: var(--text); margin-bottom: 16px; font-size: 1rem; }
+
+    /* DEFINITION MATCH (drag-free: click-to-match) */
+    .def-match-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 640px) { .def-match-wrap { grid-template-columns: 1fr; } }
+    .col-title { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 8px; }
+    .def-item { background: var(--surface); border: 1.5px solid var(--border); border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; cursor: pointer; transition: all 0.15s; margin-bottom: 6px; line-height: 1.45; }
+    .def-item.selected  { border-color: #1a5276; background: #eaf2f8; font-weight: 600; }
+    .def-item.correct   { border-color: var(--success); background: var(--trans-bg); cursor: default; }
+    .def-item.wrong     { border-color: var(--primary-light); background: #fdecea; }
+    .prof-item { background: var(--surface); border: 1.5px solid var(--border); border-radius: 8px; padding: 9px 14px; font-size: 0.95rem; cursor: pointer; transition: all 0.15s; margin-bottom: 6px; font-weight: 600; color: var(--primary); }
+    .prof-item.selected { border-color: #1a5276; background: #eaf2f8; }
+    .prof-item.correct  { border-color: var(--success); background: var(--trans-bg); color: #1a7a45; cursor: default; }
+    .prof-item.wrong    { border-color: var(--primary-light); background: #fdecea; }
+
+    /* VERB COLLOCATION MATCH */
+    .colloc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 640px) { .colloc-grid { grid-template-columns: 1fr; } }
+    .colloc-verb { font-weight: 700; color: #1a5276; }
+    .colloc-noun { color: var(--text-muted); font-style: italic; }
+
+    .check-btn { margin-top: 16px; background: #1a5276; color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+    .check-btn:hover { background: #154360; }
+    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+    .result-msg.good { color: var(--success); }
+    .result-msg.bad  { color: var(--primary); }
+
+    /* VERB-NOUN SELECT EXERCISE */
+    .colloc-list { list-style: none; padding: 0; counter-reset: cl; }
+    .colloc-item { counter-increment: cl; display: flex; align-items: center; gap: 12px; margin-bottom: 10px; background: var(--surface); border-radius: 8px; padding: 10px 16px; border: 1.5px solid var(--border); }
+    .colloc-item::before { content: counter(cl); background: #1a5276; color: white; border-radius: 50%; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 700; flex-shrink: 0; }
+    .colloc-verb-label { font-weight: 700; color: #1a5276; min-width: 80px; }
+    .colloc-select { flex: 1; padding: 8px 12px; border: 1.5px solid var(--border); border-radius: 6px; font-family: 'Open Sans', sans-serif; font-size: 0.95rem; background: var(--bg); color: var(--text); cursor: pointer; outline: none; }
+    .colloc-select.correct { border-color: var(--success); background: var(--trans-bg); }
+    .colloc-select.wrong   { border-color: var(--primary); background: #fdecea; }
+  
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="lesson-header">
+  <div class="lesson-number">Lição 17</div>
+  <h1 class="lesson-title">Profissões</h1>
+  <p class="lesson-subtitle">Jobs, Definitions & Work Expressions</p>
+  <div class="badges">
+    <span class="badge badge-level">A1</span>
+    <span class="badge badge-topic">Vocabulário</span>
+  </div>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+</div>
+
+<div class="container">
+
+  <!-- SELF-DESCRIPTION -->
+  <div class="section">
+    <h2 class="section-title" data-en="Describe Your Profession">Descreva a Sua Profissão</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Start by thinking about your own job. Fill in the fields below in Portuguese — use a dictionary if needed!</p>
+    <div class="desc-grid">
+      <div class="desc-field">
+        <div class="desc-label">Profissão</div>
+        <input class="desc-input" type="text" placeholder="Ex: engenheiro, professor…">
+      </div>
+      <div class="desc-field">
+        <div class="desc-label">Local de trabalho</div>
+        <input class="desc-input" type="text" placeholder="Ex: escritório, escola…">
+      </div>
+      <div class="desc-field">
+        <div class="desc-label">Instrumentos de trabalho</div>
+        <input class="desc-input" type="text" placeholder="Ex: computador, martelo…">
+      </div>
+      <div class="desc-field wide">
+        <div class="desc-label">Tarefas (o que faço no trabalho)</div>
+        <input class="desc-input" type="text" placeholder="Ex: escrevo emails, analiso dados, falo com clientes…">
+      </div>
+    </div>
+    <div class="spotlight" style="margin-top:20px;">
+      <h4>💡 Describing your job — key phrase</h4>
+      <p>Use <strong>«Sou + profissão»</strong> (no article!): <em>Sou médico. / Sou engenheira.</em><br>
+      Or: <strong>«Trabalho como + profissão»</strong>: <em>Trabalho como técnico de informática.</em></p>
+    </div>
+  </div>
+
+  <!-- VOCABULARY TABLE -->
+  <div class="section">
+    <h2 class="section-title" data-en="Professions — Vocabulary">Profissões — Vocabulário</h2>
+    <div class="prof-grid">
+      <div class="prof-card"><div class="prof-icon">💊</div><div class="prof-info"><div class="prof-pt">o/a farmacêutico/a</div><div class="prof-en">pharmacist</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🟡</div><div class="prof-info"><div class="prof-pt">o árbitro</div><div class="prof-en">referee / umpire</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🎬</div><div class="prof-info"><div class="prof-pt">o/a realizador/a</div><div class="prof-en">film director</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🚒</div><div class="prof-info"><div class="prof-pt">o/a bombeiro/a</div><div class="prof-en">firefighter</div></div></div>
+      <div class="prof-card"><div class="prof-icon">✈️</div><div class="prof-info"><div class="prof-pt">a hospedeira (de bordo)</div><div class="prof-en">flight attendant</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🏥</div><div class="prof-info"><div class="prof-pt">o/a enfermeiro/a</div><div class="prof-en">nurse</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🔪</div><div class="prof-info"><div class="prof-pt">o/a cirurgião/ã</div><div class="prof-en">surgeon</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🔧</div><div class="prof-info"><div class="prof-pt">o/a canalizador/a</div><div class="prof-en">plumber</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🧱</div><div class="prof-info"><div class="prof-pt">o pedreiro</div><div class="prof-en">bricklayer / builder</div></div></div>
+      <div class="prof-card"><div class="prof-icon">📰</div><div class="prof-info"><div class="prof-pt">o/a jornalista</div><div class="prof-en">journalist</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🪚</div><div class="prof-info"><div class="prof-pt">o/a carpinteiro/a</div><div class="prof-en">carpenter</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🚗</div><div class="prof-info"><div class="prof-pt">o/a mecânico/a</div><div class="prof-en">mechanic</div></div></div>
+      <div class="prof-card"><div class="prof-icon">🧵</div><div class="prof-info"><div class="prof-pt">a costureira</div><div class="prof-en">seamstress / tailor</div></div></div>
+    </div>
+
+    <div class="spotlight">
+      <h4>💡 «Alguém que…» — defining a profession</h4>
+      <p>Portuguese definitions use <strong>alguém que + verb</strong> (someone who + verb). This is also how you can describe your own job: <em>Sou alguém que trabalha com computadores.</em> (I'm someone who works with computers.)</p>
+    </div>
+
+    <!-- EXAMPLE SENTENCES -->
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.ex-list-prof')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list ex-list-prof">
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">O <span class="pt-word">farmacêutico</span> preparou o medicamento.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The pharmacist prepared the medicine.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">A <span class="pt-word">enfermeira</span> cuida dos doentes no hospital.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The nurse takes care of patients in the hospital.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">O <span class="pt-word">bombeiro</span> combateu o incêndio durante horas.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The firefighter fought the fire for hours.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">A <span class="pt-word">jornalista</span> fez uma entrevista ao primeiro-ministro.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The journalist interviewed the prime minister.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">O <span class="pt-word">canalizador</span> arranjou os canos da água.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The plumber fixed the water pipes.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">A <span class="pt-word">hospedeira</span> acolheu os passageiros com um sorriso.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The flight attendant welcomed the passengers with a smile.</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE 1: PROFESSION → DEFINITION MATCH -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 1 — Profession and Definition">Exercício 1 — Profissão e Definição</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Click a profession on the left, then its definition on the right. Each profession has exactly one match.</p>
+    <div class="exercise-block" id="def-match-ex">
+      <div class="def-match-wrap">
+        <div>
+          <div class="col-title">Profissão</div>
+          <div class="prof-item" data-pair="1" onclick="selectProf(this)">farmacêutico/a</div>
+          <div class="prof-item" data-pair="2" onclick="selectProf(this)">árbitro</div>
+          <div class="prof-item" data-pair="3" onclick="selectProf(this)">realizador/a</div>
+          <div class="prof-item" data-pair="4" onclick="selectProf(this)">bombeiro/a</div>
+          <div class="prof-item" data-pair="5" onclick="selectProf(this)">hospedeira</div>
+          <div class="prof-item" data-pair="6" onclick="selectProf(this)">enfermeiro/a</div>
+          <div class="prof-item" data-pair="7" onclick="selectProf(this)">cirurgião/ã</div>
+          <div class="prof-item" data-pair="8" onclick="selectProf(this)">canalizador/a</div>
+          <div class="prof-item" data-pair="9" onclick="selectProf(this)">pedreiro</div>
+          <div class="prof-item" data-pair="10" onclick="selectProf(this)">jornalista</div>
+          <div class="prof-item" data-pair="11" onclick="selectProf(this)">carpinteiro/a</div>
+          <div class="prof-item" data-pair="12" onclick="selectProf(this)">mecânico/a</div>
+          <div class="prof-item" data-pair="13" onclick="selectProf(this)">costureira</div>
+        </div>
+        <div>
+          <div class="col-title">Definição</div>
+          <div class="def-item" data-pair="9" onclick="selectDef(this)">Alguém que trabalha na construção com pedra, tijolo, cimento, betão.</div>
+          <div class="def-item" data-pair="10" onclick="selectDef(this)">Alguém que trabalha na área da informação num jornal, rádio ou televisão.</div>
+          <div class="def-item" data-pair="6" onclick="selectDef(this)">Alguém que cuida dos doentes.</div>
+          <div class="def-item" data-pair="1" onclick="selectDef(this)">Alguém que prepara medicamentos ou dirige uma farmácia.</div>
+          <div class="def-item" data-pair="11" onclick="selectDef(this)">Alguém que faz móveis.</div>
+          <div class="def-item" data-pair="2" onclick="selectDef(this)">Alguém que faz cumprir as regras dos jogos de futebol, futsal, etc.</div>
+          <div class="def-item" data-pair="3" onclick="selectDef(this)">Alguém que realiza filmes.</div>
+          <div class="def-item" data-pair="13" onclick="selectDef(this)">Alguém que faz arranjos em roupa.</div>
+          <div class="def-item" data-pair="5" onclick="selectDef(this)">Alguém que acolhe os passageiros no avião.</div>
+          <div class="def-item" data-pair="4" onclick="selectDef(this)">Alguém que combate os incêndios.</div>
+          <div class="def-item" data-pair="8" onclick="selectDef(this)">Alguém que coloca ou arranja os canos da água ou do gás.</div>
+          <div class="def-item" data-pair="7" onclick="selectDef(this)">Alguém que opera um doente.</div>
+          <div class="def-item" data-pair="12" onclick="selectDef(this)">Alguém que repara uma avaria num automóvel.</div>
+        </div>
+      </div>
+      <div id="def-result" class="result-msg"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 2: VERB-NOUN COLLOCATIONS -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 2 — Verb Expressions">Exercício 2 — Expressões com Verbos</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:8px;">Match each verb to the noun it goes with in Portuguese. Choose from the dropdown.</p>
+
+    <div class="spotlight" style="margin-top:0; margin-bottom:16px;">
+      <h4>💡 These are called <em>colocações</em> (collocations)</h4>
+      <p>Some verb-noun combinations are fixed in Portuguese — you don't just <em>translate</em> them, you learn them together:<br>
+      <strong>atender o telefone</strong> (not *responder), <strong>cortar a relva</strong> (not *aparar — in EP), <strong>limpar o pó</strong> (to dust).</p>
+    </div>
+
+    <div class="exercise-block" id="colloc-ex">
+      <ul class="colloc-list">
+        <li class="colloc-item">
+          <span class="colloc-verb-label">escrever</span>
+          <select class="colloc-select" data-answer="um email">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">limpar</span>
+          <select class="colloc-select" data-answer="o pó">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">pintar</span>
+          <select class="colloc-select" data-answer="a parede">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">marcar</span>
+          <select class="colloc-select" data-answer="uma entrevista">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">fazer</span>
+          <select class="colloc-select" data-answer="análises">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">apanhar</span>
+          <select class="colloc-select" data-answer="a fruta">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">grelhar</span>
+          <select class="colloc-select" data-answer="o peixe">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">cortar</span>
+          <select class="colloc-select" data-answer="a relva">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">reparar</span>
+          <select class="colloc-select" data-answer="o carro">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+        <li class="colloc-item">
+          <span class="colloc-verb-label">atender</span>
+          <select class="colloc-select" data-answer="o telefone">
+            <option value="">Escolha…</option>
+            <option>uma entrevista</option>
+            <option>análises</option>
+            <option>o pó</option>
+            <option>o peixe</option>
+            <option>o telefone</option>
+            <option>um email</option>
+            <option>a relva</option>
+            <option>a parede</option>
+            <option>o carro</option>
+            <option>a fruta</option>
+          </select>
+        </li>
+      </ul>
+      <button class="check-btn" onclick="checkColloc()">Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="colloc-result" class="result-msg"></div>
+    </div>
+
+    <!-- REFERENCE LIST (shown after check) -->
+    <div id="colloc-ref" style="display:none; margin-top:20px;">
+      <h3 style="font-family:'Nunito',sans-serif; font-size:1.1rem; color:var(--text); margin-bottom:12px;">Respostas corretas</h3>
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); gap:8px;">
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">escrever</span>&nbsp;<span class="colloc-noun">um email</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">limpar</span>&nbsp;<span class="colloc-noun">o pó</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">pintar</span>&nbsp;<span class="colloc-noun">a parede</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">marcar</span>&nbsp;<span class="colloc-noun">uma entrevista</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">fazer</span>&nbsp;<span class="colloc-noun">análises</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">apanhar</span>&nbsp;<span class="colloc-noun">a fruta</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">grelhar</span>&nbsp;<span class="colloc-noun">o peixe</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">cortar</span>&nbsp;<span class="colloc-noun">a relva</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">reparar</span>&nbsp;<span class="colloc-noun">o carro</span></div>
+        <div class="ex-row" style="background:var(--trans-bg); border-radius:8px; padding:8px 14px;"><span class="colloc-verb" style="color:#1a5276;">atender</span>&nbsp;<span class="colloc-noun">o telefone</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// TRANSLATION TOGGLE
+function toggleTrans(btn) {
+  const item = btn.closest('.ex-item');
+  const en = item.querySelector('.ex-en');
+  const isVisible = en.classList.contains('visible');
+  en.classList.toggle('visible', !isVisible);
+  btn.classList.toggle('active', !isVisible);
+  btn.textContent = isVisible ? 'EN' : 'PT';
+}
+function toggleAll(btn, listSelector) {
+  const lists = document.querySelectorAll(listSelector);
+  const allVisible = [...lists].every(l =>
+    [...l.querySelectorAll('.ex-en')].every(e => e.classList.contains('visible'))
+  );
+  lists.forEach(list => {
+    list.querySelectorAll('.ex-en').forEach(en => en.classList.toggle('visible', !allVisible));
+    list.querySelectorAll('.trans-btn').forEach(b => {
+      b.classList.toggle('active', !allVisible);
+      b.textContent = allVisible ? 'EN' : 'PT';
+    });
+  });
+  btn.textContent = allVisible ? '👁 Show all translations' : '🙈 Hide all translations';
+}
+
+// DEFINITION MATCHING
+let selProf = null, selDef = null;
+let profMatched = 0;
+const TOTAL_PAIRS = 13;
+
+function tryMatch() {
+  if (!selProf || !selDef) return;
+  if (selProf.dataset.pair === selDef.dataset.pair) {
+    // Correct
+    selProf.classList.remove('selected'); selProf.classList.add('correct'); selProf.onclick = null;
+    selDef.classList.remove('selected');  selDef.classList.add('correct');  selDef.onclick = null;
+    profMatched++;
+    if (profMatched === TOTAL_PAIRS) {
+      document.getElementById('def-result').textContent = '🎉 Perfeito! Todos os pares corretos!';
+      document.getElementById('def-result').className = 'result-msg good';
+    }
+  } else {
+    // Wrong
+    selProf.classList.remove('selected'); selProf.classList.add('wrong');
+    selDef.classList.remove('selected');  selDef.classList.add('wrong');
+    const p = selProf, d = selDef;
+    setTimeout(() => { p.classList.remove('wrong'); d.classList.remove('wrong'); }, 700);
+  }
+  selProf = null; selDef = null;
+}
+
+function selectProf(el) {
+  if (el.classList.contains('correct')) return;
+  document.querySelectorAll('.prof-item.selected').forEach(e => e.classList.remove('selected'));
+  el.classList.add('selected');
+  selProf = el;
+  tryMatch();
+}
+function selectDef(el) {
+  if (el.classList.contains('correct')) return;
+  document.querySelectorAll('.def-item.selected').forEach(e => e.classList.remove('selected'));
+  el.classList.add('selected');
+  selDef = el;
+  tryMatch();
+}
+
+// COLLOCATION EXERCISE
+function checkColloc() {
+  const selects = document.querySelectorAll('#colloc-ex .colloc-select');
+  let correct = 0;
+  selects.forEach(sel => {
+    sel.classList.remove('correct', 'wrong');
+    if (!sel.value) return;
+    if (sel.value === sel.dataset.answer) { sel.classList.add('correct'); correct++; }
+    else { sel.classList.add('wrong'); }
+  });
+  const res = document.getElementById('colloc-result');
+  const total = selects.length;
+  if (correct === total) {
+    res.textContent = `🎉 Perfeito! ${correct}/${total} correto!`;
+    res.className = 'result-msg good';
+    document.getElementById('colloc-ref').style.display = 'block';
+  } else {
+    res.textContent = `${correct}/${total} correto. Tenta outra vez!`;
+    res.className = correct >= total * 0.6 ? 'result-msg good' : 'result-msg bad';
+    document.getElementById('colloc-ref').style.display = 'block';
+  }
+}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

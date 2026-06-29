@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<!--
+  LESSON: Preposições — a, de, para, em
+  NUMBER: 06
+  TOPIC: Grammar
+  LEVEL: B1
+  SOURCE: Video lesson on prepositions — time, direction, transport
+  CREATED: 2026-05-21
+  AUTHOR: Claude (Anthropic)
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 06 — Preposições</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #c0392b; --primary-light: #e74c3c; --accent: #f39c12;
+    --bg: #fdfaf6; --surface: #ffffff; --text: #2c2c2c; --text-muted: #7f8c8d;
+    --success: #27ae60; --error: #e74c3c; --border: #e8e0d5;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
+  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+  .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; }
+  .top-nav a:hover { opacity:1; }
+  .top-nav span { color:white; opacity:0.4; }
+  .hero { background:linear-gradient(135deg,#1a1a2e,#16213e,#c0392b); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
+  .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(2rem,5vw,3.5rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
+  .hero h1 em { color:var(--accent); font-style:italic; }
+  .hero p { opacity:0.8; font-size:1rem; }
+  .hero-bg { position:absolute; right:-20px; top:50%; transform:translateY(-50%); font-size:14rem; font-family:'Nunito',sans-serif; font-weight:900; opacity:0.05; pointer-events:none; }
+  main { max-width:800px; margin:0 auto; padding:50px 40px; }
+  .section { margin-bottom:48px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+
+  .rule-card { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:28px; margin-bottom:16px; }
+  .rule-card h3 { font-family:'Nunito',sans-serif; font-size:1.2rem; font-weight:700; margin-bottom:16px; display:flex; align-items:center; gap:10px; }
+  .rule-tag { background:var(--primary); color:white; font-size:0.7rem; padding:3px 10px; border-radius:4px; font-family:'Open Sans',sans-serif; font-weight:700; letter-spacing:0.05em; }
+  .example-pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+  @media(max-width:480px){ .example-pair { grid-template-columns:1fr; } }
+  .ex-box { border-radius:8px; padding:16px; }
+  .ex-box.a-box { background:#e8f4f8; border:1.5px solid #b8d9e8; }
+  .ex-box.para-box { background:#fff0e6; border:1.5px solid #f5c490; }
+  .ex-box.de-box { background:#e8f4e8; border:1.5px solid #a8d8a8; }
+  .ex-box.em-box { background:#f3e8ff; border:1.5px solid #c4a0e8; }
+  .ex-label { font-size:0.7rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:6px; opacity:0.6; }
+  .ex-pt { font-weight:600; font-size:1rem; margin-bottom:4px; }
+  .ex-pt .prep { color:var(--primary); text-decoration:underline; }
+  .ex-en { font-size:0.85rem; font-style:italic; color:var(--text-muted); }
+  .rule-note { background:#fef9f0; border:1.5px solid #f5e6c8; border-radius:8px; padding:14px 18px; font-size:0.875rem; margin-top:12px; }
+  .rule-note strong { color:var(--accent); }
+
+  .contrast-table { width:100%; border-collapse:collapse; margin-top:8px; }
+  .contrast-table th { background:var(--bg); font-size:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:var(--text-muted); padding:10px 14px; border-bottom:2px solid var(--border); text-align:left; }
+  .contrast-table td { padding:12px 14px; border-bottom:1px solid var(--border); font-size:0.9rem; }
+  .contrast-table tr:last-child td { border-bottom:none; }
+  .prep-highlight { font-weight:700; color:var(--primary); font-size:1rem; }
+
+  /* Quiz */
+  .quiz-container { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:32px; }
+  .quiz-q { margin-bottom:28px; padding-bottom:28px; border-bottom:1px solid var(--border); }
+  .quiz-q:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+  .quiz-sentence { font-size:1.05rem; line-height:1.7; margin-bottom:16px; font-weight:500; }
+  .prep-blank { display:inline-block; border-bottom:2px solid var(--primary); min-width:60px; text-align:center; }
+  .options { display:flex; flex-wrap:wrap; gap:8px; }
+  .opt-btn { background:var(--bg); border:1.5px solid var(--border); border-radius:6px; padding:8px 18px; cursor:pointer; font-family:'Open Sans',sans-serif; font-size:0.9rem; transition:all 0.2s; color:var(--text); }
+  .opt-btn:hover:not(:disabled) { border-color:var(--primary); background:#fef3f2; }
+  .opt-btn.correct { background:#d4edda; border-color:var(--success); color:#155724; font-weight:700; }
+  .opt-btn.wrong { background:#f8d7da; border-color:var(--error); color:#721c24; }
+  .q-feedback { font-size:0.85rem; margin-top:10px; min-height:18px; }
+  .q-feedback.ok { color:var(--success); font-weight:600; }
+  .q-feedback.no { color:var(--error); }
+  .score-bar { background:var(--bg); border-radius:8px; padding:20px; text-align:center; margin-top:20px; display:none; }
+  .score-bar .big { font-family:'Nunito',sans-serif; font-size:3rem; font-weight:900; color:var(--primary); }
+
+  .back-btn { display:inline-flex; align-items:center; gap:6px; background:var(--primary); color:white; text-decoration:none; padding:10px 20px; border-radius:8px; font-size:0.875rem; font-weight:600; margin-top:20px; transition:background 0.2s; }
+  .back-btn:hover { background:var(--primary-light); }
+  footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="top-nav">
+  <a href="index.html">← Índice</a>
+  <span>/</span>
+  <a href="#">Lição 06</a>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="lesson-badge">📐 Lição 06 · Gramática · B1</div>
+    <h1><em>Preposições</em><br>a, de, para, em</h1>
+    <p>Tempo, direção e transportes — um dos pontos mais importantes da gramática portuguesa</p>
+  </div>
+  <div class="hero-bg">prep</div>
+</div>
+
+<main>
+
+  <!-- TEMPO -->
+  <div class="section">
+    <div class="section-label">1 — Tempo (Time)</div>
+    <div class="rule-card">
+      <h3 data-en="Time — Hours and time periods"><span class="rule-tag">TEMPO</span> Horas e períodos</h3>
+      <div class="example-pair">
+        <div class="ex-box a-box">
+          <div class="ex-label">às — clock times</div>
+          <div class="ex-pt">Acordo <span class="prep">às</span> 8 horas.</div>
+          <div class="ex-en">I wake up at 8 o'clock.</div>
+        </div>
+        <div class="ex-box de-box">
+          <div class="ex-label">de...a — ranges</div>
+          <div class="ex-pt">Trabalho <span class="prep">de</span> segunda <span class="prep">a</span> sexta.</div>
+          <div class="ex-en">I work from Monday to Friday.</div>
+        </div>
+      </div>
+      <div class="rule-note">⚠️ <strong>às</strong> = a + as (contraction). Always used with clock times: <em>às 9h, às três da tarde, à meia-noite</em>. Exception: <em>à uma hora</em> (1 o'clock — feminine singular).</div>
+    </div>
+  </div>
+
+  <!-- DIREÇÃO -->
+  <div class="section">
+    <div class="section-label">2 — Direção (Direction)</div>
+    <div class="rule-card">
+      <h3><span class="rule-tag">DIREÇÃO</span> The key distinction</h3>
+      <div class="example-pair">
+        <div class="ex-box para-box">
+          <div class="ex-label">para — longa permanência</div>
+          <div class="ex-pt">Ele vem <span class="prep">para</span> Lisboa.</div>
+          <div class="ex-en">He's coming to Lisbon (to stay).</div>
+        </div>
+        <div class="ex-box a-box">
+          <div class="ex-label">a/ao/à — curta permanência</div>
+          <div class="ex-pt">Vou <span class="prep">ao</span> supermercado.</div>
+          <div class="ex-en">I'm going to the supermarket (briefly).</div>
+        </div>
+      </div>
+      <table class="contrast-table">
+        <tr><th>Situation</th><th>Use</th><th>Example</th></tr>
+        <tr><td>Moving city / emigrating</td><td><span class="prep-highlight">para</span></td><td><em>Fui para Paris.</em> (I moved to Paris)</td></tr>
+        <tr><td>Holiday / long trip</td><td><span class="prep-highlight">para</span></td><td><em>Vou para o Algarve uma semana.</em></td></tr>
+        <tr><td>Short visit, coming back</td><td><span class="prep-highlight">a</span></td><td><em>Fui a Paris.</em> (I visited Paris)</td></tr>
+        <tr><td>Shop / doctor / bank</td><td><span class="prep-highlight">a</span></td><td><em>Vou ao médico.</em></td></tr>
+        <tr><td>Hospital (admitted)</td><td><span class="prep-highlight">para</span></td><td><em>Foi para o hospital.</em></td></tr>
+      </table>
+      <div class="rule-note">💡 <strong>ao</strong> = a + o (masc.) | <strong>à</strong> = a + a (fem.) | <strong>aos/às</strong> = plural</div>
+    </div>
+  </div>
+
+  <!-- TRANSPORTES -->
+  <div class="section">
+    <div class="section-label">3 — Meios de Transporte</div>
+    <div class="rule-card">
+      <h3><span class="rule-tag">TRANSPORTE</span> de vs. no/na</h3>
+      <div class="example-pair">
+        <div class="ex-box de-box">
+          <div class="ex-label">de — general mode</div>
+          <div class="ex-pt">Vamos <span class="prep">de</span> metro.</div>
+          <div class="ex-en">We're going by metro.</div>
+        </div>
+        <div class="ex-box em-box">
+          <div class="ex-label">no/na — specific vehicle/line</div>
+          <div class="ex-pt">Vamos <span class="prep">no</span> metro da linha amarela.</div>
+          <div class="ex-en">We're going on the yellow line metro.</div>
+        </div>
+      </div>
+      <table class="contrast-table">
+        <tr><th>Transport</th><th>General (de)</th><th>Specific (no/na)</th></tr>
+        <tr><td>Metro</td><td><em>de metro</em></td><td><em>no metro da linha azul</em></td></tr>
+        <tr><td>Bus</td><td><em>de autocarro</em></td><td><em>no autocarro 15</em></td></tr>
+        <tr><td>Train</td><td><em>de comboio</em></td><td><em>no comboio das 9h</em></td></tr>
+        <tr><td>Car</td><td><em>de carro</em></td><td><em>no carro do João</em></td></tr>
+        <tr><td>Plane</td><td><em>de avião</em></td><td><em>no voo TAP 123</em></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="section">
+    <div class="section-label">Exercício — Escolha a Preposição Correta</div>
+    <div class="quiz-container">
+      <div id="prep-quiz"></div>
+            <button class="btn-answer" onclick="showAllAnswers()">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAllAnswers()">✕ Limpar</button>
+      <div class="score-bar" id="score-bar">
+        <div class="big" id="score-num"></div>
+        <p id="score-msg"></p>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Voltar ao índice</a>
+</main>
+<footer>Português Europeu · Lição 06 · 2026-05-21</footer>
+
+<script>
+const qs = [
+  { s: 'Vou ___ cinema.', blank: '___', opts: ['ao','para o','de','no'], ans: 0, exp: '"ao" (a + o) — going briefly to the cinema and returning. Short stay → "a".' },
+  { s: 'Ela foi ___ Alemanha trabalhar.', blank: '___', opts: ['a','na','para','de'], ans: 2, exp: '"para" — she went to Germany to work/live. Long stay → "para".' },
+  { s: 'Acordo ___ 7 horas.', blank: '___', opts: ['a','às','de','nas'], ans: 1, exp: '"às" (a + as) — always used with clock times.' },
+  { s: 'Vamos ___ autocarro.', blank: '___', opts: ['no','para o','de','ao'], ans: 2, exp: '"de" — general mode of transport: de autocarro, de metro, de comboio.' },
+  { s: 'Trabalho ___ segunda ___ sexta.', blank: '___...___', opts: ['de / a','a / de','para / a','em / a'], ans: 0, exp: '"de / a" — range of time: de segunda a sexta (from Monday to Friday).' },
+  { s: 'Fui ___ Paris de férias. (short trip, came back)', blank: '___', opts: ['para','a','na','de'], ans: 1, exp: '"a" — visited Paris and returned. Short stay → "a".' },
+  { s: 'Vou ___ médico agora.', blank: '___', opts: ['para o','ao','de','no'], ans: 1, exp: '"ao" — short visit to the doctor. Short stay → "a" (contracted to "ao").' },
+  { s: 'Ele foi ___ hospital. (admitted, staying)', blank: '___', opts: ['ao','a','para o','de'], ans: 2, exp: '"para o" — admitted to hospital, staying. Long stay → "para".' },
+];
+
+let answered = 0, correct = 0;
+
+function buildQuiz() {
+  const c = document.getElementById('prep-quiz');
+  qs.forEach((q,i) => {
+    const d = document.createElement('div');
+    d.className = 'quiz-q';
+    d.id = 'pq'+i;
+    d.innerHTML = `<div class="quiz-sentence">${i+1}. ${q.s.replace('___','<span class="prep-blank">___</span>')}</div>
+      <div class="options">${q.opts.map((o,j)=>`<button class="opt-btn" onclick="pick(${i},${j})">${o}</button>`).join('')}</div>
+      <div class="q-feedback" id="pf${i}"></div>`;
+    c.appendChild(d);
+  });
+}
+
+function pick(qi, oi) {
+  const q = qs[qi];
+  const btns = document.querySelectorAll(`#pq${qi} .opt-btn`);
+  btns.forEach(b => b.disabled = true);
+  btns[oi].classList.add(oi === q.ans ? 'correct' : 'wrong');
+  if (oi !== q.ans) btns[q.ans].classList.add('correct');
+  const fb = document.getElementById('pf'+qi);
+  fb.className = 'q-feedback ' + (oi === q.ans ? 'ok' : 'no');
+  fb.textContent = (oi === q.ans ? '✓ ' : '✗ ') + q.exp;
+  if (oi === q.ans) correct++;
+  answered++;
+  if (answered === qs.length) {
+    const bar = document.getElementById('score-bar');
+    bar.style.display = 'block';
+    document.getElementById('score-num').textContent = correct + '/' + qs.length;
+    const msgs = ['Continua a estudar! 📚','Bom começo! 👍','Muito bem! ⭐','Excelente domínio! 🎉'];
+    document.getElementById('score-msg').textContent = msgs[Math.floor(correct/qs.length * 3.99)|0];
+    bar.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+}
+
+buildQuiz();
+
+// ── TRANSLATION RETROFIT ──
+(function() {
+  const style = document.createElement('style');
+  style.textContent = `
+    .ex-en { display: none !important; }
+    .ex-en.trans-visible { display: block !important; font-size: 0.88rem; font-style: italic; color: #3a8c5c; background: #eaf6f0; border-left: 3px solid #a8d8bb; border-radius: 0 6px 6px 0; padding: 5px 10px; margin-top: 4px; }
+    .trans-toggle-btn { display: block; background: none; border: 1.5px solid #e8e0d5; border-radius: 5px; padding: 2px 9px; font-size: 0.75rem; font-weight: 700; color: #7f8c8d; cursor: pointer; margin-top: 5px; font-family: 'Open Sans', sans-serif; transition: all 0.18s; }
+    .trans-toggle-btn:hover, .trans-toggle-btn.active { border-color: #27ae60; color: #27ae60; background: #eaf6f0; }
+    .rule-card-trans-header { display: flex; justify-content: flex-end; margin-bottom: 10px; }
+    .btn-showall-retro { background: none; border: 1.5px solid #e8e0d5; border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: #7f8c8d; cursor: pointer; }
+    .btn-showall-retro:hover { border-color: #27ae60; color: #27ae60; }
+  `;
+  document.head.appendChild(style);
+
+  document.querySelectorAll('.ex-en').forEach(en => {
+    const btn = document.createElement('button');
+    btn.className = 'trans-toggle-btn';
+    btn.textContent = 'EN ▾';
+    btn.onclick = function() {
+      const vis = en.classList.contains('trans-visible');
+      en.classList.toggle('trans-visible', !vis);
+      btn.classList.toggle('active', !vis);
+      btn.textContent = vis ? 'EN ▾' : 'PT ▴';
+    };
+    en.parentNode.insertBefore(btn, en);
+  });
+
+  document.querySelectorAll('.rule-card').forEach(card => {
+    const ens = card.querySelectorAll('.ex-en');
+    if (!ens.length) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'rule-card-trans-header';
+    const btn = document.createElement('button');
+    btn.className = 'btn-showall-retro';
+    btn.textContent = '👁 Show all translations';
+    btn.onclick = function() {
+      const allVis = [...ens].every(e => e.classList.contains('trans-visible'));
+      ens.forEach(e => e.classList.toggle('trans-visible', !allVis));
+      card.querySelectorAll('.trans-toggle-btn').forEach(b => { b.classList.toggle('active', !allVis); b.textContent = allVis ? 'EN ▾' : 'PT ▴'; });
+      btn.textContent = allVis ? '👁 Show all translations' : '🙈 Hide translations';
+    };
+    wrap.appendChild(btn);
+    const h3 = card.querySelector('h3');
+    if (h3 && h3.nextSibling) { card.insertBefore(wrap, h3.nextSibling); } else { card.appendChild(wrap); }
+  });
+})();
+
+function showAllAnswers() {
+  qs.forEach(function(q, i) {
+    var btns = document.querySelectorAll('#pq' + i + ' .opt-btn');
+    btns.forEach(function(b) { b.disabled = true; });
+    if (btns[q.ans]) btns[q.ans].classList.add('correct');
+  });
+}
+
+function clearAllAnswers() {
+  qs.forEach(function(q, i) {
+    var btns = document.querySelectorAll('#pq' + i + ' .opt-btn');
+    btns.forEach(function(b) { b.disabled = false; b.classList.remove('correct', 'wrong'); });
+    var fb = document.getElementById('pf' + i);
+    if (fb) { fb.textContent = ''; fb.className = 'q-feedback'; }
+  });
+  answered = 0; correct = 0;
+  var bar = document.getElementById('score-bar');
+  if (bar) bar.style.display = 'none';
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

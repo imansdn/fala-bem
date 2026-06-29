@@ -1,0 +1,726 @@
+<!--
+  LESSON: O Corpo Humano — Body Parts Vocabulary
+  NUMBER: 13
+  TOPIC: Vocabulary
+  LEVEL: A1
+  SOURCE: CESAE Digital — Module 6454 "O Corpo Humano, Saúde e Serviços" (A1 Exam)
+  CREATED: 2026-06-25
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lição 13 — O Corpo Humano</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #c0392b;
+      --primary-light: #e74c3c;
+      --accent: #f39c12;
+      --bg: #fdfaf6;
+      --surface: #ffffff;
+      --text: #2c2c2c;
+      --text-muted: #7f8c8d;
+      --success: #27ae60;
+      --border: #e8e0d5;
+      --trans-bg: #eaf6f0;
+      --trans-border: #a8d8bb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
+
+    /* HEADER */
+    .lesson-header { background: linear-gradient(135deg, var(--primary) 0%, #922b21 100%); color: white; padding: 48px 24px 36px; text-align: center; }
+    .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
+    .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+    .lesson-subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 20px; }
+    .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .badge { padding: 4px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; }
+    .badge-level { background: rgba(255,255,255,0.2); }
+    .badge-topic { background: var(--accent); color: #5d3a00; }
+    .back-link { display: inline-block; margin-top: 20px; color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.88rem; }
+    .back-link:hover { color: white; }
+
+    /* LAYOUT */
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+    .section { background: var(--surface); border-radius: 14px; padding: 32px; margin-bottom: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .section-title { font-family: 'Nunito', sans-serif; font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .section-title::after { content: ''; flex: 1; height: 2px; background: var(--border); }
+
+    /* BODY DIAGRAM */
+    .body-diagram-wrap { display: flex; justify-content: center; margin: 24px 0; }
+    svg.body-fig { max-width: 320px; width: 100%; }
+
+    /* VOCABULARY TABLE */
+    .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; margin-top: 16px; }
+    .vocab-card { background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; padding: 10px 14px; display: flex; flex-direction: column; }
+    .vocab-pt { font-weight: 700; color: var(--primary); font-size: 1rem; }
+    .vocab-en { font-size: 0.85rem; color: var(--text-muted); font-style: italic; }
+    .vocab-gender { font-size: 0.75rem; color: var(--accent); font-weight: 600; }
+
+    /* GRAMMAR SPOTLIGHT */
+    .spotlight { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 16px 0; }
+    .spotlight h4 { font-weight: 700; color: #7d5800; margin-bottom: 8px; font-size: 1rem; }
+    .spotlight p { font-size: 0.95rem; color: #5d4200; }
+
+    /* EXAMPLE SENTENCES */
+    .ex-list { list-style: none; padding: 0; }
+    .ex-item { margin-bottom: 8px; }
+    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
+    .ex-pt { flex: 1; }
+    .pt-word { color: var(--primary); font-weight: 700; }
+    .ex-en { display: none; }
+    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
+    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
+    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
+    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
+    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+
+    /* EXERCISES */
+    .exercise-block { background: var(--bg); border-radius: 10px; padding: 22px; margin-top: 16px; border: 1.5px solid var(--border); }
+    .exercise-block h4 { font-weight: 700; color: var(--text); margin-bottom: 16px; font-size: 1rem; }
+    .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 600px) { .match-grid { grid-template-columns: 1fr; } }
+    .match-col { display: flex; flex-direction: column; gap: 8px; }
+    .match-col-title { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 4px; }
+    .match-item { background: var(--surface); border: 1.5px solid var(--border); border-radius: 8px; padding: 8px 14px; font-size: 0.95rem; cursor: pointer; transition: all 0.15s; user-select: none; }
+    .match-item.selected { border-color: var(--primary); background: #fdf0ee; color: var(--primary); font-weight: 600; }
+    .match-item.correct { border-color: var(--success); background: var(--trans-bg); color: #1a7a45; }
+    .match-item.wrong { border-color: var(--primary-light); background: #fdecea; color: var(--primary); }
+    .match-item.disabled { cursor: default; }
+    .check-btn { margin-top: 16px; background: var(--primary); color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+    .check-btn:hover { background: var(--primary-light); }
+    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+    .result-msg.good { color: var(--success); }
+    .result-msg.bad { color: var(--primary); }
+
+    /* CATEGORISE EXERCISE */
+    .category-section { margin-top: 20px; }
+    .cat-label { font-weight: 700; color: var(--primary); font-size: 0.9rem; margin-bottom: 8px; }
+    .word-bank { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .word-chip { background: var(--surface); border: 1.5px solid var(--border); border-radius: 20px; padding: 5px 14px; font-size: 0.9rem; cursor: pointer; transition: all 0.15s; }
+    .word-chip:hover { border-color: var(--primary); color: var(--primary); }
+    .word-chip.used { opacity: 0.35; cursor: default; pointer-events: none; }
+    .drop-zone { min-height: 48px; border: 2px dashed var(--border); border-radius: 8px; padding: 10px; display: flex; flex-wrap: wrap; gap: 6px; transition: border-color 0.2s; }
+    .drop-zone.has-items { border-style: solid; border-color: var(--success); background: var(--trans-bg); }
+    .placed-chip { background: var(--surface); border: 1.5px solid var(--success); border-radius: 20px; padding: 4px 12px; font-size: 0.88rem; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+    .placed-chip .remove-x { color: var(--primary); font-weight: 700; font-size: 0.8rem; }
+    .cat-row { margin-bottom: 16px; }
+  
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="lesson-header">
+  <div class="lesson-number">Lição 13</div>
+  <h1 class="lesson-title">O Corpo Humano</h1>
+  <p class="lesson-subtitle">The Human Body — Parts and vocabulary</p>
+  <div class="badges">
+    <span class="badge badge-level">A1</span>
+    <span class="badge badge-topic">Vocabulário</span>
+  </div>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+</div>
+
+<div class="container">
+
+  <!-- BODY DIAGRAM -->
+  <div class="section">
+    <h2 class="section-title" data-en="The Human Body">O Corpo Humano</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Study the labelled diagram, then practise with the exercises below.</p>
+    <div class="body-diagram-wrap">
+      <svg class="body-fig" viewBox="0 0 320 500" xmlns="http://www.w3.org/2000/svg" font-family="Open Sans, sans-serif" font-size="12">
+        <!-- Figure -->
+        <!-- Head -->
+        <circle cx="160" cy="55" r="40" fill="#f9d9c7" stroke="#c0392b" stroke-width="2"/>
+        <!-- Ear -->
+        <ellipse cx="122" cy="57" rx="7" ry="11" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.5"/>
+        <!-- Eye -->
+        <ellipse cx="147" cy="50" rx="5" ry="4" fill="#2c2c2c"/>
+        <ellipse cx="173" cy="50" rx="5" ry="4" fill="#2c2c2c"/>
+        <!-- Nose -->
+        <path d="M160 54 q-6 10 -4 14 q4 3 8 0 q2-4-4-14" fill="#e8b89a" stroke="#c9956a" stroke-width="1"/>
+        <!-- Mouth -->
+        <path d="M148 72 q12 8 24 0" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round"/>
+        <!-- Teeth hint -->
+        <path d="M152 73 q8 5 16 0" fill="white" stroke="none"/>
+        <!-- Neck -->
+        <rect x="148" y="93" width="24" height="20" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.5"/>
+        <!-- Torso -->
+        <rect x="110" y="113" width="100" height="110" rx="14" fill="#f9d9c7" stroke="#c0392b" stroke-width="2"/>
+        <!-- Chest mark -->
+        <text x="160" y="155" text-anchor="middle" fill="#c0392b" font-size="9" font-weight="700">o peito</text>
+        <!-- Belly -->
+        <ellipse cx="160" cy="195" rx="18" ry="14" fill="#f5c8a8" stroke="#c9956a" stroke-width="1.2"/>
+        <!-- Left arm -->
+        <rect x="72" y="113" width="36" height="95" rx="16" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.8"/>
+        <!-- Left hand / fingers hint -->
+        <ellipse cx="90" cy="215" rx="14" ry="10" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.5"/>
+        <!-- Right arm -->
+        <rect x="212" y="113" width="36" height="95" rx="16" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.8"/>
+        <!-- Right hand -->
+        <ellipse cx="230" cy="215" rx="14" ry="10" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.5"/>
+        <!-- Shoulder marks -->
+        <circle cx="115" cy="118" r="10" fill="#f5c8a8" stroke="#c0392b" stroke-width="1.5"/>
+        <circle cx="205" cy="118" r="10" fill="#f5c8a8" stroke="#c0392b" stroke-width="1.5"/>
+        <!-- Left leg -->
+        <rect x="118" y="225" width="42" height="130" rx="18" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.8"/>
+        <!-- Right leg -->
+        <rect x="160" y="225" width="42" height="130" rx="18" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.8"/>
+        <!-- Knee marks -->
+        <ellipse cx="139" cy="320" rx="14" ry="10" fill="#f5c8a8" stroke="#c9956a" stroke-width="1.2"/>
+        <ellipse cx="181" cy="320" rx="14" ry="10" fill="#f5c8a8" stroke="#c9956a" stroke-width="1.2"/>
+        <!-- Feet -->
+        <ellipse cx="135" cy="362" rx="18" ry="9" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.5"/>
+        <ellipse cx="183" cy="362" rx="18" ry="9" fill="#f9d9c7" stroke="#c0392b" stroke-width="1.5"/>
+
+        <!-- LABELS with lines -->
+        <!-- cabeça -->
+        <line x1="196" y1="35" x2="215" y2="22" stroke="#c0392b" stroke-width="1.2"/>
+        <text x="218" y="22" fill="#c0392b" font-weight="700">a cabeça</text>
+        <!-- olho -->
+        <line x1="175" y1="50" x2="240" y2="42" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="243" y="46" fill="#7f8c8d">o olho</text>
+        <!-- nariz -->
+        <line x1="168" y1="62" x2="240" y2="60" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="243" y="64" fill="#7f8c8d">o nariz</text>
+        <!-- boca -->
+        <line x1="170" y1="74" x2="240" y2="78" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="243" y="82" fill="#7f8c8d">a boca</text>
+        <!-- orelha -->
+        <line x1="121" y1="57" x2="50" y2="44" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="2" y="48" fill="#7f8c8d">a orelha</text>
+        <!-- cara -->
+        <line x1="140" y1="66" x2="60" y2="68" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="4" y="72" fill="#7f8c8d">a cara</text>
+        <!-- dentes -->
+        <line x1="155" y1="73" x2="60" y2="88" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="2" y="92" fill="#7f8c8d">os dentes</text>
+        <!-- pescoço -->
+        <line x1="148" y1="103" x2="60" y2="110" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="2" y="114" fill="#7f8c8d">o pescoço</text>
+        <!-- ombro left -->
+        <line x1="110" y1="118" x2="55" y2="132" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="2" y="136" fill="#7f8c8d">o ombro</text>
+        <!-- braço left -->
+        <line x1="80" y1="165" x2="40" y2="165" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="2" y="169" fill="#7f8c8d">o braço</text>
+        <!-- mão left -->
+        <line x1="82" y1="213" x2="40" y2="213" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="2" y="217" fill="#7f8c8d">a mão</text>
+        <!-- dedos right -->
+        <line x1="238" y1="213" x2="263" y2="218" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="265" y="222" fill="#7f8c8d">os dedos</text>
+        <!-- barriga -->
+        <line x1="175" y1="195" x2="240" y2="195" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="243" y="199" fill="#7f8c8d">a barriga</text>
+        <!-- perna -->
+        <line x1="176" y1="280" x2="240" y2="280" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="243" y="284" fill="#7f8c8d">a perna</text>
+        <!-- joelho -->
+        <line x1="178" y1="320" x2="240" y2="320" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="243" y="324" fill="#7f8c8d">o joelho</text>
+        <!-- pé -->
+        <line x1="127" y1="362" x2="60" y2="370" stroke="#7f8c8d" stroke-width="1"/>
+        <text x="14" y="374" fill="#7f8c8d">o pé</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- VOCABULARY TABLE -->
+  <div class="section">
+    <h2 class="section-title" data-en="Vocabulary">Vocabulário</h2>
+    <div class="vocab-grid">
+      <div class="vocab-card"><span class="vocab-pt">a cabeça</span><span class="vocab-gender">fem.</span><span class="vocab-en">head</span></div>
+      <div class="vocab-card"><span class="vocab-pt">a cara / o rosto</span><span class="vocab-gender">fem. / masc.</span><span class="vocab-en">face</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o olho</span><span class="vocab-gender">masc.</span><span class="vocab-en">eye</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o nariz</span><span class="vocab-gender">masc.</span><span class="vocab-en">nose</span></div>
+      <div class="vocab-card"><span class="vocab-pt">a boca</span><span class="vocab-gender">fem.</span><span class="vocab-en">mouth</span></div>
+      <div class="vocab-card"><span class="vocab-pt">os dentes</span><span class="vocab-gender">masc. pl.</span><span class="vocab-en">teeth</span></div>
+      <div class="vocab-card"><span class="vocab-pt">a orelha</span><span class="vocab-gender">fem.</span><span class="vocab-en">ear</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o pescoço</span><span class="vocab-gender">masc.</span><span class="vocab-en">neck</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o ombro</span><span class="vocab-gender">masc.</span><span class="vocab-en">shoulder</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o peito</span><span class="vocab-gender">masc.</span><span class="vocab-en">chest</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o braço</span><span class="vocab-gender">masc.</span><span class="vocab-en">arm</span></div>
+      <div class="vocab-card"><span class="vocab-pt">a mão</span><span class="vocab-gender">fem.</span><span class="vocab-en">hand</span></div>
+      <div class="vocab-card"><span class="vocab-pt">os dedos</span><span class="vocab-gender">masc. pl.</span><span class="vocab-en">fingers</span></div>
+      <div class="vocab-card"><span class="vocab-pt">a barriga</span><span class="vocab-gender">fem.</span><span class="vocab-en">belly / stomach</span></div>
+      <div class="vocab-card"><span class="vocab-pt">a perna</span><span class="vocab-gender">fem.</span><span class="vocab-en">leg</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o joelho</span><span class="vocab-gender">masc.</span><span class="vocab-en">knee</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o pé</span><span class="vocab-gender">masc.</span><span class="vocab-en">foot</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o estômago</span><span class="vocab-gender">masc.</span><span class="vocab-en">stomach (organ)</span></div>
+      <div class="vocab-card"><span class="vocab-pt">as costas</span><span class="vocab-gender">fem. pl.</span><span class="vocab-en">back</span></div>
+      <div class="vocab-card"><span class="vocab-pt">o ouvido</span><span class="vocab-gender">masc.</span><span class="vocab-en">inner ear</span></div>
+    </div>
+
+    <div class="spotlight" style="margin-top:24px;">
+      <h4>💡 orelha vs. ouvido</h4>
+      <p><strong>a orelha</strong> = the outer ear (the part you can see). <strong>o ouvido</strong> = the inner ear / hearing. You say <em>dores de ouvidos</em> (earache) but <em>a orelha é grande</em> (the ear is big).</p>
+    </div>
+
+    <div class="spotlight">
+      <h4>💡 Plural — irregular forms</h4>
+      <p>Most body part nouns form their plural regularly: <strong>o braço → os braços</strong>. Watch out for: <strong>a mão → as mãos</strong> and <strong>o pé → os pés</strong>.</p>
+    </div>
+  </div>
+
+  <!-- EXAMPLE SENTENCES -->
+  <div class="section">
+    <h2 class="section-title" data-en="Example Sentences">Frases de Exemplo</h2>
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.ex-list-body')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list ex-list-body">
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">Ela tem dores <span class="pt-word">de cabeça</span>.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">She has a headache.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">O João partiu <span class="pt-word">o braço</span>.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">João broke his arm.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">Ele tem os <span class="pt-word">olhos</span> azuis e a <span class="pt-word">boca</span> grande.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">He has blue eyes and a big mouth.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">Tenho dores nos <span class="pt-word">pés</span> depois de andar muito.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">My feet hurt after walking a lot.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">Ela lavou as <span class="pt-word">mãos</span> antes de comer.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">She washed her hands before eating.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">O médico examinou o seu <span class="pt-word">estômago</span>.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The doctor examined his stomach.</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE 1: MATCHING -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 1 — Matching">Exercício 1 — Correspondência</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Match each Portuguese word to its English translation. Click a word on the left, then its match on the right.</p>
+    <div class="exercise-block" id="match-ex">
+      <div class="match-grid">
+        <div class="match-col">
+          <div class="match-col-title">Português</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this)">o pescoço</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this)">a barriga</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this)">o ombro</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this)">os dentes</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this)">a orelha</div>
+          <div class="match-item" data-pair="6" onclick="selectMatch(this)">o joelho</div>
+          <div class="match-item" data-pair="7" onclick="selectMatch(this)">as costas</div>
+          <div class="match-item" data-pair="8" onclick="selectMatch(this)">o peito</div>
+        </div>
+        <div class="match-col">
+          <div class="match-col-title">English</div>
+          <div class="match-item" data-pair="5" onclick="selectMatch(this)">ear</div>
+          <div class="match-item" data-pair="1" onclick="selectMatch(this)">neck</div>
+          <div class="match-item" data-pair="7" onclick="selectMatch(this)">back</div>
+          <div class="match-item" data-pair="3" onclick="selectMatch(this)">shoulder</div>
+          <div class="match-item" data-pair="8" onclick="selectMatch(this)">chest</div>
+          <div class="match-item" data-pair="2" onclick="selectMatch(this)">belly</div>
+          <div class="match-item" data-pair="6" onclick="selectMatch(this)">knee</div>
+          <div class="match-item" data-pair="4" onclick="selectMatch(this)">teeth</div>
+        </div>
+      </div>
+      <div id="match-result" class="result-msg" style="margin-top:16px;"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 2: GENDER SORT -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 2 — Gender (Masculine / Feminine)">Exercício 2 — Género (Masculino / Feminino)</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Click each word chip to place it in the correct gender category. Click a placed word to remove it.</p>
+    <div class="exercise-block" id="sort-ex">
+      <div class="word-bank" id="word-bank">
+        <div class="word-chip" data-word="a cabeça" data-gender="f" onclick="placeWord(this)">a cabeça</div>
+        <div class="word-chip" data-word="o nariz" data-gender="m" onclick="placeWord(this)">o nariz</div>
+        <div class="word-chip" data-word="a boca" data-gender="f" onclick="placeWord(this)">a boca</div>
+        <div class="word-chip" data-word="o ombro" data-gender="m" onclick="placeWord(this)">o ombro</div>
+        <div class="word-chip" data-word="a barriga" data-gender="f" onclick="placeWord(this)">a barriga</div>
+        <div class="word-chip" data-word="o pescoço" data-gender="m" onclick="placeWord(this)">o pescoço</div>
+        <div class="word-chip" data-word="a perna" data-gender="f" onclick="placeWord(this)">a perna</div>
+        <div class="word-chip" data-word="o joelho" data-gender="m" onclick="placeWord(this)">o joelho</div>
+        <div class="word-chip" data-word="a orelha" data-gender="f" onclick="placeWord(this)">a orelha</div>
+        <div class="word-chip" data-word="o peito" data-gender="m" onclick="placeWord(this)">o peito</div>
+      </div>
+      <div class="cat-row">
+        <div class="cat-label">♂ Masculino (o / os)</div>
+        <div class="drop-zone" id="zone-m"></div>
+      </div>
+      <div class="cat-row">
+        <div class="cat-label">♀ Feminino (a / as)</div>
+        <div class="drop-zone" id="zone-f"></div>
+      </div>
+      <button class="check-btn" onclick="checkGender()">Verificar</button>
+      <button class="btn-answer" onclick="showGenderAnswers()">👁 Ver respostas (género)</button>
+        <button class="btn-clear" onclick="clearGenderAnswers()">✕ Limpar</button>
+      <div id="sort-result" class="result-msg"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// TRANSLATION TOGGLE
+function toggleTrans(btn) {
+  const item = btn.closest('.ex-item');
+  const en = item.querySelector('.ex-en');
+  const isVisible = en.classList.contains('visible');
+  en.classList.toggle('visible', !isVisible);
+  btn.classList.toggle('active', !isVisible);
+  btn.textContent = isVisible ? 'EN' : 'PT';
+}
+function toggleAll(btn, listSelector) {
+  const lists = document.querySelectorAll(listSelector);
+  const allVisible = [...lists].every(l =>
+    [...l.querySelectorAll('.ex-en')].every(e => e.classList.contains('visible'))
+  );
+  lists.forEach(list => {
+    list.querySelectorAll('.ex-en').forEach(en => en.classList.toggle('visible', !allVisible));
+    list.querySelectorAll('.trans-btn').forEach(b => {
+      b.classList.toggle('active', !allVisible);
+      b.textContent = allVisible ? 'EN' : 'PT';
+    });
+  });
+  btn.textContent = allVisible ? '👁 Show all translations' : '🙈 Hide all translations';
+}
+
+// MATCHING EXERCISE
+let selectedItem = null;
+function selectMatch(el) {
+  if (el.classList.contains('correct') || el.classList.contains('disabled')) return;
+  const box = el.closest('.exercise-block');
+  if (!selectedItem) {
+    // First selection
+    selectedItem = el;
+    el.classList.add('selected');
+  } else {
+    if (selectedItem === el) { el.classList.remove('selected'); selectedItem = null; return; }
+    // Check if same side
+    const sameSide = selectedItem.parentElement === el.parentElement;
+    if (sameSide) { selectedItem.classList.remove('selected'); selectedItem = el; el.classList.add('selected'); return; }
+    // Compare pairs
+    if (selectedItem.dataset.pair === el.dataset.pair) {
+      selectedItem.classList.remove('selected'); selectedItem.classList.add('correct', 'disabled');
+      el.classList.add('correct', 'disabled');
+      selectedItem = null;
+      checkAllMatched(box);
+    } else {
+      selectedItem.classList.remove('selected'); selectedItem.classList.add('wrong');
+      el.classList.add('wrong');
+      setTimeout(() => { selectedItem && selectedItem.classList.remove('wrong'); el.classList.remove('wrong'); selectedItem = null; }, 700);
+      selectedItem = null;
+    }
+  }
+}
+function checkAllMatched(box) {
+  const items = box.querySelectorAll('.match-item');
+  const allCorrect = [...items].every(i => i.classList.contains('correct'));
+  if (allCorrect) {
+    box.querySelector('#match-result').textContent = '🎉 Perfeito! All matched correctly!';
+    box.querySelector('#match-result').className = 'result-msg good';
+  }
+}
+
+// GENDER SORT
+const placements = {}; // word -> zone id
+function placeWord(chip) {
+  if (chip.classList.contains('used')) return;
+  const word = chip.dataset.word;
+  const gender = chip.dataset.gender;
+  // Default to masculino, or determine by article
+  const zoneId = gender === 'm' ? 'zone-m' : 'zone-f';
+  // Toggle: if already placed, let remove handle it
+  chip.classList.add('used');
+  const zone = document.getElementById(zoneId);
+  const placed = document.createElement('div');
+  placed.className = 'placed-chip';
+  placed.dataset.word = word;
+  placed.innerHTML = `${word} <span class="remove-x" onclick="removeWord(this, '${word}')">✕</span>`;
+  zone.appendChild(placed);
+  zone.classList.add('has-items');
+}
+function removeWord(xBtn, word) {
+  const placed = xBtn.parentElement;
+  placed.remove();
+  // Find original chip and restore
+  document.querySelectorAll('.word-chip').forEach(c => {
+    if (c.dataset.word === word) c.classList.remove('used');
+  });
+  // Update zone class
+  const zone = placed.closest ? placed.closest('.drop-zone') : xBtn.closest('.drop-zone');
+}
+function checkGender() {
+  const zoneM = document.getElementById('zone-m');
+  const zoneF = document.getElementById('zone-f');
+  let correct = 0, total = 0;
+  // Check masculinos
+  zoneM.querySelectorAll('.placed-chip').forEach(chip => {
+    const word = chip.dataset.word;
+    const original = [...document.querySelectorAll('.word-chip')].find(c => c.dataset.word === word);
+    total++;
+    if (original && original.dataset.gender === 'm') { correct++; chip.style.borderColor = 'var(--success)'; chip.style.background = 'var(--trans-bg)'; }
+    else { chip.style.borderColor = 'var(--primary)'; chip.style.background = '#fdecea'; }
+  });
+  zoneF.querySelectorAll('.placed-chip').forEach(chip => {
+    const word = chip.dataset.word;
+    const original = [...document.querySelectorAll('.word-chip')].find(c => c.dataset.word === word);
+    total++;
+    if (original && original.dataset.gender === 'f') { correct++; chip.style.borderColor = 'var(--success)'; chip.style.background = 'var(--trans-bg)'; }
+    else { chip.style.borderColor = 'var(--primary)'; chip.style.background = '#fdecea'; }
+  });
+  const res = document.getElementById('sort-result');
+  if (total === 0) { res.textContent = 'Place the words first!'; res.className = 'result-msg bad'; return; }
+  if (correct === total && total === 10) { res.textContent = `🎉 Perfeito! ${correct}/${total} correcto!`; res.className = 'result-msg good'; }
+  else { res.textContent = `${correct}/${total} correcto — tenta outra vez!`; res.className = correct >= total*0.7 ? 'result-msg good' : 'result-msg bad'; }
+}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+function showGenderAnswers() {
+  var zoneM = document.getElementById('zone-m');
+  var zoneF = document.getElementById('zone-f');
+  document.querySelectorAll('.word-chip[data-gender]').forEach(function(chip) {
+    if (chip.classList.contains('used')) return;
+    var zone = chip.dataset.gender === 'm' ? zoneM : zoneF;
+    var placed = document.createElement('span');
+    placed.className = 'placed-chip';
+    placed.style.cssText = 'background:#eaf6f0;border-color:#27ae60';
+    placed.textContent = chip.dataset.word;
+    zone.appendChild(placed);
+    chip.classList.add('used');
+    zone.classList.add('has-items');
+  });
+}
+
+function clearGenderAnswers() {
+  ['zone-m', 'zone-f'].forEach(function(id) {
+    var zone = document.getElementById(id);
+    if (!zone) return;
+    zone.querySelectorAll('.placed-chip').forEach(function(chip) { chip.remove(); });
+    zone.classList.remove('has-items');
+  });
+  document.querySelectorAll('.word-chip').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+  var res = document.getElementById('sort-result');
+  if (res) { res.textContent = ''; res.className = 'result-msg'; }
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!--
+  LESSON: A Vida Quotidiana — Daily Routines
+  NUMBER: 19
+  TOPIC: Vocabulary / Grammar
+  LEVEL: A1/A2
+  SOURCE: Caderno de Formação PPT — Ficha Modular 2
+  CREATED: 2026-06-25
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lição 19 — A Vida Quotidiana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#c0392b;--primary-light:#e74c3c;--accent:#f39c12;--bg:#fdfaf6;--surface:#fff;--text:#2c2c2c;--text-muted:#7f8c8d;--success:#27ae60;--border:#e8e0d5;--trans-bg:#eaf6f0;--trans-border:#a8d8bb;}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text);}
+    .lesson-header{background:linear-gradient(135deg,#e67e22,#ca6f1e);color:white;padding:48px 24px 36px;text-align:center;}
+    .lesson-number{font-size:.9rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.75;margin-bottom:8px;}
+    .lesson-title{font-family:'Nunito',sans-serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:12px;}
+    .lesson-subtitle{font-size:1.1rem;opacity:.85;margin-bottom:20px;}
+    .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+    .badge{padding:4px 14px;border-radius:20px;font-size:.78rem;font-weight:700;letter-spacing:1px;}
+    .badge-level{background:rgba(255,255,255,.2);}
+    .badge-topic{background:var(--accent);color:#5d3a00;}
+    .back-link{display:inline-block;margin-top:20px;color:rgba(255,255,255,.8);text-decoration:none;font-size:.88rem;}
+    .container{max-width:860px;margin:0 auto;padding:40px 20px 60px;}
+    .section{background:var(--surface);border-radius:14px;padding:32px;margin-bottom:28px;box-shadow:0 2px 12px rgba(0,0,0,.05);}
+    .section-title{font-family:'Nunito',sans-serif;font-size:1.5rem;color:var(--primary);margin-bottom:20px;display:flex;align-items:center;gap:10px;}
+    .section-title::after{content:'';flex:1;height:2px;background:var(--border);}
+    .vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:10px;margin-top:12px;}
+    .vocab-card{background:var(--bg);border:1.5px solid var(--border);border-radius:10px;padding:10px 14px;display:flex;align-items:center;gap:10px;}
+    .vocab-icon{font-size:1.4rem;flex-shrink:0;}
+    .vocab-pt{font-weight:700;color:var(--primary);font-size:.95rem;}
+    .vocab-en{font-size:.82rem;color:var(--text-muted);font-style:italic;}
+    .spotlight{background:#fff8e1;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:14px 0;}
+    .spotlight h4{font-weight:700;color:#7d5800;margin-bottom:6px;}
+    .spotlight p{font-size:.95rem;color:#5d4200;}
+    .ex-list{list-style:none;padding:0;}
+    .ex-item{margin-bottom:8px;}
+    .ex-row{display:flex;align-items:flex-start;gap:10px;background:var(--bg);border-radius:8px;padding:10px 14px;}
+    .ex-pt{flex:1;}
+    .pt-word{color:var(--primary);font-weight:700;}
+    .ex-en{display:none;}
+    .ex-en.visible{display:block;font-size:.92rem;font-style:italic;color:#3a8c5c;background:var(--trans-bg);border-left:3px solid var(--trans-border);border-radius:0 6px 6px 0;padding:6px 12px;margin:0 0 4px;line-height:1.5;}
+    .trans-btn{flex-shrink:0;background:none;border:1.5px solid var(--border);border-radius:6px;padding:3px 9px;font-size:.78rem;font-weight:600;color:var(--text-muted);cursor:pointer;transition:all .18s;margin-top:2px;}
+    .trans-btn:hover,.trans-btn.active{border-color:var(--success);color:var(--success);background:var(--trans-bg);}
+    .trans-controls{display:flex;justify-content:flex-end;margin-bottom:12px;}
+    .btn-showall{background:none;border:1.5px solid var(--border);border-radius:6px;padding:5px 14px;font-family:'Open Sans',sans-serif;font-size:.82rem;color:var(--text-muted);cursor:pointer;}
+    .btn-showall:hover{border-color:var(--success);color:var(--success);}
+    .exercise-block{background:var(--bg);border-radius:10px;padding:22px;margin-top:14px;border:1.5px solid var(--border);}
+    .blank-input{border:none;border-bottom:2px solid var(--primary);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);min-width:110px;outline:none;padding:0 4px;transition:border-color .2s;}
+    .blank-input.correct{border-bottom-color:var(--success);color:var(--success);font-weight:700;}
+    .blank-input.wrong{border-bottom-color:var(--primary);color:var(--primary);}
+    .check-btn{margin-top:14px;background:var(--primary);color:white;border:none;border-radius:8px;padding:10px 22px;font-family:'Open Sans',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;}
+    .result-msg{margin-top:10px;font-weight:600;font-size:.95rem;}
+    .result-msg.good{color:var(--success);}
+    .result-msg.bad{color:var(--primary);}
+    .conj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:12px;}
+    .conj-table{border-radius:10px;overflow:hidden;border:1.5px solid var(--border);}
+    .conj-header{background:var(--primary);color:white;padding:9px 14px;font-weight:700;font-size:.9rem;}
+    .conj-row{display:flex;justify-content:space-between;padding:7px 14px;border-bottom:1px solid var(--border);font-size:.92rem;}
+    .conj-row:last-child{border-bottom:none;}
+    .conj-row:nth-child(even){background:var(--bg);}
+    .conj-pron{color:var(--text-muted);font-size:.86rem;}
+    .conj-form{font-weight:700;color:var(--primary);}
+    .time-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+    .time-pill{background:#eef4fb;border:1px solid #a8c4ee;border-radius:20px;padding:4px 14px;font-size:.88rem;color:#1a5276;font-weight:600;}
+  
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="lesson-header">
+  <div class="lesson-number">Lição 19 · Módulo 2</div>
+  <h1 class="lesson-title">A Vida Quotidiana</h1>
+  <p class="lesson-subtitle">Daily Routines — Reflexive Verbs, Time & Transport</p>
+  <div class="badges"><span class="badge badge-level">A1/A2</span><span class="badge badge-topic">Vocabulário + Gramática</span></div>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+</div>
+<div class="container">
+
+  <!-- DAILY ACTIVITIES -->
+  <div class="section">
+    <h2 class="section-title" data-en="Daily Activities">Atividades do Dia a Dia</h2>
+    <div class="vocab-grid">
+      <div class="vocab-card"><div class="vocab-icon">⏰</div><div><div class="vocab-pt">acordar</div><div class="vocab-en">to wake up</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">🛏️</div><div><div class="vocab-pt">levantar-se</div><div class="vocab-en">to get up</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">🚿</div><div><div class="vocab-pt">tomar um duche</div><div class="vocab-en">to have a shower</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">☕</div><div><div class="vocab-pt">tomar o pequeno-almoço</div><div class="vocab-en">to have breakfast</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">🚌</div><div><div class="vocab-pt">apanhar o autocarro</div><div class="vocab-en">to catch the bus</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">💼</div><div><div class="vocab-pt">ir para o trabalho</div><div class="vocab-en">to go to work</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">🍽️</div><div><div class="vocab-pt">almoçar / jantar</div><div class="vocab-en">to have lunch / dinner</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">🏠</div><div><div class="vocab-pt">voltar para casa</div><div class="vocab-en">to go back home</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">📺</div><div><div class="vocab-pt">ver televisão</div><div class="vocab-en">to watch TV</div></div></div>
+      <div class="vocab-card"><div class="vocab-icon">🌙</div><div><div class="vocab-pt">deitar-se</div><div class="vocab-en">to go to bed</div></div></div>
+    </div>
+    <div class="spotlight">
+      <h4 data-en="The Meals">💡 As Refeições (Meals)</h4>
+      <p><strong>o pequeno-almoço</strong> — breakfast &nbsp;·&nbsp; <strong>o almoço</strong> — lunch (12h–14h) &nbsp;·&nbsp; <strong>o lanche</strong> — afternoon snack &nbsp;·&nbsp; <strong>o jantar</strong> — dinner (19h–21h)</p>
+    </div>
+  </div>
+
+  <!-- REFLEXIVE VERBS -->
+  <div class="section">
+    <h2 class="section-title" data-en="Grammar — Reflexive Verbs">Gramática — Verbos Reflexos</h2>
+    <p style="color:var(--text-muted);font-size:.95rem;margin-bottom:14px;">Reflexive verbs use pronouns <strong>me, te, se, nos, se</strong> to show the action is done to oneself.</p>
+    <div class="conj-grid">
+      <div class="conj-table">
+        <div class="conj-header">LEVANTAR-SE</div>
+        <div class="conj-row"><span class="conj-pron">eu</span><span class="conj-form">levanto-me</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-form">levantas-te</span></div>
+        <div class="conj-row"><span class="conj-pron">ele/ela</span><span class="conj-form">levanta-se</span></div>
+        <div class="conj-row"><span class="conj-pron">nós</span><span class="conj-form">levantamo-nos</span></div>
+        <div class="conj-row"><span class="conj-pron">eles/elas</span><span class="conj-form">levantam-se</span></div>
+      </div>
+      <div class="conj-table">
+        <div class="conj-header">CHAMAR-SE</div>
+        <div class="conj-row"><span class="conj-pron">eu</span><span class="conj-form">chamo-me</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-form">chamas-te</span></div>
+        <div class="conj-row"><span class="conj-pron">ele/ela</span><span class="conj-form">chama-se</span></div>
+        <div class="conj-row"><span class="conj-pron">nós</span><span class="conj-form">chamamo-nos</span></div>
+        <div class="conj-row"><span class="conj-pron">eles/elas</span><span class="conj-form">chamam-se</span></div>
+      </div>
+      <div class="conj-table">
+        <div class="conj-header">DEITAR-SE</div>
+        <div class="conj-row"><span class="conj-pron">eu</span><span class="conj-form">deito-me</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-form">deitas-te</span></div>
+        <div class="conj-row"><span class="conj-pron">ele/ela</span><span class="conj-form">deita-se</span></div>
+        <div class="conj-row"><span class="conj-pron">nós</span><span class="conj-form">deitamo-nos</span></div>
+        <div class="conj-row"><span class="conj-pron">eles/elas</span><span class="conj-form">deitam-se</span></div>
+      </div>
+    </div>
+    <div class="spotlight" style="margin-top:16px;">
+      <h4>💡 ESTAR A + infinitivo — present continuous</h4>
+      <p>To say what's happening right now: <strong>estar a</strong> + infinitivo:<br>
+      <em>Estou a trabalhar.</em> (I'm working.) &nbsp;·&nbsp; <em>Ela está a comer.</em> (She's eating.)</p>
+    </div>
+    <div class="trans-controls"><button class="btn-showall" onclick="toggleAll(this,'.ex-list-rot')">👁 Show all translations</button></div>
+    <ul class="ex-list ex-list-rot">
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">Eu <span class="pt-word">levanto-me</span> sempre às cinco da manhã.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">I always get up at five in the morning.</div></li>
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">Como é que te <span class="pt-word">chamas</span>? <span class="pt-word">Chamo-me</span> Oleg.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">What is your name? My name is Oleg.</div></li>
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">Neste momento, ela <span class="pt-word">está a preparar</span> o jantar.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">Right now, she is preparing dinner.</div></li>
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">O Oleg <span class="pt-word">apanha</span> o comboio e o autocarro para trabalhar.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">Oleg takes the train and the bus to work.</div></li>
+    </ul>
+  </div>
+
+  <!-- FREQUENCY ADVERBS -->
+  <div class="section">
+    <h2 class="section-title" data-en="Frequency Adverbs">Advérbios de Frequência</h2>
+    <div class="time-pills">
+      <span class="time-pill">sempre — always</span>
+      <span class="time-pill">normalmente — normally</span>
+      <span class="time-pill">frequentemente — often</span>
+      <span class="time-pill">às vezes — sometimes</span>
+      <span class="time-pill">raramente — rarely</span>
+      <span class="time-pill">nunca — never</span>
+      <span class="time-pill">todos os dias — every day</span>
+      <span class="time-pill">uma vez por semana — once a week</span>
+    </div>
+  </div>
+
+  <!-- EXERCISE: DAILY ROUTINE FILL-IN -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise — Oleg's Daily Routine">Exercício — A Rotina do Oleg</h2>
+    <p style="color:var(--text-muted);font-size:.95rem;margin-bottom:8px;">Complete with: <strong>levanto-me · apanho · trabalho · tomo · como · saio · chego · frequento</strong></p>
+    <div class="exercise-block" id="ex-rot">
+      <p style="line-height:2.5;">
+        Eu <input class="blank-input" data-answer="levanto-me" style="width:130px"> sempre às cinco da manhã,
+        <input class="blank-input" data-answer="apanho" style="width:100px"> o comboio e o autocarro.
+        <input class="blank-input" data-answer="Trabalho" style="width:110px"> em Vila Franca de Xira.
+        <input class="blank-input" data-answer="Tomo" style="width:90px"> o pequeno-almoço em casa:
+        <input class="blank-input" data-answer="como" style="width:90px"> uma sandes e bebo um chá.
+        <input class="blank-input" data-answer="Saio" style="width:80px"> de casa às oito menos dez e
+        <input class="blank-input" data-answer="chego" style="width:90px"> ao trabalho às nove horas.
+        À tarde, <input class="blank-input" data-answer="frequento" style="width:120px"> o curso de PPT.
+      </p>
+      <button class="check-btn" onclick="checkFITB('ex-rot')">Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="ex-rot-result" class="result-msg"></div>
+    </div>
+  </div>
+
+</div>
+<script>
+function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
+function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
+function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

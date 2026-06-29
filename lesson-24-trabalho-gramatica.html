@@ -1,0 +1,435 @@
+<!-- 
+  Lesson 24: Profissões e Trabalho — Gramática
+  Module 7 | Level A2 | Topic: Gramática
+  Portuguese for Immigrants — lesson-24-trabalho-gramatica.html
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 24 – Profissões e Trabalho: Gramática</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary:#c0392b; --primary-light:#e74c3c; --accent:#f39c12;
+  --bg:#fdfaf6; --surface:#fff; --text:#2c2c2c; --text-muted:#7f8c8d;
+  --success:#27ae60; --border:#e8e0d5; --trans-bg:#eaf6f0; --trans-border:#a8d8bb;
+  --h-color:#2e4057;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text)}
+.header{background:linear-gradient(135deg,#2e4057,#1a2535);color:#fff;padding:2.5rem 2rem;text-align:center}
+.header h1{font-family:'Nunito',sans-serif;font-size:2.2rem;margin-bottom:.3rem}
+.header .meta{opacity:.85;font-size:.95rem;display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+.back-link{display:inline-block;color:#fff;text-decoration:none;margin-bottom:1rem;opacity:.85;font-size:.95rem}
+.back-link:hover{opacity:1}
+.container{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.section{background:var(--surface);border-radius:12px;border:1px solid var(--border);padding:2rem;margin-bottom:2rem}
+.section h2{font-family:'Nunito',sans-serif;color:var(--primary);font-size:1.5rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:2px solid var(--border)}
+.section h3{font-family:'Nunito',sans-serif;color:var(--h-color);font-size:1.1rem;margin:1.2rem 0 .6rem}
+.profile-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-bottom:.8rem}
+.profile-card{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1rem 1.2rem}
+.profile-card h4{font-family:'Nunito',sans-serif;color:var(--h-color);margin-bottom:.5rem;font-size:1rem}
+.profile-card ul{list-style:none;padding:0;font-size:.92rem}
+.profile-card ul li::before{content:"• ";color:var(--primary)}
+table{width:100%;border-collapse:collapse;margin:.8rem 0}
+th{background:var(--h-color);color:#fff;padding:.6rem .9rem;text-align:left;font-size:.92rem}
+td{padding:.55rem .9rem;border-bottom:1px solid var(--border);font-size:.95rem}
+tr:nth-child(even) td{background:#f5f7fa}
+.highlight-cell{font-weight:700;color:var(--primary)}
+.grammar-box{background:#f0f2f5;border-left:4px solid var(--h-color);border-radius:0 8px 8px 0;padding:1rem 1.2rem;margin:.8rem 0}
+.grammar-box .label{font-weight:700;color:var(--h-color);font-size:.9rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+.prep-box{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem;margin:.8rem 0}
+.prep-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.9rem 1.1rem}
+.prep-card .verb{font-weight:700;color:var(--primary);font-size:1.05rem;margin-bottom:.3rem}
+.prep-card .examples{font-size:.9rem;color:var(--text-muted)}
+.ex-list{list-style:none;padding:0}
+.ex-item{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.9rem 1rem;margin-bottom:.7rem;display:flex;align-items:flex-start;gap:.7rem}
+.ex-pt{font-weight:600;flex:1}
+.ex-en{display:none;color:var(--text-muted);font-style:italic;margin-top:.3rem;font-size:.95rem}
+.ex-en.visible{display:block}
+.trans-btn{background:none;border:1px solid var(--h-color);border-radius:6px;color:var(--h-color);cursor:pointer;font-size:.82rem;font-weight:700;padding:.2rem .55rem;white-space:nowrap;transition:all .2s;flex-shrink:0;margin-top:.15rem}
+.trans-btn.active,.trans-btn:hover{background:var(--h-color);color:#fff}
+.btn-showall{background:var(--primary);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.55rem 1.2rem;margin-bottom:1rem;transition:background .2s}
+.btn-showall:hover{background:var(--primary-light)}
+.fitb-block{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.5rem;margin-top:.8rem}
+.fitb-item{margin-bottom:.9rem;line-height:2}
+.blank-input{border:none;border-bottom:2px solid var(--h-color);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);width:80px;text-align:center;padding:.1rem .3rem;outline:none}
+.blank-input.correct{border-color:var(--success);background:#eaf7ef;color:var(--success)}
+.blank-input.wrong{border-color:var(--primary-light);background:#fef0ee;color:var(--primary-light)}
+.check-btn{background:var(--h-color);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.5rem 1.2rem;margin-top:.8rem;transition:background .2s}
+.check-btn:hover{background:#1a2535}
+.result-msg{margin-top:.7rem;font-weight:700;font-size:1rem;padding:.5rem .9rem;border-radius:8px;display:inline-block}
+.result-msg.good{background:#eaf7ef;color:var(--success)}
+.result-msg.bad{background:#fef0ee;color:var(--primary-light)}
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="header">
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <h1>Lição 24 — Profissões e Trabalho: Gramática</h1>
+  <div class="meta">
+    <span>💼 Módulo 7</span>
+    <span>🎯 Nível A2</span>
+    <span>📖 Gramática</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- VOCAB: Profession profiles -->
+  <div class="section">
+    <h2 data-en="Profession Profiles">👷 Perfis de Profissões</h2>
+    <div class="profile-grid">
+      <div class="profile-card">
+        <h4>🍽️ Empregado/a de Mesa</h4>
+        <ul>
+          <li>local: restaurante / café</li>
+          <li>objetos: bandeja, bloco</li>
+          <li>servir à mesa</li>
+          <li>pôr a mesa</li>
+        </ul>
+      </div>
+      <div class="profile-card">
+        <h4>💻 Secretária / Secretário</h4>
+        <ul>
+          <li>local: escritório</li>
+          <li>objetos: computador, telefone</li>
+          <li>marcar reuniões</li>
+          <li>escrever relatórios</li>
+        </ul>
+      </div>
+      <div class="profile-card">
+        <h4>🩺 Médico / Médica</h4>
+        <ul>
+          <li>local: hospital / clínica</li>
+          <li>objetos: estetoscópio, bata</li>
+          <li>observar doentes</li>
+          <li>passar receitas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR: Pretérito Perfeito regular -->
+  <div class="section">
+    <h2 data-en="Grammar: Simple Past — Regular Verbs">📖 Gramática: Pretérito Perfeito Simples — Verbos Regulares</h2>
+    <div class="grammar-box">
+      <div class="label" data-en="Formation / How to form it">Formação</div>
+      <p>Radical do infinitivo + terminações específicas de cada conjugação.</p>
+    </div>
+    <table>
+      <tr><th data-en="Person (grammatical)">Pessoa</th><th>falar (-ar)</th><th>comer (-er)</th><th>partir (-ir)</th></tr>
+      <tr><td>eu</td><td class="highlight-cell">falei</td><td class="highlight-cell">comi</td><td class="highlight-cell">parti</td></tr>
+      <tr><td>tu</td><td>falaste</td><td>comeste</td><td>partiste</td></tr>
+      <tr><td>ele / ela / você</td><td>falou</td><td>comeu</td><td>partiu</td></tr>
+      <tr><td>nós</td><td>falámos</td><td>comemos</td><td>partimos</td></tr>
+      <tr><td>eles / elas / vocês</td><td>falaram</td><td>comeram</td><td>partiram</td></tr>
+    </table>
+  </div>
+
+  <!-- GRAMMAR: Preposições de regência verbal -->
+  <div class="section">
+    <h2 data-en="Grammar: Verb-governed Prepositions">📖 Gramática: Preposições de Regência Verbal</h2>
+    <div class="grammar-box">
+      <div class="label" data-en="Verb + Preposition">Verbo + Preposição</div>
+      <p>Alguns verbos exigem uma preposição específica. É necessário memorizar estas combinações.</p>
+    </div>
+    <div class="prep-box">
+      <div class="prep-card">
+        <div class="verb">chegar + a</div>
+        <div class="examples">
+          "Ela chegou à meta."<br>
+          "Chegámos a Lisboa."<br>
+          "Chego ao trabalho às 9h."
+        </div>
+      </div>
+      <div class="prep-card">
+        <div class="verb">sair + de</div>
+        <div class="examples">
+          "Saiu do aeroporto."<br>
+          "Saio tarde do trabalho."<br>
+          "Saíram de casa cedo."
+        </div>
+      </div>
+      <div class="prep-card">
+        <div class="verb">entrar + em</div>
+        <div class="examples">
+          "As crianças entraram na escola."<br>
+          "Entrou na empresa em 2018."<br>
+          "Entram no comboio às 8h."
+        </div>
+      </div>
+    </div>
+    <table>
+      <tr><th data-en="Verb">Verbo</th><th data-en="Preposition">Preposição</th><th>+ artigo (exemplos)</th></tr>
+      <tr><td>chegar</td><td>a</td><td>a + o = <strong>ao</strong> / a + a = <strong>à</strong></td></tr>
+      <tr><td>sair</td><td>de</td><td>de + o = <strong>do</strong> / de + a = <strong>da</strong></td></tr>
+      <tr><td>entrar</td><td>em</td><td>em + o = <strong>no</strong> / em + a = <strong>na</strong></td></tr>
+    </table>
+  </div>
+
+  <!-- EXAMPLES -->
+  <div class="section">
+    <h2 data-en="Example Sentences">💬 Frases de Exemplo</h2>
+    <button class="btn-showall" onclick="toggleAll(this,'#examples-24')">👁 Show all translations</button>
+    <ul class="ex-list" id="examples-24">
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Ontem a Amina aspirou o chão, limpou o pó e lavou os vidros.</div>
+          <div class="ex-en">Yesterday Amina vacuumed the floor, dusted, and cleaned the windows.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">O Ahmed assinou o contrato na semana passada.</div>
+          <div class="ex-en">Ahmed signed the contract last week.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Cheguei ao trabalho muito cedo esta manhã.</div>
+          <div class="ex-en">I arrived at work very early this morning.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Ela saiu do hospital às 21 horas.</div>
+          <div class="ex-en">She left the hospital at 9pm.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Eles entraram na empresa às 9h e saíram às 18h.</div>
+          <div class="ex-en">They entered the company at 9am and left at 6pm.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE -->
+  <div class="section">
+    <h2 data-en="Exercise — Prepositions: arrive at / leave from / enter">✏️ Exercício — Preposições: chegar a / sair de / entrar em</h2>
+    <p style="color:var(--text-muted);margin-bottom:1rem">Complete com a preposição + artigo correto (ao / à / do / da / no / na / a):</p>
+    <div class="fitb-block" id="fitb-24">
+      <div class="fitb-item">1. Ontem, o Sami chegou <input class="blank-input" data-answer="ao" placeholder="..."> trabalho muito cedo.</div>
+      <div class="fitb-item">2. Nós já chegámos <input class="blank-input" data-answer="a" placeholder="..."> Lisboa.</div>
+      <div class="fitb-item">3. Eu saio tarde <input class="blank-input" data-answer="do" placeholder="..."> trabalho todos os dias.</div>
+      <div class="fitb-item">4. A Aisha sai <input class="blank-input" data-answer="do" placeholder="..."> hospital às 21 horas.</div>
+      <div class="fitb-item">5. As crianças entraram <input class="blank-input" data-answer="na" placeholder="..."> escola.</div>
+      <div class="fitb-item">6. Eles chegaram <input class="blank-input" data-answer="à" placeholder="..."> China há dois dias.</div>
+      <button class="check-btn" onclick="checkFITB('fitb-24')">✔ Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="fitb-24-result" class="result-msg" style="display:none"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
+function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
+function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.style.display='inline-block';r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

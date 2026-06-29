@@ -1,0 +1,556 @@
+<!--
+  LESSON: Pretérito Perfeito Simples do Indicativo
+  NUMBER: 15
+  TOPIC: Grammar
+  LEVEL: A1
+  SOURCE: CESAE Digital — Module 6454 "O Corpo Humano, Saúde e Serviços" (A1 Exam)
+  CREATED: 2026-06-25
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lição 15 — Pretérito Perfeito</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #c0392b;
+      --primary-light: #e74c3c;
+      --accent: #f39c12;
+      --bg: #fdfaf6;
+      --surface: #ffffff;
+      --text: #2c2c2c;
+      --text-muted: #7f8c8d;
+      --success: #27ae60;
+      --border: #e8e0d5;
+      --trans-bg: #eaf6f0;
+      --trans-border: #a8d8bb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
+
+    .lesson-header { background: linear-gradient(135deg, #2c3e7a 0%, #1a275c 100%); color: white; padding: 48px 24px 36px; text-align: center; }
+    .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
+    .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+    .lesson-subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 20px; }
+    .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .badge { padding: 4px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; }
+    .badge-level { background: rgba(255,255,255,0.2); }
+    .badge-topic { background: var(--accent); color: #5d3a00; }
+    .back-link { display: inline-block; margin-top: 20px; color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.88rem; }
+    .back-link:hover { color: white; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+    .section { background: var(--surface); border-radius: 14px; padding: 32px; margin-bottom: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .section-title { font-family: 'Nunito', sans-serif; font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .section-title::after { content: ''; flex: 1; height: 2px; background: var(--border); }
+
+    /* CONJUGATION TABLES */
+    .conj-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 16px; }
+    .conj-table { border-radius: 10px; overflow: hidden; border: 1.5px solid var(--border); }
+    .conj-table-header { background: var(--primary); color: white; padding: 10px 16px; font-weight: 700; font-size: 0.9rem; display: flex; align-items: center; gap: 8px; }
+    .conj-table-header span.verb-type { background: rgba(255,255,255,0.2); font-size: 0.75rem; border-radius: 10px; padding: 2px 8px; }
+    .conj-row { display: flex; justify-content: space-between; padding: 8px 16px; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+    .conj-row:last-child { border-bottom: none; }
+    .conj-row:nth-child(even) { background: var(--bg); }
+    .conj-pron { color: var(--text-muted); font-size: 0.88rem; }
+    .conj-form { font-weight: 700; color: var(--primary); }
+
+    .irreg-table { border-radius: 10px; overflow: hidden; border: 1.5px solid var(--border); margin-top: 16px; }
+    .irreg-table-head { display: grid; grid-template-columns: 1fr repeat(5, 1fr); background: #2c3e7a; color: white; padding: 10px 14px; font-size: 0.82rem; font-weight: 700; gap: 8px; }
+    .irreg-row { display: grid; grid-template-columns: 1fr repeat(5, 1fr); padding: 9px 14px; border-bottom: 1px solid var(--border); gap: 8px; font-size: 0.88rem; align-items: center; }
+    .irreg-row:last-child { border-bottom: none; }
+    .irreg-row:nth-child(even) { background: var(--bg); }
+    .irreg-inf { font-weight: 700; color: #2c3e7a; }
+    .irreg-form { font-family: monospace; font-size: 0.9rem; }
+    @media (max-width: 680px) { .irreg-table-head, .irreg-row { grid-template-columns: 1fr 1fr 1fr; } .irreg-table-head span:nth-child(n+4), .irreg-row span:nth-child(n+4) { display: none; } }
+
+    .spotlight { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 16px 0; }
+    .spotlight h4 { font-weight: 700; color: #7d5800; margin-bottom: 8px; font-size: 1rem; }
+    .spotlight p { font-size: 0.95rem; color: #5d4200; }
+
+    /* TRANSLATION TOGGLE */
+    .ex-list { list-style: none; padding: 0; }
+    .ex-item { margin-bottom: 8px; }
+    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
+    .ex-pt { flex: 1; }
+    .pt-word { color: var(--primary); font-weight: 700; }
+    .ex-en { display: none; }
+    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
+    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
+    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
+    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
+    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+
+    /* FILL IN THE BLANK */
+    .exercise-block { background: var(--bg); border-radius: 10px; padding: 24px; margin-top: 16px; border: 1.5px solid var(--border); }
+    .passage { background: var(--surface); border-radius: 8px; padding: 20px 24px; font-size: 1rem; line-height: 2.1; margin-bottom: 16px; border: 1.5px solid var(--border); }
+    .passage-title { font-family: 'Nunito', sans-serif; font-size: 1.1rem; color: var(--primary); margin-bottom: 12px; }
+    .blank-input { border: none; border-bottom: 2px solid var(--primary); background: transparent; font-family: 'Open Sans', sans-serif; font-size: 1rem; color: var(--text); width: 130px; text-align: center; outline: none; padding: 0 4px; transition: border-color 0.2s; }
+    .blank-input:focus { border-bottom-color: var(--accent); }
+    .blank-input.correct { border-bottom-color: var(--success); color: var(--success); font-weight: 700; }
+    .blank-input.wrong { border-bottom-color: var(--primary); color: var(--primary); }
+
+    .verb-hint { background: #eef4fb; border-radius: 6px; padding: 10px 14px; font-size: 0.88rem; color: #2c3e7a; margin-bottom: 14px; }
+    .verb-hint strong { color: #2c3e7a; }
+
+    .check-btn { margin-top: 12px; background: var(--primary); color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+    .check-btn:hover { background: var(--primary-light); }
+    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+    .result-msg.good { color: var(--success); }
+    .result-msg.bad { color: var(--primary); }
+
+    .show-answers-btn { margin-top: 8px; margin-left: 10px; background: none; border: 1.5px solid var(--border); border-radius: 8px; padding: 9px 18px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; color: var(--text-muted); cursor: pointer; }
+    .show-answers-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    .time-marker { background: #eef4fb; border: 1px solid #a8c4ee; border-radius: 12px; padding: 2px 10px; font-size: 0.82rem; color: #2c3e7a; font-weight: 700; }
+  
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="lesson-header">
+  <div class="lesson-number">Lição 15</div>
+  <h1 class="lesson-title">Pretérito Perfeito</h1>
+  <p class="lesson-subtitle">Simple Past Tense — Pretérito Perfeito Simples do Indicativo</p>
+  <div class="badges">
+    <span class="badge badge-level">A1</span>
+    <span class="badge badge-topic">Gramática</span>
+  </div>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+</div>
+
+<div class="container">
+
+  <!-- GRAMMAR SPOTLIGHT -->
+  <div class="section">
+    <h2 class="section-title" data-en="What is the Simple Past (Pretérito Perfeito)?">O que é o Pretérito Perfeito?</h2>
+    <p>The <strong>Pretérito Perfeito Simples</strong> expresses completed actions in the past. It answers: <em>What happened? What did someone do?</em></p>
+    <div class="spotlight" style="margin-top:16px;">
+      <h4>⏰ Time markers that signal this tense</h4>
+      <p>
+        <span class="time-marker">ontem</span> yesterday &nbsp;
+        <span class="time-marker">na semana passada</span> last week &nbsp;
+        <span class="time-marker">no mês passado</span> last month &nbsp;
+        <span class="time-marker">há X anos</span> X years ago &nbsp;
+        <span class="time-marker">de manhã</span> in the morning
+      </p>
+    </div>
+
+    <!-- REGULAR CONJUGATIONS -->
+    <h3 style="font-family:'Nunito',sans-serif; font-size:1.15rem; margin: 24px 0 12px; color:var(--text);" data-en="Regular Verbs">Verbos Regulares</h3>
+    <div class="conj-grid">
+      <div class="conj-table">
+        <div class="conj-table-header">FALAR <span class="verb-type">-AR verbs</span></div>
+        <div class="conj-row"><span class="conj-pron">eu</span><span class="conj-form">falei</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-form">falaste</span></div>
+        <div class="conj-row"><span class="conj-pron">ele/ela/você</span><span class="conj-form">falou</span></div>
+        <div class="conj-row"><span class="conj-pron">nós</span><span class="conj-form">falámos</span></div>
+        <div class="conj-row"><span class="conj-pron">eles/elas</span><span class="conj-form">falaram</span></div>
+      </div>
+      <div class="conj-table">
+        <div class="conj-table-header">COMER <span class="verb-type">-ER verbs</span></div>
+        <div class="conj-row"><span class="conj-pron">eu</span><span class="conj-form">comi</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-form">comeste</span></div>
+        <div class="conj-row"><span class="conj-pron">ele/ela/você</span><span class="conj-form">comeu</span></div>
+        <div class="conj-row"><span class="conj-pron">nós</span><span class="conj-form">comemos</span></div>
+        <div class="conj-row"><span class="conj-pron">eles/elas</span><span class="conj-form">comeram</span></div>
+      </div>
+      <div class="conj-table">
+        <div class="conj-table-header">PARTIR <span class="verb-type">-IR verbs</span></div>
+        <div class="conj-row"><span class="conj-pron">eu</span><span class="conj-form">parti</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-form">partiste</span></div>
+        <div class="conj-row"><span class="conj-pron">ele/ela/você</span><span class="conj-form">partiu</span></div>
+        <div class="conj-row"><span class="conj-pron">nós</span><span class="conj-form">partimos</span></div>
+        <div class="conj-row"><span class="conj-pron">eles/elas</span><span class="conj-form">partiram</span></div>
+      </div>
+    </div>
+
+    <!-- KEY IRREGULAR VERBS -->
+    <h3 style="font-family:'Nunito',sans-serif; font-size:1.15rem; margin: 24px 0 12px; color:var(--text);" data-en="Irregular Verbs — the most common ones">Verbos Irregulares — os mais usados</h3>
+    <div class="irreg-table">
+      <div class="irreg-table-head">
+        <span>Infinitivo</span><span>eu</span><span>tu</span><span>ele/ela</span><span>nós</span><span>eles</span>
+      </div>
+      <div class="irreg-row">
+        <span class="irreg-inf">ser / ir</span><span class="irreg-form">fui</span><span class="irreg-form">foste</span><span class="irreg-form">foi</span><span class="irreg-form">fomos</span><span class="irreg-form">foram</span>
+      </div>
+      <div class="irreg-row">
+        <span class="irreg-inf">ter</span><span class="irreg-form">tive</span><span class="irreg-form">tiveste</span><span class="irreg-form">teve</span><span class="irreg-form">tivemos</span><span class="irreg-form">tiveram</span>
+      </div>
+      <div class="irreg-row">
+        <span class="irreg-inf">fazer</span><span class="irreg-form">fiz</span><span class="irreg-form">fizeste</span><span class="irreg-form">fez</span><span class="irreg-form">fizemos</span><span class="irreg-form">fizeram</span>
+      </div>
+      <div class="irreg-row">
+        <span class="irreg-inf">dizer</span><span class="irreg-form">disse</span><span class="irreg-form">disseste</span><span class="irreg-form">disse</span><span class="irreg-form">dissemos</span><span class="irreg-form">disseram</span>
+      </div>
+      <div class="irreg-row">
+        <span class="irreg-inf">vir</span><span class="irreg-form">vim</span><span class="irreg-form">vieste</span><span class="irreg-form">veio</span><span class="irreg-form">viemos</span><span class="irreg-form">vieram</span>
+      </div>
+      <div class="irreg-row">
+        <span class="irreg-inf">poder</span><span class="irreg-form">pude</span><span class="irreg-form">pudeste</span><span class="irreg-form">pôde</span><span class="irreg-form">pudemos</span><span class="irreg-form">puderam</span>
+      </div>
+      <div class="irreg-row">
+        <span class="irreg-inf">concluir</span><span class="irreg-form">concluí</span><span class="irreg-form">concluíste</span><span class="irreg-form">concluiu</span><span class="irreg-form">concluímos</span><span class="irreg-form">concluíram</span>
+      </div>
+    </div>
+
+    <div class="spotlight">
+      <h4>💡 ser and ir share the same past tense!</h4>
+      <p><strong>Eu fui médico.</strong> (I was a doctor.) / <strong>Eu fui ao hospital.</strong> (I went to the hospital.) — context makes the meaning clear.</p>
+    </div>
+
+    <!-- EXAMPLE SENTENCES -->
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.ex-list-pp')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list ex-list-pp">
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">Na semana passada, nós <span class="pt-word">tratámos</span> das árvores.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Last week, we took care of the trees.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">Ontem <span class="pt-word">comecei</span> a trabalhar às 9h.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Yesterday I started working at 9am.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">O patrão <span class="pt-word">disse</span> que somos bons trabalhadores.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">The boss said that we are good workers.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">A Júlia <span class="pt-word">chegou</span> há 7 anos a Portugal.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Júlia arrived in Portugal 7 years ago.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt">No mês passado, ela <span class="pt-word">concluiu</span> com êxito a prova.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Last month she successfully completed the exam.</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE 1: NO CAMPO -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 1 — In the Countryside">Exercício 1 — No Campo</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Complete the text with the verbs in <strong>Pretérito Perfeito</strong>. The infinitive is given in brackets.</p>
+    <div class="exercise-block" id="ex1">
+      <div class="verb-hint">Verbos: <strong>tratar, plantar, cuidar, regar, tirar, dizer, ser</strong></div>
+      <div class="passage">
+        <div class="passage-title">📖 No campo</div>
+        <p>
+          «Eu e o meu marido trabalhamos numa quinta. Na semana passada, nós
+          <input class="blank-input" data-answer="tratámos" placeholder="tratar" title="tratar">
+          das árvores de fruto,
+          <input class="blank-input" data-answer="plantámos" placeholder="plantar" title="plantar">
+          e
+          <input class="blank-input" data-answer="cuidámos" placeholder="cuidar" title="cuidar">
+          das árvores do jardim. Nós
+          <input class="blank-input" data-answer="regámos" placeholder="regar" title="regar">
+          as hortas e
+          <input class="blank-input" data-answer="tirámos" placeholder="tirar" title="tirar">
+          as ervas daninhas. O nosso patrão
+          <input class="blank-input" data-answer="disse" placeholder="dizer" title="dizer">
+          que nós somos bons trabalhadores e
+          <input class="blank-input" data-answer="foi" placeholder="ser" title="ser">
+          muito simpático para nós.»
+        </p>
+      </div>
+      <button class="check-btn" onclick="checkFITB('ex1')">Verificar</button>
+      <button class="show-answers-btn" onclick="showAnswers('ex1')">Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers('ex1')">✕ Limpar</button>
+      <div id="ex1-result" class="result-msg"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 2: NA COZINHA -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 2 — In the Kitchen">Exercício 2 — Na Cozinha</h2>
+    <div class="exercise-block" id="ex2">
+      <div class="verb-hint">Verbos: <strong>começar, terminar, ter, preparar, ajudar, preparar, cortar</strong></div>
+      <div class="passage">
+        <div class="passage-title">🍽️ Na cozinha</div>
+        <p>
+          «Ontem
+          <input class="blank-input" data-answer="comecei" placeholder="começar" title="começar">
+          a trabalhar às 9h da manhã e
+          <input class="blank-input" data-answer="terminei" placeholder="terminar" title="terminar">
+          às 6h da tarde.
+          <input class="blank-input" data-answer="Tive" placeholder="ter" title="ter">
+          apenas uma hora para almoçar. Ontem de manhã,
+          <input class="blank-input" data-answer="preparei" placeholder="preparar" title="preparar">
+          as sobremesas e
+          <input class="blank-input" data-answer="ajudei" placeholder="ajudar" title="ajudar">
+          o meu colega. Também
+          <input class="blank-input" data-answer="preparei" placeholder="preparar" title="preparar">
+          o bacalhau e
+          <input class="blank-input" data-answer="cortei" placeholder="cortar" title="cortar">
+          as batatas para o almoço.»
+        </p>
+      </div>
+      <button class="check-btn" onclick="checkFITB('ex2')">Verificar</button>
+      <button class="show-answers-btn" onclick="showAnswers('ex2')">Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers('ex2')">✕ Limpar</button>
+      <div id="ex2-result" class="result-msg"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 3: A HISTÓRIA DA JÚLIA -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 3 — Júlia's Story">Exercício 3 — A História da Júlia</h2>
+    <div class="exercise-block" id="ex3">
+      <div class="verb-hint">Verbos: <strong>chegar, ser, perceber, dizer, decidir, concluir</strong></div>
+      <div class="passage">
+        <div class="passage-title">👩 A história de vida da Júlia</div>
+        <p>
+          A Júlia
+          <input class="blank-input" data-answer="chegou" placeholder="chegar" title="chegar">
+          há 7 anos a Portugal. O seu primeiro emprego
+          <input class="blank-input" data-answer="foi" placeholder="ser" title="ser">
+          numa casa particular como empregada de limpeza. No primeiro dia não
+          <input class="blank-input" data-answer="percebeu" placeholder="perceber" title="perceber">
+          nada do que a patroa lhe
+          <input class="blank-input" data-answer="disse" placeholder="dizer" title="dizer">
+          . Por isso
+          <input class="blank-input" data-answer="decidiu" placeholder="decidir" title="decidir">
+          aprender português. No mês passado,
+          <input class="blank-input" data-answer="concluiu" placeholder="concluir" title="concluir">
+          com êxito a prova de Língua Portuguesa e agora vai pedir a nacionalidade.
+        </p>
+      </div>
+      <button class="check-btn" onclick="checkFITB('ex3')">Verificar</button>
+      <button class="show-answers-btn" onclick="showAnswers('ex3')">Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers('ex3')">✕ Limpar</button>
+      <div id="ex3-result" class="result-msg"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// TRANSLATION TOGGLE
+function toggleTrans(btn) {
+  const item = btn.closest('.ex-item');
+  const en = item.querySelector('.ex-en');
+  const isVisible = en.classList.contains('visible');
+  en.classList.toggle('visible', !isVisible);
+  btn.classList.toggle('active', !isVisible);
+  btn.textContent = isVisible ? 'EN' : 'PT';
+}
+function toggleAll(btn, listSelector) {
+  const lists = document.querySelectorAll(listSelector);
+  const allVisible = [...lists].every(l =>
+    [...l.querySelectorAll('.ex-en')].every(e => e.classList.contains('visible'))
+  );
+  lists.forEach(list => {
+    list.querySelectorAll('.ex-en').forEach(en => en.classList.toggle('visible', !allVisible));
+    list.querySelectorAll('.trans-btn').forEach(b => {
+      b.classList.toggle('active', !allVisible);
+      b.textContent = allVisible ? 'EN' : 'PT';
+    });
+  });
+  btn.textContent = allVisible ? '👁 Show all translations' : '🙈 Hide all translations';
+}
+
+// FILL IN THE BLANK
+function checkFITB(blockId) {
+  const block = document.getElementById(blockId);
+  const inputs = block.querySelectorAll('.blank-input');
+  let correct = 0;
+  inputs.forEach(input => {
+    const ans = input.dataset.answer.trim().toLowerCase();
+    const val = input.value.trim().toLowerCase();
+    input.classList.remove('correct', 'wrong');
+    if (val === ans) { input.classList.add('correct'); correct++; }
+    else if (val) { input.classList.add('wrong'); }
+  });
+  const res = document.getElementById(blockId + '-result');
+  if (correct === inputs.length) {
+    res.textContent = `🎉 Perfeito! ${correct}/${inputs.length} correcto!`;
+    res.className = 'result-msg good';
+  } else {
+    res.textContent = `${correct}/${inputs.length} correcto. Verifica as formas incorrectas.`;
+    res.className = correct >= inputs.length * 0.6 ? 'result-msg good' : 'result-msg bad';
+  }
+}
+
+function showAnswers(blockId) {
+  const block = document.getElementById(blockId);
+  block.querySelectorAll('.blank-input').forEach(input => {
+    input.value = input.dataset.answer;
+    input.classList.add('correct');
+    input.classList.remove('wrong');
+  });
+  const res = document.getElementById(blockId + '-result');
+  res.textContent = 'Respostas reveladas — estuda e tenta de novo!';
+  res.className = 'result-msg bad';
+}
+
+function clearAnswers(blockId) {
+  var block = document.getElementById(blockId);
+  if (!block) return;
+  block.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

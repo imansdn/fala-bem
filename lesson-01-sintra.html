@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<!--
+  LESSON: Um fim de semana em Sintra
+  NUMBER: 01
+  TOPIC: Dialogue
+  LEVEL: B1
+  SOURCE: Portuguese textbook dialogue about planning a trip to Sintra
+  CREATED: 2026-05-21
+  AUTHOR: Claude (Anthropic)
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 01 — Um fim de semana em Sintra</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #c0392b; --primary-light: #e74c3c;
+    --accent: #f39c12; --bg: #fdfaf6; --surface: #ffffff;
+    --text: #2c2c2c; --text-muted: #7f8c8d;
+    --success: #27ae60; --error: #e74c3c; --border: #e8e0d5;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
+
+  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+  .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; transition:opacity 0.2s; }
+  .top-nav a:hover { opacity:1; }
+  .top-nav span { color:white; opacity:0.4; }
+
+  .hero { background:var(--primary); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
+  .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(2rem,5vw,3.2rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
+  .hero h1 em { color:var(--accent); font-style:italic; }
+  .hero p { opacity:0.8; font-size:1rem; }
+  .hero-bg { position:absolute; right:-30px; top:50%; transform:translateY(-50%); font-size:16rem; font-family:'Nunito',sans-serif; font-weight:900; opacity:0.05; pointer-events:none; }
+
+  main { max-width:800px; margin:0 auto; padding:50px 40px; }
+
+  .section { margin-bottom:48px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+
+  .dialogue-box { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; overflow:hidden; }
+  .dialogue-line { padding:20px 28px; display:grid; grid-template-columns:90px 1fr; gap:20px; align-items:start; border-bottom:1px solid var(--border); cursor:pointer; transition:background 0.2s; }
+  .dialogue-line:last-child { border-bottom:none; }
+  .dialogue-line:hover { background:#fef9f4; }
+  .speaker { font-family:'Nunito',sans-serif; font-weight:700; font-size:1rem; color:var(--primary); }
+  .line-pt { font-size:1rem; line-height:1.6; margin-bottom:4px; }
+  .line-en { font-size:0.875rem; color:var(--text-muted); font-style:italic; line-height:1.5; display:none; }
+  .dialogue-line.revealed .line-en { display:block; }
+  .hint { font-size:0.75rem; color:var(--text-muted); text-align:center; padding:10px; background:#f9f6f0; }
+
+  .vocab-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  @media(max-width:500px){ .vocab-grid { grid-template-columns:1fr; } }
+  .vocab-item { background:var(--surface); border:1.5px solid var(--border); border-radius:8px; padding:14px 18px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  .vocab-pt { font-weight:600; font-size:0.95rem; }
+  .vocab-en { color:var(--text-muted); font-size:0.85rem; font-style:italic; text-align:right; }
+
+  .grammar-block { background:var(--surface); border:1.5px solid var(--border); border-left:4px solid var(--primary); border-radius:0 10px 10px 0; padding:24px 28px; margin-bottom:16px; }
+  .grammar-block h3 { font-family:'Nunito',sans-serif; font-size:1.1rem; margin-bottom:10px; color:var(--text); }
+  .grammar-block p { font-size:0.9rem; line-height:1.7; color:var(--text-muted); margin-bottom:8px; }
+  .example { background:#fef9f4; border-radius:6px; padding:10px 14px; margin:6px 0; font-size:0.9rem; }
+  .example .pt { font-weight:600; }
+  .example .en { color:var(--text-muted); font-style:italic; font-size:0.85rem; }
+
+  .cultural-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
+  .cultural-item { background:var(--surface); border:1.5px solid var(--border); border-radius:10px; padding:20px; }
+  .cultural-item .icon { font-size:1.8rem; margin-bottom:8px; }
+  .cultural-item h4 { font-family:'Nunito',sans-serif; font-size:1rem; margin-bottom:6px; }
+  .cultural-item p { font-size:0.85rem; color:var(--text-muted); line-height:1.5; }
+
+  /* QUIZ */
+  .quiz-container { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:32px; }
+  .quiz-q { margin-bottom:28px; }
+  .quiz-q p { font-weight:600; margin-bottom:14px; font-size:1rem; line-height:1.5; }
+  .quiz-options { display:flex; flex-direction:column; gap:8px; }
+  .option-btn { background:var(--bg); border:1.5px solid var(--border); border-radius:8px; padding:12px 18px; text-align:left; cursor:pointer; font-family:'Open Sans',sans-serif; font-size:0.9rem; transition:all 0.2s; color:var(--text); }
+  .option-btn:hover:not(:disabled) { border-color:var(--primary); background:#fef3f2; }
+  .option-btn.correct { background:#d4edda; border-color:var(--success); color:#155724; }
+  .option-btn.wrong { background:#f8d7da; border-color:var(--error); color:#721c24; }
+  .feedback { margin-top:10px; font-size:0.875rem; font-weight:600; min-height:20px; }
+  .feedback.ok { color:var(--success); }
+  .feedback.no { color:var(--error); }
+  .quiz-score { text-align:center; padding:20px; background:var(--bg); border-radius:8px; margin-top:10px; display:none; }
+  .quiz-score .score-num { font-family:'Nunito',sans-serif; font-size:3rem; font-weight:900; color:var(--primary); }
+  .quiz-score p { color:var(--text-muted); margin-top:4px; }
+
+  .back-btn { display:inline-flex; align-items:center; gap:6px; background:var(--primary); color:white; text-decoration:none; padding:10px 20px; border-radius:8px; font-size:0.875rem; font-weight:600; margin-top:20px; transition:background 0.2s; }
+  .back-btn:hover { background:var(--primary-light); }
+
+  footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="top-nav">
+  <a href="index.html">← Índice</a>
+  <span>/</span>
+  <a href="#">Lição 01</a>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="lesson-badge">📖 Lição 01 · Diálogo · B1</div>
+    <h1>Um fim de semana<br>em <em>Sintra</em></h1>
+    <p>Vocabulário turístico, futuro próximo e expressões do quotidiano</p>
+  </div>
+  <div class="hero-bg">01</div>
+</div>
+
+<main>
+
+  <!-- DIALOGUE -->
+  <div class="section">
+    <div class="section-label">Diálogo</div>
+    <div class="dialogue-box">
+      <div class="hint">💡 Clique em cada linha para ver a tradução em inglês</div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Ana</div>
+        <div>
+          <div class="line-pt">Pedro, neste fim de semana podemos ir a Sintra! Talvez, no domingo. Podemos falar com a Irenka e o Roque que estão agora cá em Portugal.</div>
+          <div class="line-en">Pedro, this weekend we can go to Sintra! Maybe on Sunday. We can talk to Irenka and Roque, who are here in Portugal now.</div>
+        </div>
+      </div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Pedro</div>
+        <div>
+          <div class="line-pt">A Irenka vai gostar. Como é polaca, o clima em Sintra é mais fresco e às vezes faz mesmo frio no verão.</div>
+          <div class="line-en">Irenka will like it. Since she's Polish, the climate in Sintra is cooler and sometimes it's actually cold in summer.</div>
+        </div>
+      </div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Ana</div>
+        <div>
+          <div class="line-pt">Acho que vai haver um espetáculo de luzes à frente do Palácio da Pena, ao fim do dia.</div>
+          <div class="line-en">I think there's going to be a light show in front of Pena Palace, at the end of the day.</div>
+        </div>
+      </div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Pedro</div>
+        <div>
+          <div class="line-pt">Então, visitamos o palácio, passeamos pela vila e lanchamos na famosa pastelaria Piriquita. A Irenka vai gostar muito dos Travesseiros e das queijadas de Sintra! Depois vamos ver o espetáculo.</div>
+          <div class="line-en">So, we'll visit the palace, stroll through the town and have a snack at the famous Piriquita pastry shop. Irenka will love the Travesseiros and the queijadas de Sintra! Then we'll watch the show.</div>
+        </div>
+      </div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Ana</div>
+        <div>
+          <div class="line-pt">Acho que vamos ter um ótimo domingo.</div>
+          <div class="line-en">I think we're going to have a great Sunday.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VOCABULARY -->
+  <div class="section">
+    <div class="section-label">Vocabulário</div>
+    <div class="vocab-grid">
+      <div class="vocab-item"><span class="vocab-pt">fim de semana</span><span class="vocab-en">weekend</span></div>
+      <div class="vocab-item"><span class="vocab-pt">talvez</span><span class="vocab-en">maybe, perhaps</span></div>
+      <div class="vocab-item"><span class="vocab-pt">polaca</span><span class="vocab-en">Polish (woman)</span></div>
+      <div class="vocab-item"><span class="vocab-pt">fresco / frio</span><span class="vocab-en">cool / cold</span></div>
+      <div class="vocab-item"><span class="vocab-pt">espetáculo de luzes</span><span class="vocab-en">light show</span></div>
+      <div class="vocab-item"><span class="vocab-pt">pastelaria</span><span class="vocab-en">pastry shop / café</span></div>
+      <div class="vocab-item"><span class="vocab-pt">passeamos</span><span class="vocab-en">we stroll / walk around</span></div>
+      <div class="vocab-item"><span class="vocab-pt">lanchamos</span><span class="vocab-en">we have a snack</span></div>
+      <div class="vocab-item"><span class="vocab-pt">ótimo</span><span class="vocab-en">great, excellent</span></div>
+      <div class="vocab-item"><span class="vocab-pt">cá</span><span class="vocab-en">here (in this place)</span></div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR -->
+  <div class="section">
+    <div class="section-label">Gramática</div>
+
+    <div class="grammar-block">
+      <h3>1. Podemos — We can (verb <em>poder</em>)</h3>
+      <p><strong>Poder</strong> (to be able to / can) is used to express possibility or ability.</p>
+      <div class="example"><div class="pt">Podemos ir a Sintra.</div><div class="en">We can go to Sintra.</div></div>
+      <div class="example"><div class="pt">Podemos falar com a Irenka.</div><div class="en">We can talk to Irenka.</div></div>
+    </div>
+
+    <div class="grammar-block">
+      <h3>2. Vai + infinitive — Near future</h3>
+      <p>Use <strong>ir</strong> (conjugated) + infinitive to express what is going to happen — just like English "going to".</p>
+      <div class="example"><div class="pt">A Irenka <strong>vai gostar</strong>.</div><div class="en">Irenka <strong>is going to like</strong> it.</div></div>
+      <div class="example"><div class="pt"><strong>Vai haver</strong> um espetáculo.</div><div class="en">There <strong>is going to be</strong> a show.</div></div>
+      <div class="example"><div class="pt">Vamos <strong>ter</strong> um ótimo domingo.</div><div class="en">We're going to <strong>have</strong> a great Sunday.</div></div>
+    </div>
+
+    <div class="grammar-block">
+      <h3>3. Acho que... — I think that...</h3>
+      <p>Extremely common in everyday speech. <strong>Achar</strong> here means "to think/believe".</p>
+      <div class="example"><div class="pt">Acho que vai haver um espetáculo.</div><div class="en">I think there's going to be a show.</div></div>
+      <div class="example"><div class="pt">Acho que vamos ter um ótimo domingo.</div><div class="en">I think we're going to have a great Sunday.</div></div>
+    </div>
+  </div>
+
+  <!-- CULTURAL NOTES -->
+  <div class="section">
+    <div class="section-label">Notas Culturais</div>
+    <div class="cultural-grid">
+      <div class="cultural-item">
+        <div class="icon">🏰</div>
+        <h4>Palácio da Pena</h4>
+        <p>Iconic colourful palace in the hills of Sintra. A UNESCO World Heritage Site and one of Portugal's most visited monuments.</p>
+      </div>
+      <div class="cultural-item">
+        <div class="icon">☕</div>
+        <h4>Pastelaria Piriquita</h4>
+        <p>A legendary pastry shop in Sintra, founded in 1862. Famous throughout Portugal for its traditional sweets.</p>
+      </div>
+      <div class="cultural-item">
+        <div class="icon">🥐</div>
+        <h4>Travesseiros</h4>
+        <p>Puff pastry filled with almond cream — the name means "pillows". A must-try when visiting Sintra.</p>
+      </div>
+      <div class="cultural-item">
+        <div class="icon">🧀</div>
+        <h4>Queijadas de Sintra</h4>
+        <p>Small cheesecakes in a crispy shell, a traditional Sintra sweet with a history going back to the 13th century.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="section">
+    <div class="section-label">Exercício Interativo</div>
+    <div class="quiz-container">
+      <div id="quiz"></div>
+            <button class="btn-answer" onclick="showAllAnswers()">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAllAnswers()">✕ Limpar</button>
+      <div class="quiz-score" id="score-panel">
+        <div class="score-num" id="score-num"></div>
+        <p id="score-msg"></p>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Voltar ao índice</a>
+
+</main>
+<footer>Português Europeu · Lição 01 · 2026-05-21</footer>
+
+<script>
+const questions = [
+  {
+    q: 'Como se diz "we can go" em português?',
+    options: ['Vamos ir', 'Podemos ir', 'Queremos ir', 'Temos de ir'],
+    answer: 1,
+    explain: 'Podemos (poder = to be able to/can) + ir = we can go.'
+  },
+  {
+    q: '"A Irenka vai gostar." — Qual é o tempo verbal usado aqui?',
+    options: ['Pretérito perfeito', 'Presente do indicativo', 'Futuro próximo (ir + infinitivo)', 'Imperativo'],
+    answer: 2,
+    explain: 'Vai gostar = ir (conjugado) + gostar (infinitivo) = near future / "going to".'
+  },
+  {
+    q: 'O que são os "Travesseiros"?',
+    options: ['Tipo de almofada decorativa', 'Pastéis de massa folhada com creme de amêndoa', 'Um prato típico de bacalhau', 'Uma bebida tradicional'],
+    answer: 1,
+    explain: 'Travesseiros são pastéis de massa folhada recheados com creme de amêndoa, típicos de Sintra.'
+  },
+  {
+    q: '"Acho que vamos ter um ótimo domingo." O que significa "acho que"?',
+    options: ['I know that', 'I want that', 'I think that', 'I hope that'],
+    answer: 2,
+    explain: '"Acho que" = I think that. From the verb "achar" (to think/believe in this context).'
+  },
+  {
+    q: 'Porquê é que a Irenka vai gostar do clima em Sintra?',
+    options: ['Porque é brasileira e gosta do frio', 'Porque é polaca e está habituada ao frio', 'Porque é portuguesa e conhece Sintra', 'Porque é espanhola'],
+    answer: 1,
+    explain: 'Pedro diz: "Como é polaca, o clima em Sintra é mais fresco" — como polaca, está habituada a climas mais frios.'
+  }
+];
+
+let answered = 0;
+let correct = 0;
+
+function buildQuiz() {
+  const container = document.getElementById('quiz');
+  questions.forEach((q, i) => {
+    const div = document.createElement('div');
+    div.className = 'quiz-q';
+    div.id = 'q' + i;
+    div.innerHTML = `<p>${i+1}. ${q.q}</p>
+      <div class="quiz-options">
+        ${q.options.map((o,j) => `<button class="option-btn" onclick="answer(${i},${j})">${o}</button>`).join('')}
+      </div>
+      <div class="feedback" id="fb${i}"></div>`;
+    container.appendChild(div);
+  });
+}
+
+function answer(qi, oi) {
+  const q = questions[qi];
+  const btns = document.querySelectorAll(`#q${qi} .option-btn`);
+  btns.forEach(b => b.disabled = true);
+  btns[oi].classList.add(oi === q.answer ? 'correct' : 'wrong');
+  if (oi !== q.answer) btns[q.answer].classList.add('correct');
+  const fb = document.getElementById('fb'+qi);
+  if (oi === q.answer) {
+    fb.textContent = '✓ Correto! ' + q.explain;
+    fb.className = 'feedback ok';
+    correct++;
+  } else {
+    fb.textContent = '✗ ' + q.explain;
+    fb.className = 'feedback no';
+  }
+  answered++;
+  if (answered === questions.length) showScore();
+}
+
+function showScore() {
+  const panel = document.getElementById('score-panel');
+  panel.style.display = 'block';
+  document.getElementById('score-num').textContent = correct + '/' + questions.length;
+  const msgs = ['Continua a praticar! 💪', 'Bom trabalho! 👍', 'Muito bem! 🌟', 'Excelente! 🎉'];
+  const idx = correct <= 1 ? 0 : correct <= 3 ? 1 : correct === 4 ? 2 : 3;
+  document.getElementById('score-msg').textContent = msgs[idx];
+}
+
+buildQuiz();
+
+function showAllAnswers() {
+  questions.forEach(function(q, i) {
+    var btns = document.querySelectorAll('#q' + i + ' .option-btn');
+    btns.forEach(function(b) { b.disabled = true; });
+    if (btns[q.answer]) btns[q.answer].classList.add('correct');
+  });
+}
+
+function clearAllAnswers() {
+  questions.forEach(function(q, i) {
+    var btns = document.querySelectorAll('#q' + i + ' .option-btn');
+    btns.forEach(function(b) { b.disabled = false; b.classList.remove('correct', 'wrong'); });
+    var fb = document.getElementById('fb' + i);
+    if (fb) { fb.textContent = ''; fb.className = 'feedback'; }
+  });
+  answered = 0; correct = 0;
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

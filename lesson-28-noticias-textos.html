@@ -1,0 +1,469 @@
+<!-- 
+  Lesson 28: Notícias e Outros Textos
+  Module 11 | Level A2 | Topic: Gramática
+  Portuguese for Immigrants — lesson-28-noticias-textos.html
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 28 – Notícias e Outros Textos</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary:#c0392b; --primary-light:#e74c3c; --accent:#f39c12;
+  --bg:#fdfaf6; --surface:#fff; --text:#2c2c2c; --text-muted:#7f8c8d;
+  --success:#27ae60; --border:#e8e0d5; --trans-bg:#eaf6f0; --trans-border:#a8d8bb;
+  --h-color:#37474f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text)}
+.header{background:linear-gradient(135deg,#546e7a,#37474f);color:#fff;padding:2.5rem 2rem;text-align:center}
+.header h1{font-family:'Nunito',sans-serif;font-size:2.2rem;margin-bottom:.3rem}
+.header .meta{opacity:.85;font-size:.95rem;display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+.back-link{display:inline-block;color:#fff;text-decoration:none;margin-bottom:1rem;opacity:.85;font-size:.95rem}
+.back-link:hover{opacity:1}
+.container{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.section{background:var(--surface);border-radius:12px;border:1px solid var(--border);padding:2rem;margin-bottom:2rem}
+.section h2{font-family:'Nunito',sans-serif;color:var(--primary);font-size:1.5rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:2px solid var(--border)}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:.8rem}
+.vocab-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.8rem 1rem;text-align:center}
+.vocab-card .pt{font-weight:700;color:var(--primary);font-size:1rem}
+.vocab-card .en{color:var(--text-muted);font-size:.88rem;margin-top:.2rem}
+.phrases-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:.8rem 0}
+.phrases-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem}
+.phrases-card h4{font-family:'Nunito',sans-serif;color:var(--h-color);font-size:1rem;margin-bottom:.6rem}
+.phrases-card ul{list-style:none;padding:0;font-size:.9rem}
+.phrases-card ul li{padding:.2rem 0;border-bottom:1px solid var(--border)}
+.phrases-card ul li:last-child{border-bottom:none}
+table{width:100%;border-collapse:collapse;margin:.8rem 0}
+th{background:var(--h-color);color:#fff;padding:.6rem .9rem;text-align:left;font-size:.92rem}
+td{padding:.55rem .9rem;border-bottom:1px solid var(--border);font-size:.95rem}
+tr:nth-child(even) td{background:#f5f6f7}
+.highlight-cell{font-weight:700;color:var(--primary)}
+.grammar-box{background:#f0f2f3;border-left:4px solid var(--h-color);border-radius:0 8px 8px 0;padding:1rem 1.2rem;margin:.8rem 0}
+.grammar-box .label{font-weight:700;color:var(--h-color);font-size:.9rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+.passive-arrow{display:flex;align-items:center;gap:1rem;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.8rem 1rem;margin:.6rem 0;flex-wrap:wrap}
+.passive-arrow .active-side{flex:1;min-width:180px}
+.passive-arrow .arrow{font-size:1.4rem;color:var(--h-color)}
+.passive-arrow .passive-side{flex:1;min-width:180px}
+.passive-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:.2rem}
+.ex-list{list-style:none;padding:0}
+.ex-item{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.9rem 1rem;margin-bottom:.7rem;display:flex;align-items:flex-start;gap:.7rem}
+.ex-pt{font-weight:600;flex:1}
+.ex-en{display:none;color:var(--text-muted);font-style:italic;margin-top:.3rem;font-size:.95rem}
+.ex-en.visible{display:block}
+.trans-btn{background:none;border:1px solid var(--h-color);border-radius:6px;color:var(--h-color);cursor:pointer;font-size:.82rem;font-weight:700;padding:.2rem .55rem;white-space:nowrap;transition:all .2s;flex-shrink:0;margin-top:.15rem}
+.trans-btn.active,.trans-btn:hover{background:var(--h-color);color:#fff}
+.btn-showall{background:var(--primary);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.55rem 1.2rem;margin-bottom:1rem;transition:background .2s}
+.btn-showall:hover{background:var(--primary-light)}
+.fitb-block{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.5rem;margin-top:.8rem}
+.fitb-item{margin-bottom:.9rem;line-height:2}
+.blank-input{border:none;border-bottom:2px solid var(--h-color);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);width:80px;text-align:center;padding:.1rem .3rem;outline:none}
+.blank-input.wide{width:160px}
+.blank-input.correct{border-color:var(--success);background:#eaf7ef;color:var(--success)}
+.blank-input.wrong{border-color:var(--primary-light);background:#fef0ee;color:var(--primary-light)}
+.check-btn{background:var(--h-color);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.5rem 1.2rem;margin-top:.8rem;transition:background .2s}
+.check-btn:hover{background:#263238}
+.result-msg{margin-top:.7rem;font-weight:700;font-size:1rem;padding:.5rem .9rem;border-radius:8px;display:inline-block}
+.result-msg.good{background:#eaf7ef;color:var(--success)}
+.result-msg.bad{background:#fef0ee;color:var(--primary-light)}
+.indef-table-wrapper{overflow-x:auto}
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="header">
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <h1>Lição 28 — Notícias e Outros Textos</h1>
+  <div class="meta">
+    <span>📰 Módulo 11</span>
+    <span>🎯 Nível A2</span>
+    <span>📖 Gramática</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- VOCAB: Types of texts -->
+  <div class="section">
+    <h2 data-en="Text Types">📄 Tipos de Textos</h2>
+    <div class="vocab-grid">
+      <div class="vocab-card"><div class="pt">a notícia</div><div class="en">news article</div></div>
+      <div class="vocab-card"><div class="pt">a carta formal</div><div class="en">formal letter</div></div>
+      <div class="vocab-card"><div class="pt">a carta informal</div><div class="en">informal letter</div></div>
+      <div class="vocab-card"><div class="pt">o email</div><div class="en">email</div></div>
+      <div class="vocab-card"><div class="pt">o gráfico</div><div class="en">graph / chart</div></div>
+      <div class="vocab-card"><div class="pt">a receita</div><div class="en">recipe</div></div>
+      <div class="vocab-card"><div class="pt">a carta de reclamação</div><div class="en">complaint letter</div></div>
+      <div class="vocab-card"><div class="pt">a carta de apresentação</div><div class="en">cover letter</div></div>
+    </div>
+  </div>
+
+  <!-- TEXT PHRASES -->
+  <div class="section">
+    <h2 data-en="Useful Expressions for Written Texts">✍️ Expressões Úteis para Textos Escritos</h2>
+    <div class="phrases-grid">
+      <div class="phrases-card">
+        <h4>📝 Carta Formal</h4>
+        <ul>
+          <li><strong>Exmo. Sr. / Sra.</strong> — Dear Sir / Madam</li>
+          <li><strong>Venho por este meio</strong> — I hereby…</li>
+          <li><strong>Com os melhores cumprimentos</strong> — Kind regards</li>
+          <li><strong>Subscrevo-me atenciosamente</strong> — Yours faithfully</li>
+          <li><strong>Junto envio</strong> — Please find enclosed</li>
+        </ul>
+      </div>
+      <div class="phrases-card">
+        <h4>📧 Email</h4>
+        <ul>
+          <li><strong>Assunto:</strong> — Subject:</li>
+          <li><strong>Caro/a [nome]</strong> — Dear [name]</li>
+          <li><strong>Fico à disposição</strong> — I remain at your disposal</li>
+          <li><strong>Cumprimentos</strong> — Best regards</li>
+          <li><strong>Aguardo a sua resposta</strong> — I look forward to your reply</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR: Pronomes relativos -->
+  <div class="section">
+    <h2 data-en="Grammar: Relative Pronouns">📖 Gramática: Pronomes Relativos</h2>
+    <table>
+      <tr><th data-en="Pronoun">Pronome</th><th>Uso</th><th data-en="Example">Exemplo</th></tr>
+      <tr><td class="highlight-cell">que</td><td>pessoas e coisas (sujeito / objeto direto)</td><td>"O restaurante <strong>que</strong> visitámos era excelente."</td></tr>
+      <tr><td class="highlight-cell">quem</td><td>pessoas (após preposição)</td><td>"O dono com <strong>quem</strong> falei deu-nos um cartão."</td></tr>
+      <tr><td class="highlight-cell">onde</td><td>lugares</td><td>"O restaurante <strong>onde</strong> almoçámos era excelente."</td></tr>
+      <tr><td class="highlight-cell">cujo/cuja</td><td>posse (whose)</td><td>"A empresa <strong>cuja</strong> sede fica no Porto..."</td></tr>
+    </table>
+  </div>
+
+  <!-- GRAMMAR: Voz Passiva -->
+  <div class="section">
+    <h2 data-en="Grammar: Passive Voice">📖 Gramática: Voz Passiva</h2>
+    <div class="grammar-box">
+      <div class="label" data-en="Formation / How to form it">Formação</div>
+      <p><strong>SER + Particípio Passado</strong> — o particípio concorda em género e número com o sujeito</p>
+    </div>
+    <div class="passive-arrow">
+      <div class="active-side">
+        <div class="passive-label">Ativa</div>
+        <div>"O João <strong>pinta</strong> a casa."</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="passive-side">
+        <div class="passive-label">Passiva</div>
+        <div>"A casa <strong>é pintada</strong> pelo João."</div>
+      </div>
+    </div>
+    <div class="passive-arrow">
+      <div class="active-side">
+        <div class="passive-label">Ativa</div>
+        <div>"A polícia <strong>prendeu</strong> o ladrão."</div>
+      </div>
+      <div class="arrow">→</div>
+      <div class="passive-side">
+        <div class="passive-label">Passiva</div>
+        <div>"O ladrão <strong>foi preso</strong> pela polícia."</div>
+      </div>
+    </div>
+    <div class="grammar-box" style="margin-top:.8rem">
+      <div class="label" data-en="Contractions of &quot;por&quot; + article">Contrações de "por" + artigo</div>
+      <p>por + o = <strong>pelo</strong> &nbsp;|&nbsp; por + a = <strong>pela</strong> &nbsp;|&nbsp; por + os = <strong>pelos</strong> &nbsp;|&nbsp; por + as = <strong>pelas</strong></p>
+    </div>
+  </div>
+
+  <!-- GRAMMAR: Pronomes Indefinidos -->
+  <div class="section">
+    <h2 data-en="Grammar: Indefinite Pronouns/Determiners">📖 Gramática: Pronomes/Determinantes Indefinidos</h2>
+    <div class="indef-table-wrapper">
+      <table>
+        <tr><th>Indefinido</th><th>Masc. Sg.</th><th>Fem. Sg.</th><th>Masc. Pl.</th><th>Fem. Pl.</th></tr>
+        <tr><td>algum</td><td>algum</td><td>alguma</td><td>alguns</td><td>algumas</td></tr>
+        <tr><td>nenhum</td><td>nenhum</td><td>nenhuma</td><td>nenhuns</td><td>nenhumas</td></tr>
+        <tr><td>muito</td><td>muito</td><td>muita</td><td>muitos</td><td>muitas</td></tr>
+        <tr><td>pouco</td><td>pouco</td><td>pouca</td><td>poucos</td><td>poucas</td></tr>
+        <tr><td>todo</td><td>todo</td><td>toda</td><td>todos</td><td>todas</td></tr>
+        <tr><td>outro</td><td>outro</td><td>outra</td><td>outros</td><td>outras</td></tr>
+        <tr><td>vário</td><td>vário</td><td>vária</td><td>vários</td><td>várias</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- EXAMPLES -->
+  <div class="section">
+    <h2 data-en="Example Sentences">💬 Frases de Exemplo</h2>
+    <button class="btn-showall" onclick="toggleAll(this,'#examples-28')">👁 Show all translations</button>
+    <ul class="ex-list" id="examples-28">
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Os empregados que nos serviram eram muito simpáticos.</div>
+          <div class="ex-en">The waiters who served us were very friendly.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">O restaurante onde almoçámos era excelente.</div>
+          <div class="ex-en">The restaurant where we had lunch was excellent.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">O ladrão foi preso imediatamente pela polícia.</div>
+          <div class="ex-en">The thief was immediately arrested by the police.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Foram construídas muitas estradas em Portugal nos últimos anos.</div>
+          <div class="ex-en">Many roads have been built in Portugal in recent years.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Tenho vários amigos portugueses e todos são simpáticos.</div>
+          <div class="ex-en">I have several Portuguese friends and they are all friendly.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE 1: Relative pronouns -->
+  <div class="section">
+    <h2 data-en="Exercise 1 — Relative Pronouns: que / quem / onde">✏️ Exercício 1 — Pronomes Relativos: que / quem / onde</h2>
+    <div class="fitb-block" id="fitb-28a">
+      <div class="fitb-item">1. A senhora <input class="blank-input" data-answer="que" placeholder="..."> está ali é a minha professora.</div>
+      <div class="fitb-item">2. Os vizinhos <input class="blank-input" data-answer="que" placeholder="..."> mudaram para o 1º andar são simpáticos.</div>
+      <div class="fitb-item">3. O restaurante <input class="blank-input" data-answer="onde" placeholder="..."> almoçámos era excelente.</div>
+      <div class="fitb-item">4. O dono com <input class="blank-input" data-answer="quem" placeholder="..."> falei deu-nos um cartão.</div>
+      <div class="fitb-item">5. O filme <input class="blank-input" data-answer="que" placeholder="..."> vi ontem era muito bom.</div>
+      <button class="check-btn" onclick="checkFITB('fitb-28a')">✔ Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="fitb-28a-result" class="result-msg" style="display:none"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 2: Passive voice -->
+  <div class="section">
+    <h2 data-en="Exercise 2 — Passive Voice">✏️ Exercício 2 — Voz Passiva</h2>
+    <p style="color:var(--text-muted);margin-bottom:1rem">Complete com a forma passiva correta:</p>
+    <div class="fitb-block" id="fitb-28b">
+      <div class="fitb-item">1. A casa <input class="blank-input wide" data-answer="é pintada" placeholder="..."> pelo João. (pintar, presente)</div>
+      <div class="fitb-item">2. O ladrão <input class="blank-input wide" data-answer="foi preso" placeholder="..."> pela polícia. (prender, passado)</div>
+      <div class="fitb-item">3. Um novo aeroporto <input class="blank-input wide" data-answer="vai ser construído" placeholder="..."> em Lisboa. (construir, futuro próximo)</div>
+      <button class="check-btn" onclick="checkFITB('fitb-28b')">✔ Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="fitb-28b-result" class="result-msg" style="display:none"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
+function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
+function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.style.display='inline-block';r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

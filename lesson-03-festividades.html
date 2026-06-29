@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<!--
+  LESSON: Festividades Portuguesas
+  NUMBER: 03
+  TOPIC: Culture / Vocabulary
+  LEVEL: A2
+  SOURCE: Matching exercise — associate vocabulary to festivals
+  CREATED: 2026-05-21
+  AUTHOR: Claude (Anthropic)
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 03 — Festividades Portuguesas</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #c0392b; --primary-light: #e74c3c; --accent: #f39c12;
+    --bg: #fdfaf6; --surface: #ffffff; --text: #2c2c2c; --text-muted: #7f8c8d;
+    --success: #27ae60; --error: #e74c3c; --border: #e8e0d5;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
+  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+  .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; }
+  .top-nav a:hover { opacity:1; }
+  .top-nav span { color:white; opacity:0.4; }
+  .hero { background:linear-gradient(135deg, #8e2de2 0%, #c0392b 100%); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
+  .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(2rem,5vw,3.2rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
+  .hero h1 em { color:var(--accent); font-style:italic; }
+  .hero p { opacity:0.8; font-size:1rem; }
+  .hero-bg { position:absolute; right:-20px; top:50%; transform:translateY(-50%); font-size:16rem; font-family:'Nunito',sans-serif; font-weight:900; opacity:0.05; pointer-events:none; }
+  main { max-width:800px; margin:0 auto; padding:50px 40px; }
+  .section { margin-bottom:48px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+
+  .festival-cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:20px; }
+  .festival-card { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; overflow:hidden; }
+  .festival-header { padding:16px 20px; display:flex; align-items:center; gap:12px; }
+  .festival-icon { font-size:2rem; }
+  .festival-name { font-family:'Nunito',sans-serif; font-size:1.1rem; font-weight:700; }
+  .festival-date { font-size:0.8rem; color:var(--text-muted); }
+  .festival-items { padding:0 20px 16px; display:flex; flex-wrap:wrap; gap:8px; }
+  .festival-tag { border-radius:20px; padding:5px 12px; font-size:0.8rem; font-weight:600; }
+  .tag-food { background:#fff3cd; color:#856404; }
+  .tag-tradition { background:#d4edda; color:#155724; }
+  .tag-activity { background:#d1ecf1; color:#0c5460; }
+  .festival-desc { padding:0 20px 20px; font-size:0.875rem; color:var(--text-muted); line-height:1.6; }
+
+  /* Matching game */
+  .matching-game { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:32px; }
+  .matching-intro { font-size:0.875rem; color:var(--text-muted); margin-bottom:24px; }
+  .matching-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:24px; }
+  @media(max-width:500px){ .matching-grid { grid-template-columns:1fr; } }
+  .matching-col h4 { font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); margin-bottom:12px; }
+  .match-item { background:var(--bg); border:1.5px solid var(--border); border-radius:8px; padding:12px 16px; margin-bottom:8px; cursor:pointer; font-size:0.9rem; transition:all 0.2s; user-select:none; }
+  .match-item:hover { border-color:var(--primary); }
+  .match-item.selected { background:#fef3f2; border-color:var(--primary); box-shadow:0 0 0 2px rgba(192,57,43,0.2); }
+  .match-item.matched { background:#d4edda; border-color:var(--success); color:#155724; cursor:default; }
+  .match-item.wrong { background:#f8d7da; border-color:var(--error); }
+  .match-result { text-align:center; font-size:1rem; font-weight:600; margin-top:8px; min-height:24px; }
+  .match-result.ok { color:var(--success); }
+  .match-result.no { color:var(--error); }
+  .reset-btn { background:transparent; border:1.5px solid var(--border); border-radius:8px; padding:10px 20px; font-family:'Open Sans',sans-serif; font-size:0.875rem; cursor:pointer; color:var(--text-muted); transition:all 0.2s; }
+  .reset-btn:hover { border-color:var(--primary); color:var(--primary); }
+
+  .back-btn { display:inline-flex; align-items:center; gap:6px; background:var(--primary); color:white; text-decoration:none; padding:10px 20px; border-radius:8px; font-size:0.875rem; font-weight:600; margin-top:20px; transition:background 0.2s; }
+  .back-btn:hover { background:var(--primary-light); }
+  footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="top-nav">
+  <a href="index.html">← Índice</a>
+  <span>/</span>
+  <a href="#">Lição 03</a>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="lesson-badge">🎉 Lição 03 · Cultura · A2</div>
+    <h1>Festividades<br><em>Portuguesas</em></h1>
+    <p>Tradições, comidas e símbolos das principais festas do calendário português</p>
+  </div>
+  <div class="hero-bg">03</div>
+</div>
+
+<main>
+
+  <div class="section">
+    <div class="section-label">As Festividades</div>
+    <div class="festival-cards">
+
+      <div class="festival-card">
+        <div class="festival-header" style="background:linear-gradient(135deg,#ffe8e8,#fff)">
+          <div class="festival-icon">🎉</div>
+          <div>
+            <div class="festival-name">Dia de Santo António</div>
+            <div class="festival-date">13 de junho</div>
+          </div>
+        </div>
+        <div class="festival-items">
+          <span class="festival-tag tag-food">🐟 sardinhas assadas</span>
+          <span class="festival-tag tag-tradition">🌿 manjerico</span>
+          <span class="festival-tag tag-activity">🎆 fogo de artifício</span>
+        </div>
+        <div class="festival-desc">O padroeiro de Lisboa! As Festas de Lisboa enchem as ruas de arraiais, música e o cheiro inconfundível das sardinhas na brasa. Os namorados oferecem potes de manjerico com um verso.</div>
+      </div>
+
+      <div class="festival-card">
+        <div class="festival-header" style="background:linear-gradient(135deg,#e8f4e8,#fff)">
+          <div class="festival-icon">🎄</div>
+          <div>
+            <div class="festival-name">Natal</div>
+            <div class="festival-date">25 de dezembro</div>
+          </div>
+        </div>
+        <div class="festival-items">
+          <span class="festival-tag tag-food">🎂 bolo-rei</span>
+          <span class="festival-tag tag-food">🐟 bacalhau</span>
+        </div>
+        <div class="festival-desc">O Natal português é muito familiar. A ceia de Natal é normalmente bacalhau cozido. O bolo-rei, um bolo de frutos secos em forma de coroa, é comido de dezembro a janeiro.</div>
+      </div>
+
+      <div class="festival-card">
+        <div class="festival-header" style="background:linear-gradient(135deg,#e8e8ff,#fff)">
+          <div class="festival-icon">🥂</div>
+          <div>
+            <div class="festival-name">Fim de Ano</div>
+            <div class="festival-date">31 de dezembro</div>
+          </div>
+        </div>
+        <div class="festival-items">
+          <span class="festival-tag tag-food">🍾 champanhe</span>
+          <span class="festival-tag tag-tradition">🍇 12 uvas</span>
+        </div>
+        <div class="festival-desc">Na passagem de ano, os portugueses brindam com champanhe e, em algumas regiões, comem 12 uvas à meia-noite — uma por cada mês do novo ano.</div>
+      </div>
+
+      <div class="festival-card">
+        <div class="festival-header" style="background:linear-gradient(135deg,#fff3e0,#fff)">
+          <div class="festival-icon">🌰</div>
+          <div>
+            <div class="festival-name">Dia de São Martinho</div>
+            <div class="festival-date">11 de novembro</div>
+          </div>
+        </div>
+        <div class="festival-items">
+          <span class="festival-tag tag-food">🌰 castanhas</span>
+          <span class="festival-tag tag-activity">🔥 fogueira</span>
+          <span class="festival-tag tag-food">🍷 vinho</span>
+        </div>
+        <div class="festival-desc">O Magusto! Por todo o país, as pessoas assam castanhas em fogueiras e bebem o vinho novo. Dizem: <em>"No dia de São Martinho, castanhas e vinho."</em></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MATCHING GAME -->
+  <div class="section">
+    <div class="section-label">Jogo de Correspondência</div>
+    <div class="matching-game">
+      <p class="matching-intro">Associe cada palavra/tradição à festividade correspondente. Clique num elemento da esquerda e depois na festa correta à direita.</p>
+
+      <div class="matching-grid">
+        <div class="matching-col">
+          <h4>Elementos</h4>
+          <div class="match-item" id="w-sardinhas" onclick="selectLeft(this)" data-match="santo-antonio">🐟 sardinhas assadas</div>
+          <div class="match-item" id="w-champanhe" onclick="selectLeft(this)" data-match="fim-ano">🍾 champanhe</div>
+          <div class="match-item" id="w-castanhas" onclick="selectLeft(this)" data-match="sao-martinho">🌰 castanhas</div>
+          <div class="match-item" id="w-bolo-rei" onclick="selectLeft(this)" data-match="natal">🎂 bolo-rei</div>
+          <div class="match-item" id="w-manjerico" onclick="selectLeft(this)" data-match="santo-antonio">🌿 manjerico</div>
+          <div class="match-item" id="w-bacalhau" onclick="selectLeft(this)" data-match="natal">🐟 bacalhau</div>
+        </div>
+        <div class="matching-col">
+          <h4>Festividades</h4>
+          <div class="match-item" id="f-santo-antonio" onclick="selectRight(this)" data-id="santo-antonio">🎉 Dia de Santo António</div>
+          <div class="match-item" id="f-natal" onclick="selectRight(this)" data-id="natal">🎄 Natal</div>
+          <div class="match-item" id="f-fim-ano" onclick="selectRight(this)" data-id="fim-ano">🥂 Fim de Ano</div>
+          <div class="match-item" id="f-sao-martinho" onclick="selectRight(this)" data-id="sao-martinho">🌰 Dia de São Martinho</div>
+        </div>
+      </div>
+
+      <div class="match-result" id="match-result"></div>
+      <button class="btn-answer" style="margin-top:12px" onclick="showMatchAnswers()">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearMatchAnswers()">✕ Limpar</button>
+      <button class="reset-btn" onclick="resetGame()" style="margin-top:16px">↺ Recomeçar</button>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Voltar ao índice</a>
+</main>
+<footer>Português Europeu · Lição 03 · 2026-05-21</footer>
+
+<script>
+let leftSelected = null;
+let matched = 0;
+const total = 6;
+
+function selectLeft(el) {
+  if (el.classList.contains('matched')) return;
+  document.querySelectorAll('.match-item').forEach(i => { if (!i.classList.contains('matched')) i.classList.remove('selected'); });
+  leftSelected = el;
+  el.classList.add('selected');
+  document.getElementById('match-result').textContent = '';
+}
+
+function selectRight(el) {
+  if (!leftSelected) { 
+    document.getElementById('match-result').textContent = 'Primeiro selecione um elemento à esquerda!';
+    document.getElementById('match-result').className = 'match-result no';
+    return; 
+  }
+  if (el.classList.contains('matched')) return;
+
+  const isCorrect = leftSelected.dataset.match === el.dataset.id;
+  const res = document.getElementById('match-result');
+
+  if (isCorrect) {
+    leftSelected.classList.add('matched'); leftSelected.classList.remove('selected');
+    // Mark the festival as matched only if all words for it are done
+    matched++;
+    res.textContent = '✓ Correto!';
+    res.className = 'match-result ok';
+    // Check if this festival has any remaining words
+    const remaining = document.querySelectorAll(`.match-item[data-match="${el.dataset.id}"]:not(.matched)`);
+    if (remaining.length === 0) el.classList.add('matched');
+    leftSelected = null;
+    if (matched === total) {
+      setTimeout(() => { res.textContent = '🎉 Parabéns! Associou todos os elementos corretamente!'; }, 300);
+    }
+  } else {
+    leftSelected.classList.add('wrong'); el.classList.add('wrong');
+    res.textContent = '✗ Não é essa festividade. Tente outra vez!';
+    res.className = 'match-result no';
+    setTimeout(() => {
+      leftSelected.classList.remove('wrong','selected');
+      el.classList.remove('wrong');
+      leftSelected = null;
+      res.textContent = '';
+    }, 1200);
+  }
+}
+
+function resetGame() {
+  matched = 0; leftSelected = null;
+  document.querySelectorAll('.match-item').forEach(i => i.className = 'match-item');
+  // Re-attach onclick (they're inline so they stay)
+  document.getElementById('match-result').textContent = '';
+  document.getElementById('match-result').className = 'match-result';
+}
+
+function showMatchAnswers() {
+  document.querySelectorAll('.match-item[data-match]').forEach(function(left) {
+    var mid = left.dataset.match;
+    left.classList.add('matched');
+    left.style.background = '#eaf6f0';
+    left.style.borderColor = '#27ae60';
+    left.style.pointerEvents = 'none';
+    var right = document.querySelector('.match-item[data-id="' + mid + '"]');
+    if (right) {
+      right.classList.add('matched');
+      right.style.background = '#eaf6f0';
+      right.style.borderColor = '#27ae60';
+      right.style.pointerEvents = 'none';
+    }
+  });
+}
+
+function clearMatchAnswers() {
+  document.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('matched', 'selected');
+    el.style.background = '';
+    el.style.borderColor = '';
+    el.style.pointerEvents = '';
+  });
+  leftSelected = null;
+  matched = 0;
+  var res = document.getElementById('match-result');
+  if (res) { res.textContent = ''; res.className = 'match-result'; }
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

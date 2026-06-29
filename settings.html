@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Definições — Português</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #c0392b;
+  --primary-light: #e74c3c;
+  --accent: #f39c12;
+  --bg: #fdfaf6;
+  --surface: #fff;
+  --text: #2c2c2c;
+  --text-muted: #7f8c8d;
+  --success: #27ae60;
+  --border: #e8e0d5;
+  --h-color: #1a3a5c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Open Sans', sans-serif; font-size: 17px; line-height: 1.7; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+/* ── Header ── */
+.header { background: linear-gradient(135deg, #1a3a5c, #0d2137); color: #fff; padding: 2.5rem 2rem 2rem; }
+.header-inner { max-width: 680px; margin: 0 auto; }
+.back-link { display: inline-flex; align-items: center; gap: 6px; color: #fff; text-decoration: none; opacity: .8; font-size: .9rem; margin-bottom: 1.2rem; transition: opacity .15s; }
+.back-link:hover { opacity: 1; }
+.header h1 { font-family: 'Nunito', sans-serif; font-size: 2rem; font-weight: 800; }
+.header p { opacity: .75; font-size: .95rem; margin-top: .4rem; }
+
+/* ── Container ── */
+.container { max-width: 680px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+
+/* ── Setting card ── */
+.settings-group { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 1.5rem; overflow: hidden; }
+.settings-group-title { font-family: 'Nunito', sans-serif; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); padding: .9rem 1.4rem .5rem; }
+.setting-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.4rem; border-top: 1px solid var(--border); }
+.setting-row:first-of-type { border-top: none; }
+.setting-info { flex: 1; }
+.setting-label { font-weight: 600; font-size: 1rem; color: var(--text); margin-bottom: .1rem; }
+.setting-label-en { font-size: .82rem; color: var(--text-muted); font-style: italic; margin-bottom: .35rem; }
+.setting-desc { font-size: .85rem; color: var(--text-muted); line-height: 1.5; }
+.setting-desc-en { font-size: .8rem; color: #aaa; font-style: italic; margin-top: .2rem; line-height: 1.45; }
+.group-title-en { font-size: .72rem; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; margin-top: .1rem; opacity: .7; }
+
+/* ── Toggle switch ── */
+.toggle-wrap { flex-shrink: 0; }
+.toggle { position: relative; display: inline-block; width: 52px; height: 28px; }
+.toggle input { opacity: 0; width: 0; height: 0; }
+.toggle-slider { position: absolute; inset: 0; background: #ccc; border-radius: 28px; cursor: pointer; transition: background .2s; }
+.toggle-slider::before { content: ''; position: absolute; width: 22px; height: 22px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: transform .2s; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
+.toggle input:checked + .toggle-slider { background: var(--success); }
+.toggle input:checked + .toggle-slider::before { transform: translateX(24px); }
+
+/* ── Future placeholder ── */
+.coming-soon { font-size: .82rem; color: var(--text-muted); font-style: italic; padding: 1rem 1.4rem; border-top: 1px solid var(--border); }
+
+/* ── Reset section ── */
+.reset-btn { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 8px 18px; font-family: 'Open Sans', sans-serif; font-size: .88rem; font-weight: 600; cursor: pointer; transition: all .18s; }
+.reset-btn:hover { border-color: var(--primary); color: var(--primary); }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <a href="index.html" class="back-link">← Voltar ao índice &nbsp;·&nbsp; <em>Back to lessons</em></a>
+    <h1>⚙️ Definições <span style="font-size:1rem;font-weight:400;opacity:.6;font-family:'Open Sans',sans-serif">/ Settings</span></h1>
+    <p>Personalize a sua experiência de aprendizagem</p>
+    <p style="opacity:.55;font-size:.85rem;margin-top:.15rem;font-style:italic">Customise your learning experience</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Display settings -->
+  <div class="settings-group">
+    <div class="settings-group-title">Visualização <span class="group-title-en">/ Display</span></div>
+
+    <div class="setting-row">
+      <div class="setting-info">
+        <div class="setting-label">Traduções ao passar o rato</div>
+        <div class="setting-label-en">Hover translations</div>
+        <div class="setting-desc">Mostra a tradução em inglês quando o rato passa por cima de um título ou palavra em português.</div>
+        <div class="setting-desc-en">Shows the English translation when hovering over a Portuguese heading or word.</div>
+      </div>
+      <div class="toggle-wrap">
+        <label class="toggle">
+          <input type="checkbox" id="toggle-hints" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="coming-soon">Mais definições em breve — tamanho do texto, tema de cor… &nbsp;<span style="font-weight:400;font-style:normal;opacity:.7">/ More settings coming soon — text size, colour theme…</span></div>
+  </div>
+
+  <!-- Reset -->
+  <div class="settings-group">
+    <div class="settings-group-title">Repor <span class="group-title-en">/ Reset</span></div>
+    <div class="setting-row">
+      <div class="setting-info">
+        <div class="setting-label">Repor todas as definições</div>
+        <div class="setting-label-en">Reset all settings</div>
+        <div class="setting-desc">Volta às definições originais do programa.</div>
+        <div class="setting-desc-en">Restores all settings to their original defaults.</div>
+      </div>
+      <button class="reset-btn" id="reset-btn">Repor <span style="font-size:.8em;opacity:.7">/ Reset</span></button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function() {
+  var hintsToggle = document.getElementById('toggle-hints');
+  var resetBtn    = document.getElementById('reset-btn');
+
+  // Load saved state
+  hintsToggle.checked = localStorage.getItem('tooltipsEnabled') !== 'false';
+
+  // Save on change
+  hintsToggle.addEventListener('change', function() {
+    localStorage.setItem('tooltipsEnabled', hintsToggle.checked);
+  });
+
+  // Reset all
+  resetBtn.addEventListener('click', function() {
+    localStorage.removeItem('tooltipsEnabled');
+    hintsToggle.checked = true;
+    resetBtn.innerHTML = '✓ Reposto <span style="font-size:.8em;opacity:.7">/ Done</span>';
+    setTimeout(function() { resetBtn.innerHTML = 'Repor <span style="font-size:.8em;opacity:.7">/ Reset</span>'; }, 1800);
+  });
+})();
+</script>
+</body>
+</html>

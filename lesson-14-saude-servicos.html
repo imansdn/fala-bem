@@ -1,0 +1,733 @@
+<!--
+  LESSON: Saúde e Serviços — Symptoms, Specialists & Verb Doer
+  NUMBER: 14
+  TOPIC: Vocabulary
+  LEVEL: A1
+  SOURCE: CESAE Digital — Module 6454 "O Corpo Humano, Saúde e Serviços" (A1 Exam)
+  CREATED: 2026-06-25
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lição 14 — Saúde e Serviços</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #c0392b;
+      --primary-light: #e74c3c;
+      --accent: #f39c12;
+      --bg: #fdfaf6;
+      --surface: #ffffff;
+      --text: #2c2c2c;
+      --text-muted: #7f8c8d;
+      --success: #27ae60;
+      --border: #e8e0d5;
+      --trans-bg: #eaf6f0;
+      --trans-border: #a8d8bb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
+
+    .lesson-header { background: linear-gradient(135deg, #1a6b3a 0%, #145c2f 100%); color: white; padding: 48px 24px 36px; text-align: center; }
+    .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
+    .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+    .lesson-subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 20px; }
+    .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .badge { padding: 4px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; }
+    .badge-level { background: rgba(255,255,255,0.2); }
+    .badge-topic { background: var(--accent); color: #5d3a00; }
+    .back-link { display: inline-block; margin-top: 20px; color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.88rem; }
+    .back-link:hover { color: white; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+    .section { background: var(--surface); border-radius: 14px; padding: 32px; margin-bottom: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .section-title { font-family: 'Nunito', sans-serif; font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .section-title::after { content: ''; flex: 1; height: 2px; background: var(--border); }
+
+    /* VOCAB TABLE */
+    .vocab-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    .vocab-table th { background: var(--primary); color: white; padding: 10px 14px; text-align: left; font-size: 0.88rem; font-weight: 700; }
+    .vocab-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+    .vocab-table tr:last-child td { border-bottom: none; }
+    .vocab-table tr:nth-child(even) td { background: var(--bg); }
+    .specialist-name { font-weight: 700; color: var(--primary); }
+    .symptom-tag { background: #fff3cd; border: 1px solid #f39c12; border-radius: 12px; padding: 2px 10px; font-size: 0.82rem; display: inline-block; margin: 2px 2px 2px 0; }
+
+    /* VERB DOER */
+    .doer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+    @media (max-width: 600px) { .doer-grid { grid-template-columns: 1fr; } }
+    .doer-card { border-radius: 10px; padding: 18px; }
+    .doer-card.singular { background: #eef6fb; border: 1.5px solid #a8d4ee; }
+    .doer-card.plural { background: #fef9ee; border: 1.5px solid #f7d67a; }
+    .doer-card h4 { font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 12px; }
+    .doer-row { display: flex; justify-content: space-between; align-items: baseline; padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,0.06); }
+    .doer-row:last-child { border-bottom: none; }
+    .doer-form { font-weight: 700; font-size: 1.05rem; color: var(--primary); }
+    .doer-pron { font-size: 0.9rem; color: var(--text-muted); }
+    .doer-en { font-size: 0.85rem; font-style: italic; color: #555; }
+
+    .spotlight { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 16px 0; }
+    .spotlight h4 { font-weight: 700; color: #7d5800; margin-bottom: 8px; font-size: 1rem; }
+    .spotlight p, .spotlight ul { font-size: 0.95rem; color: #5d4200; }
+    .spotlight ul { padding-left: 1.2em; }
+
+    /* TRANSLATION TOGGLE */
+    .ex-list { list-style: none; padding: 0; }
+    .ex-item { margin-bottom: 8px; }
+    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
+    .ex-pt { flex: 1; }
+    .pt-word { color: var(--primary); font-weight: 700; }
+    .ex-en { display: none; }
+    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
+    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
+    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
+    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
+    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+
+    /* EXERCISES */
+    .exercise-block { background: var(--bg); border-radius: 10px; padding: 22px; margin-top: 16px; border: 1.5px solid var(--border); }
+    .exercise-block h4 { font-weight: 700; color: var(--text); margin-bottom: 16px; }
+
+    /* MATCH EXERCISE */
+    .match-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 600px) { .match-wrap { grid-template-columns: 1fr; } }
+    .match-col-title { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 6px; }
+    .match-item { background: var(--surface); border: 1.5px solid var(--border); border-radius: 8px; padding: 9px 14px; font-size: 0.92rem; cursor: pointer; transition: all 0.15s; margin-bottom: 6px; }
+    .match-item.selected { border-color: var(--primary); background: #fdf0ee; font-weight: 700; }
+    .match-item.correct { border-color: var(--success); background: var(--trans-bg); color: #1a7a45; cursor: default; }
+    .match-item.wrong { border-color: var(--primary-light); background: #fdecea; }
+
+    /* CORRECTION EXERCISE */
+    .correction-list { list-style: none; padding: 0; counter-reset: corr; }
+    .correction-item { counter-increment: corr; display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px; padding: 12px 16px; background: var(--surface); border-radius: 8px; border: 1.5px solid var(--border); }
+    .correction-item::before { content: counter(corr); background: var(--primary); color: white; border-radius: 50%; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 700; flex-shrink: 0; margin-top: 3px; }
+    .correction-wrong { color: var(--primary); text-decoration: line-through; font-size: 0.9rem; }
+    .correction-input { flex: 1; }
+    .correction-input input { width: 100%; border: 1.5px solid var(--border); border-radius: 6px; padding: 6px 12px; font-family: 'Open Sans', sans-serif; font-size: 1rem; background: var(--bg); color: var(--text); }
+    .correction-input input.correct { border-color: var(--success); background: var(--trans-bg); }
+    .correction-input input.wrong { border-color: var(--primary); background: #fdecea; }
+    .hint { font-size: 0.82rem; color: var(--text-muted); margin-top: 4px; }
+
+    .check-btn { margin-top: 16px; background: var(--primary); color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+    .check-btn:hover { background: var(--primary-light); }
+    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+    .result-msg.good { color: var(--success); }
+    .result-msg.bad { color: var(--primary); }
+
+    /* DIALOGUE MATCH */
+    .dialogue-pair { display: flex; gap: 12px; align-items: stretch; margin-bottom: 10px; }
+    .dialogue-q { background: #eef4fb; border-radius: 8px; padding: 10px 14px; font-size: 0.92rem; flex: 1; border: 1.5px solid #b8d4ee; }
+    .dialogue-select { flex: 1; }
+    .dialogue-select select { width: 100%; padding: 10px 12px; border: 1.5px solid var(--border); border-radius: 8px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; background: var(--bg); color: var(--text); cursor: pointer; }
+    .dialogue-select select.correct { border-color: var(--success); background: var(--trans-bg); }
+    .dialogue-select select.wrong { border-color: var(--primary); background: #fdecea; }
+    @media (max-width: 600px) { .dialogue-pair { flex-direction: column; } }
+  
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="lesson-header">
+  <div class="lesson-number">Lição 14</div>
+  <h1 class="lesson-title">Saúde e Serviços</h1>
+  <p class="lesson-subtitle">Symptoms, Medical Specialists & Verb <em>Doer</em></p>
+  <div class="badges">
+    <span class="badge badge-level">A1</span>
+    <span class="badge badge-topic">Vocabulário</span>
+  </div>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+</div>
+
+<div class="container">
+
+  <!-- MEDICAL SPECIALISTS VOCABULARY -->
+  <div class="section">
+    <h2 class="section-title" data-en="Medical Specialties">Especialidades Médicas</h2>
+    <table class="vocab-table">
+      <thead data-en="Medical specialty">
+        <tr><th>Especialidade</th><th>Trata…</th><th>English</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="specialist-name">o/a otorrinolaringologista</span></td>
+          <td><span class="symptom-tag">ouvidos</span><span class="symptom-tag">nariz</span><span class="symptom-tag">garganta</span></td>
+          <td>ENT (ear, nose & throat)</td>
+        </tr>
+        <tr>
+          <td><span class="specialist-name">o/a gastrenterologista</span></td>
+          <td><span class="symptom-tag">estômago</span><span class="symptom-tag">digestão</span></td>
+          <td>gastroenterologist</td>
+        </tr>
+        <tr>
+          <td><span class="specialist-name">o/a pediatra</span></td>
+          <td><span class="symptom-tag">crianças e bebés</span></td>
+          <td>paediatrician</td>
+        </tr>
+        <tr>
+          <td><span class="specialist-name">o/a dentista</span></td>
+          <td><span class="symptom-tag">dentes</span><span class="symptom-tag">boca</span></td>
+          <td>dentist</td>
+        </tr>
+        <tr>
+          <td><span class="specialist-name">o/a dermatologista</span></td>
+          <td><span class="symptom-tag">pele</span></td>
+          <td>dermatologist</td>
+        </tr>
+        <tr>
+          <td><span class="specialist-name">o/a ortopedista</span></td>
+          <td><span class="symptom-tag">ossos</span><span class="symptom-tag">articulações</span><span class="symptom-tag">joelhos</span></td>
+          <td>orthopaedist</td>
+        </tr>
+        <tr>
+          <td><span class="specialist-name">o/a cardiologista</span></td>
+          <td><span class="symptom-tag">coração</span><span class="symptom-tag">peito</span></td>
+          <td>cardiologist</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="spotlight" style="margin-top:20px;">
+      <h4>💡 Useful Symptoms Vocabulary</h4>
+      <ul>
+        <li><strong>dores de garganta</strong> — sore throat</li>
+        <li><strong>dores de ouvidos</strong> — earache</li>
+        <li><strong>dores de estômago</strong> — stomach ache</li>
+        <li><strong>manchas na pele</strong> — skin spots / rash</li>
+        <li><strong>dores no joelho</strong> — knee pain</li>
+        <li><strong>dor forte no peito</strong> — strong chest pain</li>
+        <li><strong>febre</strong> — fever</li>
+        <li><strong>dores de dentes</strong> — toothache</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- VERB DOER -->
+  <div class="section">
+    <h2 class="section-title" data-en="The Verb Doer (to hurt / to ache)">O Verbo <em>Doer</em></h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;"><em>Doer</em> (to hurt/ache) is a <strong>defective verb</strong> — it only appears in 3rd person forms, like <em>gustar</em> in Spanish. The part of the body is the grammatical subject, so it agrees with singular or plural.</p>
+    <div class="doer-grid">
+      <div class="doer-card singular">
+        <h4>Singular body part → <span style="color:var(--primary)">DOI</span></h4>
+        <div class="doer-row"><span class="doer-form">Doi-me</span><span class="doer-pron">(a mim)</span><span class="doer-en">my … hurts</span></div>
+        <div class="doer-row"><span class="doer-form">Doi-te</span><span class="doer-pron">(a ti)</span><span class="doer-en">your … hurts</span></div>
+        <div class="doer-row"><span class="doer-form">Doi-lhe</span><span class="doer-pron">(a ele/ela/você)</span><span class="doer-en">his/her … hurts</span></div>
+        <div class="doer-row"><span class="doer-form">Doi-nos</span><span class="doer-pron">(a nós)</span><span class="doer-en">our … hurts</span></div>
+        <div class="doer-row"><span class="doer-form">Doi-vos</span><span class="doer-pron">(a vós)</span><span class="doer-en">your … hurts</span></div>
+        <div class="doer-row"><span class="doer-form">Doi-lhes</span><span class="doer-pron">(a eles/elas)</span><span class="doer-en">their … hurts</span></div>
+      </div>
+      <div class="doer-card plural">
+        <h4>Plural body part → <span style="color:var(--accent)">DOEM</span></h4>
+        <div class="doer-row"><span class="doer-form">Doem-me</span><span class="doer-pron">(a mim)</span><span class="doer-en">my … hurt</span></div>
+        <div class="doer-row"><span class="doer-form">Doem-te</span><span class="doer-pron">(a ti)</span><span class="doer-en">your … hurt</span></div>
+        <div class="doer-row"><span class="doer-form">Doem-lhe</span><span class="doer-pron">(a ele/ela/você)</span><span class="doer-en">his/her … hurt</span></div>
+        <div class="doer-row"><span class="doer-form">Doem-nos</span><span class="doer-pron">(a nós)</span><span class="doer-en">our … hurt</span></div>
+        <div class="doer-row"><span class="doer-form">Doem-vos</span><span class="doer-pron">(a vós)</span><span class="doer-en">your … hurt</span></div>
+        <div class="doer-row"><span class="doer-form">Doem-lhes</span><span class="doer-pron">(a eles/elas)</span><span class="doer-en">their … hurt</span></div>
+      </div>
+    </div>
+
+    <div class="spotlight">
+      <h4>💡 The Key Rule</h4>
+      <p>The verb agrees with the <strong>body part</strong>, not the person:<br>
+      <strong>Doi-me a barriga.</strong> (singular → doi) → My stomach hurts.<br>
+      <strong>Doem-me os pés.</strong> (plural → doem) → My feet hurt.</p>
+    </div>
+
+    <!-- EXAMPLE SENTENCES -->
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.ex-list-doer')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list ex-list-doer">
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Doi-me</span> a barriga.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">My stomach hurts. (lit. The stomach hurts me.)</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Doi-te</span> o peito?</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Does your chest hurt?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Doi-lhe</span> a cabeça.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">His/her head hurts.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Doem-me</span> os pés.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">My feet hurt.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Doem-te</span> as pernas?</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Do your legs hurt?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Doem-lhe</span> os olhos.</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">His/her eyes hurt.</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE 1: SPECIALIST MATCHING -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 1 — Symptoms and Specialists">Exercício 1 — Sintomas e Especialistas</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Click a symptom on the left, then the matching specialist on the right.</p>
+    <div class="exercise-block" id="spec-match">
+      <div class="match-wrap">
+        <div>
+          <div class="match-col-title">Sintoma</div>
+          <div class="match-item" data-pair="a" onclick="selectSpec(this)">dores de garganta e de ouvidos</div>
+          <div class="match-item" data-pair="b" onclick="selectSpec(this)">dores de estômago</div>
+          <div class="match-item" data-pair="c" onclick="selectSpec(this)">manchas na pele</div>
+          <div class="match-item" data-pair="d" onclick="selectSpec(this)">dores fortes no joelho</div>
+          <div class="match-item" data-pair="e" onclick="selectSpec(this)">dor forte no peito</div>
+          <div class="match-item" data-pair="f" onclick="selectSpec(this)">bebé com febre</div>
+          <div class="match-item" data-pair="g" onclick="selectSpec(this)">dores de dentes</div>
+        </div>
+        <div>
+          <div class="match-col-title">Especialista</div>
+          <div class="match-item" data-pair="g" onclick="selectSpec(this)">dentista</div>
+          <div class="match-item" data-pair="a" onclick="selectSpec(this)">otorrinolaringologista</div>
+          <div class="match-item" data-pair="f" onclick="selectSpec(this)">pediatra</div>
+          <div class="match-item" data-pair="e" onclick="selectSpec(this)">cardiologista</div>
+          <div class="match-item" data-pair="b" onclick="selectSpec(this)">gastrenterologista</div>
+          <div class="match-item" data-pair="d" onclick="selectSpec(this)">ortopedista</div>
+          <div class="match-item" data-pair="c" onclick="selectSpec(this)">dermatologista</div>
+        </div>
+      </div>
+      <div id="spec-result" class="result-msg"></div>
+      <button class="btn-answer" onclick="showAnswers(this)" style="margin-top:12px">👁 Ver respostas</button>
+    </div>
+  </div>
+
+  <!-- EXERCISE 2: CORRECT THE SENTENCE (verb doer) -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 2 — Correct the Sentences">Exercício 2 — Corrigir as Frases</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:8px;">Each sentence has an error with the verb <em>doer</em>. Type the correct form in the box.</p>
+    <div class="exercise-block" id="corr-ex">
+      <ul class="correction-list">
+        <li class="correction-item">
+          <div class="correction-input">
+            <p class="correction-wrong">Dói-me os joelhos.</p>
+            <input type="text" placeholder="Escreve a frase correcta…" data-answer="Doem-me os joelhos.">
+            <p class="hint">Hint: <em>os joelhos</em> is plural.</p>
+          </div>
+        </li>
+        <li class="correction-item">
+          <div class="correction-input">
+            <p class="correction-wrong">Doem-me o nariz.</p>
+            <input type="text" placeholder="Escreve a frase correcta…" data-answer="Doi-me o nariz.">
+            <p class="hint">Hint: <em>o nariz</em> is singular.</p>
+          </div>
+        </li>
+        <li class="correction-item">
+          <div class="correction-input">
+            <p class="correction-wrong">Dói-lhe os ouvidos?</p>
+            <input type="text" placeholder="Escreve a frase correcta…" data-answer="Doem-lhe os ouvidos?">
+            <p class="hint">Hint: <em>os ouvidos</em> is plural.</p>
+          </div>
+        </li>
+        <li class="correction-item">
+          <div class="correction-input">
+            <p class="correction-wrong">Não me doem o pescoço.</p>
+            <input type="text" placeholder="Escreve a frase correcta…" data-answer="Não me doi o pescoço.">
+            <p class="hint">Hint: <em>o pescoço</em> is singular.</p>
+          </div>
+        </li>
+        <li class="correction-item">
+          <div class="correction-input">
+            <p class="correction-wrong">Doem-me o estômago.</p>
+            <input type="text" placeholder="Escreve a frase correcta…" data-answer="Doi-me o estômago.">
+            <p class="hint">Hint: <em>o estômago</em> is singular.</p>
+          </div>
+        </li>
+      </ul>
+      <button class="check-btn" onclick="checkCorrections()">Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="corr-result" class="result-msg"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 3: DIALOGUE MATCHING -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 3 — Dialogue at the Clinic">Exercício 3 — Diálogo na Clínica</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Match each question with the correct response from the dropdown.</p>
+    <div class="exercise-block" id="dial-ex">
+      <div class="dialogue-pair">
+        <div class="dialogue-q">Como é que se sente hoje?</div>
+        <div class="dialogue-select"><select data-answer="e">
+          <option value="">Escolha a resposta…</option>
+          <option value="a">Sou 16,00 € por mês.</option>
+          <option value="b">Estou cansado, mas estou bem, obrigado!</option>
+          <option value="c">Para corte custa 9€.</option>
+          <option value="d">Estamos abertos até às 23:00.</option>
+          <option value="e">Normalmente, vou às terças e sextas.</option>
+          <option value="f">Sim, está agendada para as 3 horas.</option>
+        </select></div>
+      </div>
+      <div class="dialogue-pair">
+        <div class="dialogue-q">Tem marcação?</div>
+        <div class="dialogue-select"><select data-answer="f">
+          <option value="">Escolha a resposta…</option>
+          <option value="a">Sou 16,00 € por mês.</option>
+          <option value="b">Estou cansado, mas estou bem, obrigado!</option>
+          <option value="c">Para corte custa 9€.</option>
+          <option value="d">Estamos abertos até às 23:00.</option>
+          <option value="e">Normalmente, vou às terças e sextas.</option>
+          <option value="f">Sim, está agendada para as 3 horas.</option>
+        </select></div>
+      </div>
+      <div class="dialogue-pair">
+        <div class="dialogue-q">Quantas vezes por semana vais ao ginásio?</div>
+        <div class="dialogue-select"><select data-answer="e">
+          <option value="">Escolha a resposta…</option>
+          <option value="a">São 16,00 € por mês.</option>
+          <option value="b">Estou cansado, mas estou bem, obrigado!</option>
+          <option value="c">Para corte custa 9€.</option>
+          <option value="d">Estamos abertos até às 23:00.</option>
+          <option value="e">Normalmente, vou às terças e sextas.</option>
+          <option value="f">Sim, está agendada para as 3 horas.</option>
+        </select></div>
+      </div>
+      <div class="dialogue-pair">
+        <div class="dialogue-q">Quanto custa a mensalidade do ginásio?</div>
+        <div class="dialogue-select"><select data-answer="a">
+          <option value="">Escolha a resposta…</option>
+          <option value="a">São 16,00 € por mês.</option>
+          <option value="b">Estou cansado, mas estou bem, obrigado!</option>
+          <option value="c">Para corte custa 9€.</option>
+          <option value="d">Estamos abertos até às 23:00.</option>
+          <option value="e">Normalmente, vou às terças e sextas.</option>
+          <option value="f">Sim, está agendada para as 3 horas.</option>
+        </select></div>
+      </div>
+      <div class="dialogue-pair">
+        <div class="dialogue-q">Quanto é o corte de cabelo?</div>
+        <div class="dialogue-select"><select data-answer="c">
+          <option value="">Escolha a resposta…</option>
+          <option value="a">São 16,00 € por mês.</option>
+          <option value="b">Estou cansado, mas estou bem, obrigado!</option>
+          <option value="c">Para corte custa 9€.</option>
+          <option value="d">Estamos abertos até às 23:00.</option>
+          <option value="e">Normalmente, vou às terças e sextas.</option>
+          <option value="f">Sim, está agendada para as 3 horas.</option>
+        </select></div>
+      </div>
+      <div class="dialogue-pair">
+        <div class="dialogue-q">A que horas fecha?</div>
+        <div class="dialogue-select"><select data-answer="d">
+          <option value="">Escolha a resposta…</option>
+          <option value="a">São 16,00 € por mês.</option>
+          <option value="b">Estou cansado, mas estou bem, obrigado!</option>
+          <option value="c">Para corte custa 9€.</option>
+          <option value="d">Estamos abertos até às 23:00.</option>
+          <option value="e">Normalmente, vou às terças e sextas.</option>
+          <option value="f">Sim, está agendada para as 3 horas.</option>
+        </select></div>
+      </div>
+      <button class="check-btn" onclick="checkDialogue()">Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="dial-result" class="result-msg"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// TRANSLATION TOGGLE
+function toggleTrans(btn) {
+  const item = btn.closest('.ex-item');
+  const en = item.querySelector('.ex-en');
+  const isVisible = en.classList.contains('visible');
+  en.classList.toggle('visible', !isVisible);
+  btn.classList.toggle('active', !isVisible);
+  btn.textContent = isVisible ? 'EN' : 'PT';
+}
+function toggleAll(btn, listSelector) {
+  const lists = document.querySelectorAll(listSelector);
+  const allVisible = [...lists].every(l =>
+    [...l.querySelectorAll('.ex-en')].every(e => e.classList.contains('visible'))
+  );
+  lists.forEach(list => {
+    list.querySelectorAll('.ex-en').forEach(en => en.classList.toggle('visible', !allVisible));
+    list.querySelectorAll('.trans-btn').forEach(b => {
+      b.classList.toggle('active', !allVisible);
+      b.textContent = allVisible ? 'EN' : 'PT';
+    });
+  });
+  btn.textContent = allVisible ? '👁 Show all translations' : '🙈 Hide all translations';
+}
+
+// SPECIALIST MATCHING
+let specSelected = null;
+function selectSpec(el) {
+  if (el.classList.contains('correct') || el.classList.contains('disabled')) return;
+  if (!specSelected) {
+    specSelected = el; el.classList.add('selected');
+  } else {
+    if (specSelected === el) { el.classList.remove('selected'); specSelected = null; return; }
+    if (specSelected.parentElement === el.parentElement) {
+      specSelected.classList.remove('selected'); specSelected = el; el.classList.add('selected'); return;
+    }
+    if (specSelected.dataset.pair === el.dataset.pair) {
+      specSelected.classList.remove('selected'); specSelected.classList.add('correct', 'disabled');
+      el.classList.add('correct', 'disabled'); specSelected = null;
+      const allCorrect = [...document.querySelectorAll('#spec-match .match-item')].every(i => i.classList.contains('correct'));
+      if (allCorrect) { document.getElementById('spec-result').textContent = '🎉 Perfeito! All matched correctly!'; document.getElementById('spec-result').className = 'result-msg good'; }
+    } else {
+      specSelected.classList.remove('selected'); specSelected.classList.add('wrong');
+      el.classList.add('wrong');
+      const s = specSelected;
+      setTimeout(() => { s.classList.remove('wrong'); el.classList.remove('wrong'); }, 700);
+      specSelected = null;
+    }
+  }
+}
+
+// CORRECTION EXERCISE
+function checkCorrections() {
+  const inputs = document.querySelectorAll('#corr-ex input');
+  let correct = 0;
+  inputs.forEach(input => {
+    const ans = input.dataset.answer.trim().toLowerCase().replace(/[.?]/g, '');
+    const val = input.value.trim().toLowerCase().replace(/[.?]/g, '');
+    input.classList.remove('correct', 'wrong');
+    if (val === ans) { input.classList.add('correct'); correct++; }
+    else if (val) { input.classList.add('wrong'); }
+  });
+  const res = document.getElementById('corr-result');
+  if (correct === inputs.length) { res.textContent = '🎉 Perfeito! All corrections right!'; res.className = 'result-msg good'; }
+  else { res.textContent = `${correct}/${inputs.length} correcto. Tenta outra vez!`; res.className = 'result-msg bad'; }
+}
+
+// DIALOGUE EXERCISE
+function checkDialogue() {
+  const selects = document.querySelectorAll('#dial-ex select');
+  let correct = 0;
+  selects.forEach(sel => {
+    sel.classList.remove('correct', 'wrong');
+    if (!sel.value) return;
+    if (sel.value === sel.dataset.answer) { sel.classList.add('correct'); correct++; }
+    else { sel.classList.add('wrong'); }
+  });
+  const res = document.getElementById('dial-result');
+  const total = selects.length;
+  if (correct === total) { res.textContent = '🎉 Perfeito! All answers correct!'; res.className = 'result-msg good'; }
+  else { res.textContent = `${correct}/${total} correcto. Tenta outra vez!`; res.className = correct >= total * 0.6 ? 'result-msg good' : 'result-msg bad'; }
+}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

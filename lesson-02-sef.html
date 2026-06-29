@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<!--
+  LESSON: No SEF — Autorização de Residência
+  NUMBER: 02
+  TOPIC: Dialogue / Practical Life
+  LEVEL: B1
+  SOURCE: Portuguese textbook dialogue set at SEF immigration office
+  CREATED: 2026-05-21
+  AUTHOR: Claude (Anthropic)
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 02 — No SEF</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #c0392b; --primary-light: #e74c3c; --accent: #f39c12;
+    --bg: #fdfaf6; --surface: #ffffff; --text: #2c2c2c; --text-muted: #7f8c8d;
+    --success: #27ae60; --error: #e74c3c; --border: #e8e0d5;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
+  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+  .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; transition:opacity 0.2s; }
+  .top-nav a:hover { opacity:1; }
+  .top-nav span { color:white; opacity:0.4; }
+  .hero { background:linear-gradient(135deg, #2c3e50 0%, #3d5166 100%); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
+  .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(2rem,5vw,3.2rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
+  .hero h1 em { color:var(--accent); font-style:italic; }
+  .hero p { opacity:0.8; font-size:1rem; }
+  .hero-bg { position:absolute; right:-20px; top:50%; transform:translateY(-50%); font-size:16rem; font-family:'Nunito',sans-serif; font-weight:900; opacity:0.05; pointer-events:none; }
+  main { max-width:800px; margin:0 auto; padding:50px 40px; }
+  .section { margin-bottom:48px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+  .dialogue-box { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; overflow:hidden; }
+  .dialogue-line { padding:20px 28px; display:grid; grid-template-columns:110px 1fr; gap:20px; align-items:start; border-bottom:1px solid var(--border); cursor:pointer; transition:background 0.2s; }
+  .dialogue-line:last-child { border-bottom:none; }
+  .dialogue-line:hover { background:#fef9f4; }
+  .speaker { font-family:'Nunito',sans-serif; font-weight:700; font-size:1rem; color:var(--primary); }
+  .line-pt { font-size:1rem; line-height:1.6; margin-bottom:4px; }
+  .line-en { font-size:0.875rem; color:var(--text-muted); font-style:italic; line-height:1.5; display:none; }
+  .dialogue-line.revealed .line-en { display:block; }
+  .docs-list { background:var(--surface); border:1.5px solid var(--border); border-radius:10px; padding:20px 28px; list-style:none; }
+  .docs-list li { padding:12px 0; border-bottom:1px solid var(--border); display:flex; gap:14px; align-items:start; font-size:0.95rem; line-height:1.6; }
+  .docs-list li:last-child { border-bottom:none; }
+  .doc-num { background:var(--primary); color:white; border-radius:50%; width:24px; height:24px; display:flex; align-items:center; justify-content:center; font-size:0.75rem; font-weight:700; flex-shrink:0; margin-top:2px; }
+  .hint { font-size:0.75rem; color:var(--text-muted); text-align:center; padding:10px; background:#f9f6f0; }
+  .vocab-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  @media(max-width:500px){ .vocab-grid { grid-template-columns:1fr; } }
+  .vocab-item { background:var(--surface); border:1.5px solid var(--border); border-radius:8px; padding:14px 18px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  .vocab-pt { font-weight:600; font-size:0.95rem; }
+  .vocab-en { color:var(--text-muted); font-size:0.85rem; font-style:italic; text-align:right; }
+  .grammar-block { background:var(--surface); border:1.5px solid var(--border); border-left:4px solid var(--primary); border-radius:0 10px 10px 0; padding:24px 28px; margin-bottom:16px; }
+  .grammar-block h3 { font-family:'Nunito',sans-serif; font-size:1.1rem; margin-bottom:10px; }
+  .grammar-block p { font-size:0.9rem; line-height:1.7; color:var(--text-muted); margin-bottom:8px; }
+  .example { background:#fef9f4; border-radius:6px; padding:10px 14px; margin:6px 0; font-size:0.9rem; }
+  .example .pt { font-weight:600; }
+  .example .en { color:var(--text-muted); font-style:italic; font-size:0.85rem; }
+
+  /* Fill-in-blank exercise */
+  .fill-exercise { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:32px; }
+  .fill-intro { font-size:0.875rem; color:var(--text-muted); margin-bottom:24px; }
+  .fill-sentence { display:flex; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:18px; font-size:1rem; line-height:2; }
+  .fill-input { border:none; border-bottom:2px solid var(--primary); background:transparent; font-family:'Open Sans',sans-serif; font-size:1rem; padding:2px 6px; color:var(--text); outline:none; min-width:120px; text-align:center; transition:border-color 0.2s; }
+  .fill-input:focus { border-color:var(--accent); }
+  .fill-input.correct { border-color:var(--success); color:var(--success); }
+  .fill-input.wrong { border-color:var(--error); color:var(--error); }
+  .word-bank { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px; }
+  .word-chip { background:#fef3f2; border:1.5px solid #f5c6c2; border-radius:20px; padding:6px 14px; font-size:0.85rem; font-weight:600; color:var(--primary); cursor:pointer; transition:all 0.2s; user-select:none; }
+  .word-chip:hover { background:#f8d7da; }
+  .word-chip.used { opacity:0.35; pointer-events:none; text-decoration:line-through; }
+  .check-btn { background:var(--primary); color:white; border:none; border-radius:8px; padding:12px 28px; font-family:'Open Sans',sans-serif; font-size:0.9rem; font-weight:600; cursor:pointer; transition:background 0.2s; }
+  .check-btn:hover { background:var(--primary-light); }
+  .fill-result { margin-top:16px; font-size:0.9rem; display:none; }
+
+  .back-btn { display:inline-flex; align-items:center; gap:6px; background:var(--primary); color:white; text-decoration:none; padding:10px 20px; border-radius:8px; font-size:0.875rem; font-weight:600; margin-top:20px; transition:background 0.2s; }
+  .back-btn:hover { background:var(--primary-light); }
+  footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="top-nav">
+  <a href="index.html">← Índice</a>
+  <span>/</span>
+  <a href="#">Lição 02</a>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="lesson-badge">🏢 Lição 02 · Diálogo · B1</div>
+    <h1>No <em>SEF</em></h1>
+    <p>Vocabulário administrativo, obrigações e linguagem formal para a vida prática em Portugal</p>
+  </div>
+  <div class="hero-bg">02</div>
+</div>
+
+<main>
+
+  <div class="section">
+    <div class="section-label">Diálogo</div>
+    <div class="dialogue-box">
+      <div class="hint">💡 Clique em cada linha para ver a tradução em inglês</div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Balbir</div>
+        <div>
+          <div class="line-pt">Boa tarde. Queria renovar a minha autorização de residência permanente, por favor. Que documentos preciso de trazer?</div>
+          <div class="line-en">Good afternoon. I would like to renew my permanent residence permit, please. What documents do I need to bring?</div>
+        </div>
+      </div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Funcionária</div>
+        <div>
+          <div class="line-pt">Boa tarde. Os documentos necessários são:</div>
+          <div class="line-en">Good afternoon. The necessary documents are:</div>
+        </div>
+      </div>
+    </div>
+    <ul class="docs-list" style="margin-top:12px;">
+      <li><div class="doc-num">1</div><div><strong>Pedido em impresso próprio assinado pelo requerente.</strong><br><span style="color:var(--text-muted);font-size:0.875rem;font-style:italic;">A request on the official form, signed by the applicant.</span></div></li>
+      <li><div class="doc-num">2</div><div><strong>Duas fotografias iguais, tipo passe, a cores e fundo liso, atualizadas e com boas condições de identificação.</strong><br><span style="color:var(--text-muted);font-size:0.875rem;font-style:italic;">Two identical passport-type photos, in colour with a plain background, recent and with good identification quality.</span></div></li>
+      <li><div class="doc-num">3</div><div><strong>O seu passaporte e autorização para consulta do registo criminal.</strong><br><span style="color:var(--text-muted);font-size:0.875rem;font-style:italic;">Your passport and authorisation to consult the criminal record.</span></div></li>
+    </ul>
+    <div class="dialogue-box" style="margin-top:12px;">
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Funcionária</div>
+        <div>
+          <div class="line-pt">Tem de vir cá pessoalmente.</div>
+          <div class="line-en">You must come here in person.</div>
+        </div>
+      </div>
+      <div class="dialogue-line" onclick="this.classList.toggle('revealed')">
+        <div class="speaker">Balbir</div>
+        <div>
+          <div class="line-pt">Muito obrigado.</div>
+          <div class="line-en">Thank you very much.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VOCABULARY -->
+  <div class="section">
+    <div class="section-label">Vocabulário</div>
+    <div class="vocab-grid">
+      <div class="vocab-item"><span class="vocab-pt">renovar</span><span class="vocab-en">to renew</span></div>
+      <div class="vocab-item"><span class="vocab-pt">autorização de residência</span><span class="vocab-en">residence permit</span></div>
+      <div class="vocab-item"><span class="vocab-pt">permanente</span><span class="vocab-en">permanent</span></div>
+      <div class="vocab-item"><span class="vocab-pt">impresso próprio</span><span class="vocab-en">official form</span></div>
+      <div class="vocab-item"><span class="vocab-pt">assinado</span><span class="vocab-en">signed</span></div>
+      <div class="vocab-item"><span class="vocab-pt">requerente</span><span class="vocab-en">applicant</span></div>
+      <div class="vocab-item"><span class="vocab-pt">fotografia tipo passe</span><span class="vocab-en">passport photo</span></div>
+      <div class="vocab-item"><span class="vocab-pt">fundo liso</span><span class="vocab-en">plain background</span></div>
+      <div class="vocab-item"><span class="vocab-pt">registo criminal</span><span class="vocab-en">criminal record</span></div>
+      <div class="vocab-item"><span class="vocab-pt">pessoalmente</span><span class="vocab-en">in person</span></div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR -->
+  <div class="section">
+    <div class="section-label">Gramática</div>
+    <div class="grammar-block">
+      <h3>1. "Queria" — Polite request (imperfect)</h3>
+      <p>Use the <strong>imperfect tense</strong> of <em>querer</em> to make polite requests — much softer than <em>quero</em> (I want).</p>
+      <div class="example"><div class="pt">Queria renovar a minha autorização.</div><div class="en">I would like to renew my permit.</div></div>
+      <div class="example"><div class="pt">Queria um café, por favor.</div><div class="en">I would like a coffee, please.</div></div>
+    </div>
+    <div class="grammar-block">
+      <h3>2. "Preciso de + infinitive" — I need to</h3>
+      <p>Always use <strong>de</strong> between <em>precisar</em> and the following verb or noun.</p>
+      <div class="example"><div class="pt">Preciso de <strong>trazer</strong> documentos.</div><div class="en">I need to bring documents.</div></div>
+      <div class="example"><div class="pt">Preciso de <strong>renovar</strong> o passaporte.</div><div class="en">I need to renew my passport.</div></div>
+    </div>
+    <div class="grammar-block">
+      <h3>3. "Tem de + infinitive" — You must / have to</h3>
+      <p>Use <strong>ter de</strong> to express obligation. Works for all persons when conjugated.</p>
+      <div class="example"><div class="pt">Tem de vir cá pessoalmente.</div><div class="en">You have to come here in person.</div></div>
+      <div class="example"><div class="pt">Tens de trazer o passaporte.</div><div class="en">You have to bring your passport.</div></div>
+    </div>
+  </div>
+
+  <!-- FILL IN THE BLANK -->
+  <div class="section">
+    <div class="section-label">Exercício — Preencha os espaços</div>
+    <div class="fill-exercise">
+      <p class="fill-intro">Use as palavras do banco para completar as frases. Clique numa palavra e depois clique no espaço correspondente.</p>
+
+      <div class="word-bank" id="word-bank">
+        <div class="word-chip" onclick="selectWord(this)">renovar</div>
+        <div class="word-chip" onclick="selectWord(this)">preciso de</div>
+        <div class="word-chip" onclick="selectWord(this)">tem de</div>
+        <div class="word-chip" onclick="selectWord(this)">queria</div>
+        <div class="word-chip" onclick="selectWord(this)">pessoalmente</div>
+      </div>
+
+      <div class="fill-sentence">
+        <span>Boa tarde,</span>
+        <input class="fill-input" id="f1" data-answer="queria" placeholder="______" onclick="fillInput(this)" readonly>
+        <span>um café, por favor.</span>
+      </div>
+      <div class="fill-sentence">
+        <span>Que documentos</span>
+        <input class="fill-input" id="f2" data-answer="preciso de" placeholder="______" onclick="fillInput(this)" readonly>
+        <span>trazer?</span>
+      </div>
+      <div class="fill-sentence">
+        <span>O senhor</span>
+        <input class="fill-input" id="f3" data-answer="tem de" placeholder="______" onclick="fillInput(this)" readonly>
+        <span>vir cá</span>
+        <input class="fill-input" id="f4" data-answer="pessoalmente" placeholder="______" onclick="fillInput(this)" readonly>
+        <span>.</span>
+      </div>
+      <div class="fill-sentence">
+        <span>Quero</span>
+        <input class="fill-input" id="f5" data-answer="renovar" placeholder="______" onclick="fillInput(this)" readonly>
+        <span>a minha autorização.</span>
+      </div>
+
+      <button class="check-btn" onclick="checkFill()">Verificar respostas</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div class="fill-result" id="fill-result"></div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Voltar ao índice</a>
+</main>
+<footer>Português Europeu · Lição 02 · 2026-05-21</footer>
+
+<script>
+let selectedWord = null;
+
+function selectWord(el) {
+  if (el.classList.contains('used')) return;
+  document.querySelectorAll('.word-chip').forEach(c => c.style.outline = 'none');
+  selectedWord = el;
+  el.style.outline = '2px solid #c0392b';
+}
+
+function fillInput(input) {
+  if (!selectedWord) return;
+  // Clear previous assignment if any
+  const prev = input.dataset.filled;
+  if (prev) {
+    document.querySelectorAll('.word-chip').forEach(c => {
+      if (c.textContent === prev) c.classList.remove('used');
+    });
+  }
+  input.value = selectedWord.textContent;
+  input.dataset.filled = selectedWord.textContent;
+  input.classList.remove('correct','wrong');
+  selectedWord.classList.add('used');
+  selectedWord.style.outline = 'none';
+  selectedWord = null;
+}
+
+function checkFill() {
+  const inputs = document.querySelectorAll('.fill-input');
+  let ok = 0;
+  inputs.forEach(inp => {
+    if (inp.value.toLowerCase().trim() === inp.dataset.answer.toLowerCase()) {
+      inp.classList.add('correct'); inp.classList.remove('wrong'); ok++;
+    } else {
+      inp.classList.add('wrong'); inp.classList.remove('correct');
+    }
+  });
+  const res = document.getElementById('fill-result');
+  res.style.display = 'block';
+  if (ok === inputs.length) {
+    res.style.color = 'var(--success)';
+    res.textContent = `✓ Perfeito! Todas as ${inputs.length} respostas corretas!`;
+  } else {
+    res.style.color = 'var(--error)';
+    res.textContent = `${ok}/${inputs.length} corretas. As respostas erradas estão marcadas a vermelho.`;
+  }
+}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

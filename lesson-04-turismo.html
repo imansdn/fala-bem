@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<!--
+  LESSON: Potencial Turístico de Portugal
+  NUMBER: 04
+  TOPIC: Vocabulary / Reading
+  LEVEL: B1
+  SOURCE: Infographic — Portugal's tourist potential
+  CREATED: 2026-05-21
+  AUTHOR: Claude (Anthropic)
+-->
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 04 — Potencial Turístico de Portugal</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<style>
+  :root { --primary:#c0392b; --primary-light:#e74c3c; --accent:#f39c12; --bg:#fdfaf6; --surface:#ffffff; --text:#2c2c2c; --text-muted:#7f8c8d; --success:#27ae60; --error:#e74c3c; --border:#e8e0d5; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
+  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+  .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; } .top-nav a:hover { opacity:1; } .top-nav span { color:white; opacity:0.4; }
+  .hero { background:linear-gradient(135deg,#006600,#004400); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
+  .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(1.8rem,4vw,3rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
+  .hero h1 em { color:var(--accent); font-style:italic; }
+  .hero p { opacity:0.8; font-size:1rem; }
+  main { max-width:800px; margin:0 auto; padding:50px 40px; }
+  .section { margin-bottom:48px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--primary); margin-bottom:16px; display:flex; align-items:center; gap:8px; }
+  .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+  .infographic-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
+  .info-card { background:var(--surface); border:1.5px solid var(--border); border-radius:10px; padding:20px; display:flex; gap:14px; align-items:start; transition:all 0.2s; cursor:default; }
+  .info-card:hover { border-color:var(--primary); box-shadow:0 4px 16px rgba(192,57,43,0.1); }
+  .info-icon { font-size:1.8rem; flex-shrink:0; }
+  .info-pt { font-weight:600; font-size:0.95rem; margin-bottom:4px; }
+  .info-en { font-size:0.8rem; color:var(--text-muted); font-style:italic; }
+  .vocab-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  @media(max-width:500px){ .vocab-grid{grid-template-columns:1fr;} .infographic-grid{grid-template-columns:1fr;} }
+  .vocab-item { background:var(--surface); border:1.5px solid var(--border); border-radius:8px; padding:14px 18px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  .vocab-pt { font-weight:600; font-size:0.95rem; }
+  .vocab-en { color:var(--text-muted); font-size:0.85rem; font-style:italic; text-align:right; }
+  .grammar-block { background:var(--surface); border:1.5px solid var(--border); border-left:4px solid var(--primary); border-radius:0 10px 10px 0; padding:24px 28px; margin-bottom:16px; }
+  .grammar-block h3 { font-family:'Nunito',sans-serif; font-size:1.1rem; margin-bottom:10px; }
+  .grammar-block p { font-size:0.9rem; line-height:1.7; color:var(--text-muted); margin-bottom:8px; }
+  table.adj-table { width:100%; border-collapse:collapse; font-size:0.9rem; }
+  table.adj-table th { background:var(--bg); padding:10px 12px; text-align:left; font-weight:700; font-size:0.8rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--text-muted); border-bottom:2px solid var(--border); }
+  table.adj-table td { padding:10px 12px; border-bottom:1px solid var(--border); }
+  table.adj-table tr:last-child td { border-bottom:none; }
+  /* drag/drop style quiz */
+  .adj-quiz { background:var(--surface); border:1.5px solid var(--border); border-radius:12px; padding:32px; }
+  .adj-intro { font-size:0.875rem; color:var(--text-muted); margin-bottom:20px; }
+  .adj-sentence { font-size:1rem; line-height:2; margin-bottom:14px; display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+  .adj-blank { border:none; border-bottom:2px solid var(--primary); background:transparent; font-family:'Open Sans',sans-serif; font-size:1rem; padding:2px 8px; color:var(--text); outline:none; min-width:130px; text-align:center; }
+  .adj-blank.correct { border-color:var(--success); color:var(--success); }
+  .adj-blank.wrong { border-color:var(--error); color:var(--error); }
+  .check-btn { background:var(--primary); color:white; border:none; border-radius:8px; padding:12px 28px; font-family:'Open Sans',sans-serif; font-size:0.9rem; font-weight:600; cursor:pointer; transition:background 0.2s; margin-top:8px; }
+  .check-btn:hover { background:var(--primary-light); }
+  .adj-result { margin-top:14px; font-size:0.9rem; display:none; }
+  .back-btn { display:inline-flex; align-items:center; gap:6px; background:var(--primary); color:white; text-decoration:none; padding:10px 20px; border-radius:8px; font-size:0.875rem; font-weight:600; margin-top:20px; transition:background 0.2s; }
+  .back-btn:hover { background:var(--primary-light); }
+  footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="top-nav"><a href="index.html">← Índice</a><span>/</span><a href="#">Lição 04</a></div>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="lesson-badge">🇵🇹 Lição 04 · Vocabulário · B1</div>
+    <h1>Potencial Turístico<br>de <em>Portugal</em></h1>
+    <p>Vocabulário descritivo, concordância de adjetivos e expressões sobre turismo</p>
+  </div>
+</div>
+<main>
+  <div class="section">
+    <div class="section-label">Infografia — Pontos Turísticos</div>
+    <div class="infographic-grid">
+      <div class="info-card"><div class="info-icon">🌤️</div><div><div class="info-pt">Clima temperado mediterrânico</div><div class="info-en">Temperate Mediterranean climate</div></div></div>
+      <div class="info-card"><div class="info-icon">☀️</div><div><div class="info-pt">Mais de 220 dias de sol por ano</div><div class="info-en">More than 220 sunny days per year</div></div></div>
+      <div class="info-card"><div class="info-icon">🛡️</div><div><div class="info-pt">Segurança no território</div><div class="info-en">Safety in the territory</div></div></div>
+      <div class="info-card"><div class="info-icon">🐟</div><div><div class="info-pt">Gastronomia variada</div><div class="info-en">Varied gastronomy</div></div></div>
+      <div class="info-card"><div class="info-icon">🏛️</div><div><div class="info-pt">Património histórico e cultural</div><div class="info-en">Historical and cultural heritage</div></div></div>
+      <div class="info-card"><div class="info-icon">🏖️</div><div><div class="info-pt">Extensa costa litoral com praias de areia fina e branca</div><div class="info-en">Extensive coastline with fine white sandy beaches</div></div></div>
+      <div class="info-card"><div class="info-icon">😊</div><div><div class="info-pt">Prestação de serviços a preços competitivos</div><div class="info-en">Quality services at competitive prices</div></div></div>
+      <div class="info-card"><div class="info-icon">🌲</div><div><div class="info-pt">Paisagens diversificadas</div><div class="info-en">Diverse landscapes</div></div></div>
+      <div class="info-card"><div class="info-icon">🛣️</div><div><div class="info-pt">Modernas redes de transporte</div><div class="info-en">Modern transport networks</div></div></div>
+      <div class="info-card"><div class="info-icon">🤝</div><div><div class="info-pt">Povo hospitaleiro</div><div class="info-en">Hospitable people</div></div></div>
+      <div class="info-card"><div class="info-icon">🏙️</div><div><div class="info-pt">Cidades modernas e organizadas</div><div class="info-en">Modern and organised cities</div></div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Vocabulário</div>
+    <div class="vocab-grid">
+      <div class="vocab-item"><span class="vocab-pt">potencial turístico</span><span class="vocab-en">tourist potential</span></div>
+      <div class="vocab-item"><span class="vocab-pt">temperado</span><span class="vocab-en">temperate</span></div>
+      <div class="vocab-item"><span class="vocab-pt">gastronomia</span><span class="vocab-en">gastronomy, cuisine</span></div>
+      <div class="vocab-item"><span class="vocab-pt">hospitaleiro</span><span class="vocab-en">hospitable, welcoming</span></div>
+      <div class="vocab-item"><span class="vocab-pt">paisagens</span><span class="vocab-en">landscapes</span></div>
+      <div class="vocab-item"><span class="vocab-pt">vinícola</span><span class="vocab-en">wine-producing</span></div>
+      <div class="vocab-item"><span class="vocab-pt">diversificado</span><span class="vocab-en">diverse, varied</span></div>
+      <div class="vocab-item"><span class="vocab-pt">competitivo</span><span class="vocab-en">competitive</span></div>
+      <div class="vocab-item"><span class="vocab-pt">areia fina e branca</span><span class="vocab-en">fine white sand</span></div>
+      <div class="vocab-item"><span class="vocab-pt">insular</span><span class="vocab-en">island-related</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Gramática — Concordância de Adjetivos</div>
+    <div class="grammar-block">
+      <h3>Adjectives agree with the noun in gender and number</h3>
+      <p>In Portuguese, adjectives must match the noun they describe — masculine/feminine, singular/plural.</p>
+      <table class="adj-table">
+        <tr><th>Noun (gender)</th><th>Adjective</th><th>Full phrase</th></tr>
+        <tr><td>o clima (masc.)</td><td>temperado</td><td><em>clima temperado</em></td></tr>
+        <tr><td>a costa (fem.)</td><td>extensa</td><td><em>costa extensa</em></td></tr>
+        <tr><td>os preços (masc. pl.)</td><td>competitivos</td><td><em>preços competitivos</em></td></tr>
+        <tr><td>as cidades (fem. pl.)</td><td>modernas e organizadas</td><td><em>cidades modernas e organizadas</em></td></tr>
+        <tr><td>as paisagens (fem. pl.)</td><td>diversificadas</td><td><em>paisagens diversificadas</em></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-label">Exercício — Complete com a Forma Correta do Adjetivo</div>
+    <div class="adj-quiz">
+      <p class="adj-intro">Escreva a forma correta do adjetivo entre parênteses, concordando com o substantivo em género e número.</p>
+      <div class="adj-sentence">O povo português é muito <input class="adj-blank" id="a1" data-answer="hospitaleiro" placeholder="hospitaleiro/a"> (hospitaleiro).</div>
+      <div class="adj-sentence">As praias de Portugal têm areia <input class="adj-blank" id="a2" data-answer="fina" placeholder="fino/a"> e <input class="adj-blank" id="a3" data-answer="branca" placeholder="branco/a"> (fino / branco).</div>
+      <div class="adj-sentence">Portugal tem paisagens muito <input class="adj-blank" id="a4" data-answer="diversificadas" placeholder="diversificado/a/os/as"> (diversificado).</div>
+      <div class="adj-sentence">As redes de transporte são muito <input class="adj-blank" id="a5" data-answer="modernas" placeholder="moderno/a/os/as"> (moderno).</div>
+      <div class="adj-sentence">O clima de Portugal é <input class="adj-blank" id="a6" data-answer="temperado" placeholder="temperado/a"> (temperado).</div>
+      <button class="check-btn" onclick="checkAdj()">Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div class="adj-result" id="adj-result"></div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">← Voltar ao índice</a>
+</main>
+<footer>Português Europeu · Lição 04 · 2026-05-21</footer>
+<script>
+function checkAdj() {
+  const inputs = document.querySelectorAll('.adj-blank');
+  let ok = 0;
+  inputs.forEach(inp => {
+    const val = inp.value.trim().toLowerCase();
+    const ans = inp.dataset.answer.toLowerCase();
+    inp.classList.remove('correct','wrong');
+    if (val === ans) { inp.classList.add('correct'); ok++; }
+    else { inp.classList.add('wrong'); }
+  });
+  const res = document.getElementById('adj-result');
+  res.style.display = 'block';
+  if (ok === inputs.length) {
+    res.style.color = 'var(--success)'; res.textContent = '✓ Excelente! Todas corretas!';
+  } else {
+    res.style.color = 'var(--error)'; res.textContent = `${ok}/${inputs.length} corretas.`;
+  }
+}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

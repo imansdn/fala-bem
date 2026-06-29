@@ -1,0 +1,600 @@
+<!--
+  LESSON: Imperativo — Commands in Portuguese
+  NUMBER: 16
+  TOPIC: Grammar
+  LEVEL: A1
+  SOURCE: CESAE Digital — Module 6454 "O Corpo Humano, Saúde e Serviços" (A1 Exam)
+  CREATED: 2026-06-25
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lição 16 — Imperativo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #c0392b;
+      --primary-light: #e74c3c;
+      --accent: #f39c12;
+      --bg: #fdfaf6;
+      --surface: #ffffff;
+      --text: #2c2c2c;
+      --text-muted: #7f8c8d;
+      --success: #27ae60;
+      --border: #e8e0d5;
+      --trans-bg: #eaf6f0;
+      --trans-border: #a8d8bb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
+
+    .lesson-header { background: linear-gradient(135deg, #7d3c98 0%, #5b2c6f 100%); color: white; padding: 48px 24px 36px; text-align: center; }
+    .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
+    .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+    .lesson-subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 20px; }
+    .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .badge { padding: 4px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; }
+    .badge-level { background: rgba(255,255,255,0.2); }
+    .badge-topic { background: var(--accent); color: #5d3a00; }
+    .back-link { display: inline-block; margin-top: 20px; color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.88rem; }
+    .back-link:hover { color: white; }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+    .section { background: var(--surface); border-radius: 14px; padding: 32px; margin-bottom: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+    .section-title { font-family: 'Nunito', sans-serif; font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .section-title::after { content: ''; flex: 1; height: 2px; background: var(--border); }
+
+    /* CONJUGATION TABLES */
+    .conj-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 16px; }
+    .conj-table { border-radius: 10px; overflow: hidden; border: 1.5px solid var(--border); }
+    .conj-table-header { background: #7d3c98; color: white; padding: 10px 16px; font-weight: 700; font-size: 0.9rem; }
+    .conj-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; border-bottom: 1px solid var(--border); font-size: 0.95rem; gap: 8px; }
+    .conj-row:last-child { border-bottom: none; }
+    .conj-row:nth-child(even) { background: var(--bg); }
+    .conj-pron { color: var(--text-muted); font-size: 0.88rem; }
+    .conj-aff { font-weight: 700; color: var(--success); min-width: 70px; text-align: center; }
+    .conj-neg { font-weight: 700; color: var(--primary); min-width: 90px; text-align: center; }
+    .conj-col-headers { display: flex; justify-content: flex-end; gap: 8px; padding: 0 16px 4px; font-size: 0.75rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+    .col-aff { min-width: 70px; text-align: center; color: var(--success); }
+    .col-neg { min-width: 90px; text-align: center; color: var(--primary); }
+
+    .spotlight { background: #fff8e1; border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 18px 22px; margin: 16px 0; }
+    .spotlight h4 { font-weight: 700; color: #7d5800; margin-bottom: 8px; font-size: 1rem; }
+    .spotlight p, .spotlight ul { font-size: 0.95rem; color: #5d4200; }
+    .spotlight ul { padding-left: 1.4em; }
+
+    /* FORMATION DIAGRAM */
+    .formation-box { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+    @media (max-width: 600px) { .formation-box { grid-template-columns: 1fr; } }
+    .formation-card { border-radius: 10px; padding: 18px; }
+    .formation-card.aff { background: #eafaf2; border: 1.5px solid var(--trans-border); }
+    .formation-card.neg { background: #fdf2f2; border: 1.5px solid #f5a8a8; }
+    .formation-card h4 { font-weight: 700; margin-bottom: 10px; font-size: 0.95rem; }
+    .formation-card.aff h4 { color: #1a7a45; }
+    .formation-card.neg h4 { color: var(--primary); }
+    .form-rule { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 6px; }
+    .form-example { font-family: monospace; background: rgba(0,0,0,0.04); border-radius: 6px; padding: 6px 10px; font-size: 0.92rem; margin-bottom: 4px; }
+
+    /* HEALTH ADVICE CARDS */
+    .advice-grid { display: grid; gap: 12px; margin-top: 16px; }
+    .advice-card { display: flex; align-items: flex-start; gap: 14px; background: var(--bg); border-radius: 10px; padding: 14px 18px; border: 1.5px solid var(--border); }
+    .advice-icon { font-size: 1.4rem; flex-shrink: 0; }
+    .advice-content { flex: 1; }
+    .advice-inf { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 2px; }
+    .advice-imp { font-weight: 700; color: var(--primary); font-size: 1.05rem; }
+    .advice-en { font-size: 0.88rem; font-style: italic; color: var(--text-muted); }
+
+    /* TRANSLATION TOGGLE */
+    .ex-list { list-style: none; padding: 0; }
+    .ex-item { margin-bottom: 8px; }
+    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
+    .ex-pt { flex: 1; }
+    .pt-word { color: var(--primary); font-weight: 700; }
+    .ex-en { display: none; }
+    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
+    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
+    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
+    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
+    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+
+    /* EXERCISE */
+    .exercise-block { background: var(--bg); border-radius: 10px; padding: 22px; margin-top: 16px; border: 1.5px solid var(--border); }
+    .exercise-block h4 { font-weight: 700; margin-bottom: 14px; }
+    .rewrite-list { list-style: none; padding: 0; counter-reset: rw; }
+    .rewrite-item { counter-increment: rw; margin-bottom: 14px; }
+    .rewrite-item::before { content: counter(rw) '.'; font-weight: 700; color: #7d3c98; margin-right: 8px; }
+    .inf-sentence { font-style: italic; color: var(--text-muted); font-size: 0.9rem; margin-bottom: 4px; }
+    .rewrite-row { display: flex; align-items: center; gap: 10px; }
+    .arrow { color: var(--accent); font-weight: 700; }
+    .blank-input { border: none; border-bottom: 2px solid #7d3c98; background: transparent; font-family: 'Open Sans', sans-serif; font-size: 1rem; color: var(--text); min-width: 180px; flex: 1; outline: none; padding: 2px 4px; transition: border-color 0.2s; }
+    .blank-input:focus { border-bottom-color: var(--accent); }
+    .blank-input.correct { border-bottom-color: var(--success); color: var(--success); font-weight: 700; }
+    .blank-input.wrong { border-bottom-color: var(--primary); color: var(--primary); }
+    .check-btn { margin-top: 16px; background: #7d3c98; color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+    .check-btn:hover { background: #6c3483; }
+    .show-answers-btn { margin-top: 8px; margin-left: 10px; background: none; border: 1.5px solid var(--border); border-radius: 8px; padding: 9px 18px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; color: var(--text-muted); cursor: pointer; }
+    .show-answers-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+    .result-msg.good { color: var(--success); }
+    .result-msg.bad { color: var(--primary); }
+  
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+
+<div class="lesson-header">
+  <div class="lesson-number">Lição 16</div>
+  <h1 class="lesson-title">Imperativo</h1>
+  <p class="lesson-subtitle">Giving Commands & Health Advice</p>
+  <div class="badges">
+    <span class="badge badge-level">A1</span>
+    <span class="badge badge-topic">Gramática</span>
+  </div>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+</div>
+
+<div class="container">
+
+  <!-- GRAMMAR EXPLANATION -->
+  <div class="section">
+    <h2 class="section-title" data-en="The Imperative Mood">O Imperativo</h2>
+    <p>The <strong>Imperativo</strong> is used to give orders, instructions, advice, or make requests. Portuguese has two forms: <strong>affirmative</strong> (do!) and <strong>negative</strong> (don't!).</p>
+
+    <!-- FORMATION -->
+    <div class="formation-box">
+      <div class="formation-card aff">
+        <h4>✅ Imperativo Afirmativo</h4>
+        <p class="form-rule">For <strong>tu</strong>: take the present tense <em>ele/ela</em> form</p>
+        <div class="form-example">tomar → toma!</div>
+        <div class="form-example">comer → come!</div>
+        <div class="form-example">dormir → dorme!</div>
+        <p class="form-rule" style="margin-top:10px;">For <strong>você</strong>: use the subjunctive form</p>
+        <div class="form-example">tomar → tome!</div>
+        <div class="form-example">evitar → evite!</div>
+      </div>
+      <div class="formation-card neg">
+        <h4>🚫 Imperativo Negativo</h4>
+        <p class="form-rule">Always use the <strong>Conjuntivo Presente</strong> (subjunctive)</p>
+        <div class="form-example">não tomes! (tu)</div>
+        <div class="form-example">não tome! (você)</div>
+        <div class="form-example">não comas! (tu)</div>
+        <div class="form-example">não evites! (tu)</div>
+        <p class="form-rule" style="margin-top:10px;">Pattern: não + verb → swap final vowel<br>-ar → <strong>-es</strong> &nbsp; -er/-ir → <strong>-as</strong></p>
+      </div>
+    </div>
+
+    <!-- VERB TABLE -->
+    <h3 style="font-family:'Nunito',sans-serif; font-size:1.1rem; margin: 24px 0 12px;" data-en="Conjugation — Verbs from this lesson">Conjugação — Verbos desta lição</h3>
+    <div class="conj-grid">
+      <div class="conj-table">
+        <div class="conj-table-header">TOMAR (-AR)</div>
+        <div class="conj-col-headers"><span class="col-aff">Afirm.</span><span class="col-neg">Neg.</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-aff">toma</span><span class="conj-neg">não tomes</span></div>
+        <div class="conj-row"><span class="conj-pron">você</span><span class="conj-aff">tome</span><span class="conj-neg">não tome</span></div>
+        <div class="conj-row"><span class="conj-pron">vocês</span><span class="conj-aff">tomem</span><span class="conj-neg">não tomem</span></div>
+      </div>
+      <div class="conj-table">
+        <div class="conj-table-header">COMER (-ER)</div>
+        <div class="conj-col-headers"><span class="col-aff">Afirm.</span><span class="col-neg">Neg.</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-aff">come</span><span class="conj-neg">não comas</span></div>
+        <div class="conj-row"><span class="conj-pron">você</span><span class="conj-aff">coma</span><span class="conj-neg">não coma</span></div>
+        <div class="conj-row"><span class="conj-pron">vocês</span><span class="conj-aff">comam</span><span class="conj-neg">não comam</span></div>
+      </div>
+      <div class="conj-table">
+        <div class="conj-table-header">DORMIR (-IR)</div>
+        <div class="conj-col-headers"><span class="col-aff">Afirm.</span><span class="col-neg">Neg.</span></div>
+        <div class="conj-row"><span class="conj-pron">tu</span><span class="conj-aff">dorme</span><span class="conj-neg">não durmas</span></div>
+        <div class="conj-row"><span class="conj-pron">você</span><span class="conj-aff">durma</span><span class="conj-neg">não durma</span></div>
+        <div class="conj-row"><span class="conj-pron">vocês</span><span class="conj-aff">durmam</span><span class="conj-neg">não durmam</span></div>
+      </div>
+    </div>
+
+    <div class="spotlight">
+      <h4>💡 Negative imperativo = NOT the present tense</h4>
+      <p>A common mistake: <strong>Não come!</strong> ✗ &nbsp;→ &nbsp; <strong>Não comas!</strong> ✓ (tu). The negative always uses the subjunctive form — the final vowel switches.</p>
+    </div>
+  </div>
+
+  <!-- HEALTH ADVICE (from exam) -->
+  <div class="section">
+    <h2 class="section-title" data-en="Health Advice">Conselhos de Saúde</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">These health tips from the exam use the <strong>você</strong> form of the imperativo — polite health advice.</p>
+    <div class="advice-grid">
+      <div class="advice-card">
+        <div class="advice-icon">☀️</div>
+        <div class="advice-content">
+          <div class="advice-inf">tomar → </div>
+          <div class="advice-imp">Tome sempre o pequeno-almoço.</div>
+          <div class="advice-en">Always have breakfast.</div>
+        </div>
+      </div>
+      <div class="advice-card">
+        <div class="advice-icon">⏰</div>
+        <div class="advice-content">
+          <div class="advice-inf">não passar → </div>
+          <div class="advice-imp">Não passe mais de três horas e meia sem comer.</div>
+          <div class="advice-en">Don't go more than three and a half hours without eating.</div>
+        </div>
+      </div>
+      <div class="advice-card">
+        <div class="advice-icon">🧂</div>
+        <div class="advice-content">
+          <div class="advice-inf">evitar → </div>
+          <div class="advice-imp">Evite alimentos com muito sal.</div>
+          <div class="advice-en">Avoid foods with a lot of salt.</div>
+        </div>
+      </div>
+      <div class="advice-card">
+        <div class="advice-icon">🍬</div>
+        <div class="advice-content">
+          <div class="advice-inf">não comer → </div>
+          <div class="advice-imp">Não coma alimentos com açúcar.</div>
+          <div class="advice-en">Don't eat sugary foods.</div>
+        </div>
+      </div>
+      <div class="advice-card">
+        <div class="advice-icon">🍟</div>
+        <div class="advice-content">
+          <div class="advice-inf">evitar → </div>
+          <div class="advice-imp">Evite os fritos.</div>
+          <div class="advice-en">Avoid fried foods.</div>
+        </div>
+      </div>
+      <div class="advice-card">
+        <div class="advice-icon">🥛</div>
+        <div class="advice-content">
+          <div class="advice-inf">beber → </div>
+          <div class="advice-imp">Beba diariamente leite (ou iogurte).</div>
+          <div class="advice-en">Drink milk (or yogurt) daily.</div>
+        </div>
+      </div>
+      <div class="advice-card">
+        <div class="advice-icon">🥗</div>
+        <div class="advice-content">
+          <div class="advice-inf">comer → </div>
+          <div class="advice-imp">Coma vegetais na sopa ou na salada.</div>
+          <div class="advice-en">Eat vegetables in soup or salad.</div>
+        </div>
+      </div>
+      <div class="advice-card">
+        <div class="advice-icon">😴</div>
+        <div class="advice-content">
+          <div class="advice-inf">dormir → </div>
+          <div class="advice-imp">Durma pelo menos oito horas.</div>
+          <div class="advice-en">Sleep at least eight hours.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXAMPLE SENTENCES -->
+  <div class="section">
+    <h2 class="section-title" data-en="More Examples">Mais Exemplos</h2>
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.ex-list-imp')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list ex-list-imp">
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Fala</span> mais devagar, por favor! (tu)</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Speak more slowly, please!</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Não fumes</span> dentro de casa. (tu)</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Don't smoke inside the house.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Beba</span> muita água. (você)</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Drink plenty of water.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Não coma</span> tantos fritos. (você)</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Don't eat so much fried food.</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row">
+          <div class="ex-pt"><span class="pt-word">Descanse</span> mais e <span class="pt-word">faça</span> exercício. (você)</div>
+          <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+        </div>
+        <div class="ex-en">Rest more and exercise.</div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE: REWRITE IN IMPERATIVO (você) -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise — Rewrite in the Imperative">Exercício — Reescreva no Imperativo</h2>
+    <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:16px;">Rewrite each piece of advice using the <strong>Imperativo (você)</strong> form. The verb is given in the infinitive.</p>
+    <div class="exercise-block" id="imp-ex">
+      <ul class="rewrite-list">
+        <li class="rewrite-item">
+          <div class="inf-sentence">Tomar sempre o pequeno-almoço.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Tome sempre o pequeno-almoço." placeholder="Tome…">
+          </div>
+        </li>
+        <li class="rewrite-item">
+          <div class="inf-sentence">Não passar mais de três horas sem comer.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Não passe mais de três horas sem comer." placeholder="Não passe…">
+          </div>
+        </li>
+        <li class="rewrite-item">
+          <div class="inf-sentence">Evitar alimentos com muito sal.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Evite alimentos com muito sal." placeholder="Evite…">
+          </div>
+        </li>
+        <li class="rewrite-item">
+          <div class="inf-sentence">Não comer alimentos com açúcar.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Não coma alimentos com açúcar." placeholder="Não coma…">
+          </div>
+        </li>
+        <li class="rewrite-item">
+          <div class="inf-sentence">Beber diariamente leite.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Beba diariamente leite." placeholder="Beba…">
+          </div>
+        </li>
+        <li class="rewrite-item">
+          <div class="inf-sentence">Comer vegetais na sopa ou na salada.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Coma vegetais na sopa ou na salada." placeholder="Coma…">
+          </div>
+        </li>
+        <li class="rewrite-item">
+          <div class="inf-sentence">Dormir pelo menos oito horas.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Durma pelo menos oito horas." placeholder="Durma…">
+          </div>
+        </li>
+        <li class="rewrite-item">
+          <div class="inf-sentence">Evitar os fritos.</div>
+          <div class="rewrite-row">
+            <span class="arrow">→</span>
+            <input class="blank-input" data-answer="Evite os fritos." placeholder="Evite…">
+          </div>
+        </li>
+      </ul>
+      <button class="check-btn" onclick="checkImp()">Verificar</button>
+      <button class="show-answers-btn" onclick="showImpAnswers()">Ver respostas</button>
+        <button class="btn-clear" onclick="clearImpAnswers()">✕ Limpar</button>
+      <div id="imp-result" class="result-msg"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleTrans(btn) {
+  const item = btn.closest('.ex-item');
+  const en = item.querySelector('.ex-en');
+  const isVisible = en.classList.contains('visible');
+  en.classList.toggle('visible', !isVisible);
+  btn.classList.toggle('active', !isVisible);
+  btn.textContent = isVisible ? 'EN' : 'PT';
+}
+function toggleAll(btn, listSelector) {
+  const lists = document.querySelectorAll(listSelector);
+  const allVisible = [...lists].every(l =>
+    [...l.querySelectorAll('.ex-en')].every(e => e.classList.contains('visible'))
+  );
+  lists.forEach(list => {
+    list.querySelectorAll('.ex-en').forEach(en => en.classList.toggle('visible', !allVisible));
+    list.querySelectorAll('.trans-btn').forEach(b => {
+      b.classList.toggle('active', !allVisible);
+      b.textContent = allVisible ? 'EN' : 'PT';
+    });
+  });
+  btn.textContent = allVisible ? '👁 Show all translations' : '🙈 Hide all translations';
+}
+
+function normalise(s) {
+  return s.trim().toLowerCase()
+    .normalize('NFD').replace(/[̀-ͯ]/g, '') // strip accents for lenient matching
+    .replace(/[.!?]/g, '').replace(/\s+/g, ' ');
+}
+
+function checkImp() {
+  const inputs = document.querySelectorAll('#imp-ex .blank-input');
+  let correct = 0;
+  inputs.forEach(input => {
+    input.classList.remove('correct', 'wrong');
+    const ans = normalise(input.dataset.answer);
+    const val = normalise(input.value);
+    if (val === ans) { input.classList.add('correct'); correct++; }
+    else if (val) { input.classList.add('wrong'); }
+  });
+  const res = document.getElementById('imp-result');
+  if (correct === inputs.length) {
+    res.textContent = `🎉 Perfeito! ${correct}/${inputs.length} correcto!`;
+    res.className = 'result-msg good';
+  } else {
+    res.textContent = `${correct}/${inputs.length} correcto. Verifica os erros.`;
+    res.className = correct >= inputs.length * 0.6 ? 'result-msg good' : 'result-msg bad';
+  }
+}
+
+function showImpAnswers() {
+  document.querySelectorAll('#imp-ex .blank-input').forEach(input => {
+    input.value = input.dataset.answer;
+    input.classList.add('correct'); input.classList.remove('wrong');
+  });
+  const res = document.getElementById('imp-result');
+  res.textContent = 'Respostas reveladas — estuda os padrões!';
+  res.className = 'result-msg bad';
+}
+
+function clearImpAnswers() {
+  document.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!-- 
+  Lesson 22: Compras, Serviços e Direções
+  Module 5 | Level A1/A2 | Topic: Vocabulário + Gramática
+  Portuguese for Immigrants — lesson-22-compras-servicos.html
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 22 – Compras, Serviços e Direções</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary:#c0392b; --primary-light:#e74c3c; --accent:#f39c12;
+  --bg:#fdfaf6; --surface:#fff; --text:#2c2c2c; --text-muted:#7f8c8d;
+  --success:#27ae60; --border:#e8e0d5; --trans-bg:#eaf6f0; --trans-border:#a8d8bb;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text)}
+.header{background:linear-gradient(135deg,#2980b9,#1a5276);color:#fff;padding:2.5rem 2rem;text-align:center}
+.header h1{font-family:'Nunito',sans-serif;font-size:2.2rem;margin-bottom:.3rem}
+.header .meta{opacity:.85;font-size:.95rem;display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+.back-link{display:inline-block;color:#fff;text-decoration:none;margin-bottom:1rem;opacity:.85;font-size:.95rem}
+.back-link:hover{opacity:1}
+.container{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.section{background:var(--surface);border-radius:12px;border:1px solid var(--border);padding:2rem;margin-bottom:2rem}
+.section h2{font-family:'Nunito',sans-serif;color:var(--primary);font-size:1.5rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:2px solid var(--border)}
+.section h3{font-family:'Nunito',sans-serif;color:#2980b9;font-size:1.15rem;margin:1.2rem 0 .7rem}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.8rem}
+.vocab-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.8rem 1rem;text-align:center}
+.vocab-card .pt{font-weight:700;color:var(--primary);font-size:1rem}
+.vocab-card .en{color:var(--text-muted);font-size:.88rem;margin-top:.2rem}
+.pills{display:flex;flex-wrap:wrap;gap:.6rem;margin:.5rem 0}
+.pill{background:#e8f4fd;border:1px solid #aed6f1;border-radius:20px;padding:.3rem .9rem;font-size:.92rem;color:#1a5276;font-weight:600}
+table{width:100%;border-collapse:collapse;margin:.8rem 0}
+th{background:#2980b9;color:#fff;padding:.6rem .9rem;text-align:left;font-size:.92rem}
+td{padding:.55rem .9rem;border-bottom:1px solid var(--border);font-size:.95rem}
+tr:nth-child(even) td{background:#f5f8fe}
+.highlight-cell{font-weight:700;color:var(--primary)}
+.grammar-box{background:#f0f7ff;border-left:4px solid #2980b9;border-radius:0 8px 8px 0;padding:1rem 1.2rem;margin:.8rem 0}
+.grammar-box .label{font-weight:700;color:#1a5276;font-size:.9rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+.ex-list{list-style:none;padding:0}
+.ex-item{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.9rem 1rem;margin-bottom:.7rem;display:flex;align-items:flex-start;gap:.7rem}
+.ex-pt{font-weight:600;flex:1}
+.ex-en{display:none;color:var(--text-muted);font-style:italic;margin-top:.3rem;font-size:.95rem}
+.ex-en.visible{display:block}
+.trans-btn{background:none;border:1px solid #2980b9;border-radius:6px;color:#2980b9;cursor:pointer;font-size:.82rem;font-weight:700;padding:.2rem .55rem;white-space:nowrap;transition:all .2s;flex-shrink:0;margin-top:.15rem}
+.trans-btn.active,.trans-btn:hover{background:#2980b9;color:#fff}
+.btn-showall{background:var(--primary);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.55rem 1.2rem;margin-bottom:1rem;transition:background .2s}
+.btn-showall:hover{background:var(--primary-light)}
+.fitb-block{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.5rem;margin-top:.8rem}
+.fitb-item{margin-bottom:.9rem;line-height:2}
+.blank-input{border:none;border-bottom:2px solid #2980b9;background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);width:130px;text-align:center;padding:.1rem .3rem;outline:none}
+.blank-input.correct{border-color:var(--success);background:#eaf7ef;color:var(--success)}
+.blank-input.wrong{border-color:var(--primary-light);background:#fef0ee;color:var(--primary-light)}
+.check-btn{background:#2980b9;color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.5rem 1.2rem;margin-top:.8rem;transition:background .2s}
+.check-btn:hover{background:#1a5276}
+.result-msg{margin-top:.7rem;font-weight:700;font-size:1rem;padding:.5rem .9rem;border-radius:8px;display:inline-block}
+.result-msg.good{background:#eaf7ef;color:var(--success)}
+.result-msg.bad{background:#fef0ee;color:var(--primary-light)}
+.alert-box{background:#fff8e1;border:1px solid var(--accent);border-radius:8px;padding:1rem 1.2rem;margin:.8rem 0}
+.alert-box .icon{font-size:1.3rem;margin-right:.4rem}
+.conj-table th:first-child{background:#1a5276}
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="header">
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <h1>Lição 22 — Compras, Serviços e Direções</h1>
+  <div class="meta">
+    <span>📦 Módulo 5</span>
+    <span>🎯 Nível A1/A2</span>
+    <span>📚 Vocabulário + Gramática</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- VOCAB: Shops and Services -->
+  <div class="section">
+    <h2 data-en="Shops and Services">🏪 Lojas e Serviços</h2>
+    <div class="vocab-grid">
+      <div class="vocab-card"><div class="pt">a papelaria</div><div class="en">stationery shop</div></div>
+      <div class="vocab-card"><div class="pt">a farmácia</div><div class="en">pharmacy</div></div>
+      <div class="vocab-card"><div class="pt">o banco</div><div class="en">bank</div></div>
+      <div class="vocab-card"><div class="pt">os Correios</div><div class="en">post office</div></div>
+      <div class="vocab-card"><div class="pt">a lavandaria</div><div class="en">laundry</div></div>
+      <div class="vocab-card"><div class="pt">a sapataria</div><div class="en">shoe shop</div></div>
+      <div class="vocab-card"><div class="pt">a livraria</div><div class="en">bookshop</div></div>
+      <div class="vocab-card"><div class="pt">o florista</div><div class="en">florist</div></div>
+      <div class="vocab-card"><div class="pt">o centro de saúde</div><div class="en">health centre</div></div>
+      <div class="vocab-card"><div class="pt">o SEF</div><div class="en">immigration services</div></div>
+      <div class="vocab-card"><div class="pt">a bomba de gasolina</div><div class="en">petrol station</div></div>
+    </div>
+  </div>
+
+  <!-- VOCAB: Directions -->
+  <div class="section">
+    <h2 data-en="Directions">🗺️ Direções</h2>
+    <div class="vocab-grid">
+      <div class="vocab-card"><div class="pt">à esquerda</div><div class="en">left</div></div>
+      <div class="vocab-card"><div class="pt">à direita</div><div class="en">right</div></div>
+      <div class="vocab-card"><div class="pt">em frente</div><div class="en">straight ahead</div></div>
+      <div class="vocab-card"><div class="pt">atravessar</div><div class="en">to cross</div></div>
+      <div class="vocab-card"><div class="pt">subir / descer</div><div class="en">go up / go down</div></div>
+      <div class="vocab-card"><div class="pt">contornar</div><div class="en">to go around</div></div>
+      <div class="vocab-card"><div class="pt">o cruzamento</div><div class="en">crossroads</div></div>
+      <div class="vocab-card"><div class="pt">a rotunda</div><div class="en">roundabout</div></div>
+      <div class="vocab-card"><div class="pt">o semáforo</div><div class="en">traffic lights</div></div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR: SABER -->
+  <div class="section">
+    <h2 data-en="Grammar: Verb SABER (to know)">📖 Gramática: Verbo SABER</h2>
+    <div class="grammar-box">
+      <div class="label">Presente do Indicativo</div>
+      <p>O verbo <strong>saber</strong> é irregular na 1ª pessoa do singular.</p>
+    </div>
+    <table>
+      <tr><th data-en="Person (grammatical)">Pessoa</th><th>Saber</th></tr>
+      <tr><td>eu</td><td class="highlight-cell">sei</td></tr>
+      <tr><td>tu</td><td>sabes</td></tr>
+      <tr><td>ele / ela / você</td><td>sabe</td></tr>
+      <tr><td>nós</td><td>sabemos</td></tr>
+      <tr><td>eles / elas / vocês</td><td>sabem</td></tr>
+    </table>
+    <div class="alert-box"><span class="icon">💡</span><strong>Nota:</strong> "Eu <strong>sei</strong>" — não "eu sabo"!</div>
+  </div>
+
+  <!-- GRAMMAR: Imperativo -->
+  <div class="section">
+    <h2 data-en="Grammar: Imperative for Giving Directions">📖 Gramática: Imperativo para Direções</h2>
+    <div class="grammar-box">
+      <div class="label" data-en="How to form the Imperative">Formação do Imperativo</div>
+      <p>O imperativo é usado para dar ordens, instruções e direções.</p>
+    </div>
+    <table>
+      <tr><th data-en="Infinitive">Infinitivo</th><th>Imperativo (tu)</th><th data-en="Imperative (você / o senhor form)">Imperativo (você/o senhor)</th></tr>
+      <tr><td>falar (-ar)</td><td>fala</td><td class="highlight-cell">fale</td></tr>
+      <tr><td>virar (-ar)</td><td>vira</td><td class="highlight-cell">vire</td></tr>
+      <tr><td>comer (-er)</td><td>come</td><td class="highlight-cell">coma</td></tr>
+      <tr><td>correr (-er)</td><td>corre</td><td class="highlight-cell">corra</td></tr>
+      <tr><td>abrir (-ir)</td><td>abre</td><td class="highlight-cell">abra</td></tr>
+      <tr><td>seguir (-ir)</td><td>segue</td><td class="highlight-cell">siga</td></tr>
+    </table>
+    <div class="alert-box"><span class="icon">💡</span>Para direções formais (ao turista, ao estranho), usa-se normalmente a forma de <strong>você / o senhor</strong>.</div>
+  </div>
+
+  <!-- EXAMPLES -->
+  <div class="section">
+    <h2 data-en="Example Sentences">💬 Frases de Exemplo</h2>
+    <button class="btn-showall" onclick="toggleAll(this,'#examples-22')">👁 Show all translations</button>
+    <ul class="ex-list" id="examples-22">
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">O senhor vira à direita e continua em frente.</div>
+          <div class="ex-en">Turn right and continue straight ahead.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Siga por esta rua até ao cruzamento.</div>
+          <div class="ex-en">Follow this street to the crossroads.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Eu sei onde ficam os Correios.</div>
+          <div class="ex-en">I know where the post office is.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Atravesse a rotunda e vire à esquerda.</div>
+          <div class="ex-en">Cross the roundabout and turn left.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Pode dar-me uma senha, por favor?</div>
+          <div class="ex-en">Can you give me a number (ticket), please?</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE -->
+  <div class="section">
+    <h2 data-en="Exercise — Imperative (você form)">✏️ Exercício — Imperativo (forma de você)</h2>
+    <p style="color:var(--text-muted);margin-bottom:1rem">Complete com o imperativo na forma de <strong>você</strong>:</p>
+    <div class="fitb-block" id="fitb-22">
+      <div class="fitb-item">1. (virar) à esquerda → <input class="blank-input" data-answer="vire" placeholder="..."> à esquerda.</div>
+      <div class="fitb-item">2. (continuar) em frente → <input class="blank-input" data-answer="continue" placeholder="..."> em frente.</div>
+      <div class="fitb-item">3. (atravessar) com cuidado → <input class="blank-input" data-answer="atravesse" placeholder="..."> com cuidado.</div>
+      <div class="fitb-item">4. (parar) aqui → <input class="blank-input" data-answer="pare" placeholder="..."> aqui.</div>
+      <div class="fitb-item">5. (subir) a rua → <input class="blank-input" data-answer="suba" placeholder="..."> a rua.</div>
+      <button class="check-btn" onclick="checkFITB('fitb-22')">✔ Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="fitb-22-result" class="result-msg" style="display:none"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
+function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
+function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.style.display='inline-block';r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

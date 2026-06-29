@@ -1,0 +1,489 @@
+<!-- 
+  Lesson 29: Cidadania e Diversidade Cultural
+  Module 12 | Level A2 | Topic: Vocabulário + Gramática
+  Portuguese for Immigrants — lesson-29-cidadania.html
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lição 29 – Cidadania e Diversidade Cultural</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary:#c0392b; --primary-light:#e74c3c; --accent:#f39c12;
+  --bg:#fdfaf6; --surface:#fff; --text:#2c2c2c; --text-muted:#7f8c8d;
+  --success:#27ae60; --border:#e8e0d5; --trans-bg:#eaf6f0; --trans-border:#a8d8bb;
+  --h-color:#1a3a5c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text)}
+.header{background:linear-gradient(135deg,#1a3a5c,#0d2137);color:#fff;padding:2.5rem 2rem;text-align:center}
+.header h1{font-family:'Nunito',sans-serif;font-size:2.2rem;margin-bottom:.3rem}
+.header .meta{opacity:.85;font-size:.95rem;display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+.back-link{display:inline-block;color:#fff;text-decoration:none;margin-bottom:1rem;opacity:.85;font-size:.95rem}
+.back-link:hover{opacity:1}
+.container{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.section{background:var(--surface);border-radius:12px;border:1px solid var(--border);padding:2rem;margin-bottom:2rem}
+.section h2{font-family:'Nunito',sans-serif;color:var(--primary);font-size:1.5rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:2px solid var(--border)}
+.institution-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem;margin-bottom:.8rem}
+.institution-card{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1rem 1.2rem;border-left:4px solid var(--h-color)}
+.institution-card .acronym{font-family:'Nunito',sans-serif;font-size:1.3rem;color:var(--h-color);font-weight:700;margin-bottom:.2rem}
+.institution-card .full{font-size:.88rem;color:var(--text-muted);margin-bottom:.4rem;font-style:italic}
+.institution-card .desc{font-size:.9rem}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.8rem}
+.vocab-card{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.8rem 1rem;text-align:center}
+.vocab-card .pt{font-weight:700;color:var(--primary);font-size:1rem}
+.vocab-card .en{color:var(--text-muted);font-size:.88rem;margin-top:.2rem}
+.rights-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:.8rem 0}
+.rights-card{border-radius:8px;padding:1rem 1.2rem}
+.rights-card.rights{background:#eaf6f0;border:2px solid var(--trans-border)}
+.rights-card.duties{background:#eef3fa;border:2px solid #a8bfd8}
+.rights-card h4{font-family:'Nunito',sans-serif;font-size:1rem;margin-bottom:.5rem}
+.rights-card h4.r-title{color:#1a7a4a}
+.rights-card h4.d-title{color:var(--h-color)}
+.rights-card ul{list-style:none;padding:0;font-size:.9rem}
+.rights-card ul li{padding:.2rem 0;border-bottom:1px dashed rgba(0,0,0,.1)}
+.rights-card ul li:last-child{border-bottom:none}
+.rights-card ul li::before{content:"✓ ";font-weight:700}
+.rights-card.rights ul li::before{color:#1a7a4a}
+.rights-card.duties ul li::before{color:var(--h-color)}
+table{width:100%;border-collapse:collapse;margin:.8rem 0}
+th{background:var(--h-color);color:#fff;padding:.6rem .9rem;text-align:left;font-size:.92rem}
+td{padding:.55rem .9rem;border-bottom:1px solid var(--border);font-size:.95rem}
+tr:nth-child(even) td{background:#eef3fa}
+.highlight-cell{font-weight:700;color:var(--primary)}
+.grammar-box{background:#eef3fa;border-left:4px solid var(--h-color);border-radius:0 8px 8px 0;padding:1rem 1.2rem;margin:.8rem 0}
+.grammar-box .label{font-weight:700;color:var(--h-color);font-size:.9rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem}
+.contrast-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:.8rem 0}
+.contrast-card{border-radius:8px;padding:1rem 1.2rem}
+.contrast-card.impessoal{background:#f5f0ea;border:2px solid #c8a87a}
+.contrast-card.pessoal{background:#eef3fa;border:2px solid #a8bfd8}
+.contrast-card h4{font-family:'Nunito',sans-serif;font-size:1rem;margin-bottom:.4rem}
+.contrast-card h4.imp{color:#8a6530}
+.contrast-card h4.pes{color:var(--h-color)}
+.triggers{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.8rem 1rem;margin:.6rem 0}
+.triggers h4{font-size:.9rem;font-weight:700;color:var(--h-color);margin-bottom:.4rem}
+.trigger-pills{display:flex;flex-wrap:wrap;gap:.4rem}
+.trigger-pills span{background:#dce8f5;border:1px solid #a8bfd8;border-radius:12px;padding:.2rem .7rem;font-size:.82rem;color:var(--h-color)}
+.cultural-box{background:linear-gradient(135deg,#e8f0fa,#dce8f5);border:2px solid var(--h-color);border-radius:12px;padding:1.5rem;margin:.8rem 0}
+.cultural-box h3{font-family:'Nunito',sans-serif;color:var(--h-color);margin-bottom:.7rem;font-size:1.1rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.cultural-box .cb-en{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px solid rgba(0,0,0,.1);font-style:italic;color:var(--text-muted);font-size:.95rem;line-height:1.65}
+.cultural-box .cb-en.visible{display:block}
+.btn-lang{background:none;border:1.5px solid var(--h-color);color:var(--h-color);border-radius:6px;padding:.2rem .65rem;font-size:.8rem;font-weight:700;cursor:pointer;font-family:'Open Sans',sans-serif;transition:all .18s;white-space:nowrap}
+.btn-lang:hover,.btn-lang.active{background:var(--h-color);color:#fff}
+.ex-list{list-style:none;padding:0}
+.ex-item{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.9rem 1rem;margin-bottom:.7rem;display:flex;align-items:flex-start;gap:.7rem}
+.ex-pt{font-weight:600;flex:1}
+.ex-en{display:none;color:var(--text-muted);font-style:italic;margin-top:.3rem;font-size:.95rem}
+.ex-en.visible{display:block}
+.trans-btn{background:none;border:1px solid var(--h-color);border-radius:6px;color:var(--h-color);cursor:pointer;font-size:.82rem;font-weight:700;padding:.2rem .55rem;white-space:nowrap;transition:all .2s;flex-shrink:0;margin-top:.15rem}
+.trans-btn.active,.trans-btn:hover{background:var(--h-color);color:#fff}
+.btn-showall{background:var(--primary);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.55rem 1.2rem;margin-bottom:1rem;transition:background .2s}
+.btn-showall:hover{background:var(--primary-light)}
+.fitb-block{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.5rem;margin-top:.8rem}
+.fitb-item{margin-bottom:.9rem;line-height:2}
+.blank-input{border:none;border-bottom:2px solid var(--h-color);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);width:120px;text-align:center;padding:.1rem .3rem;outline:none}
+.blank-input.correct{border-color:var(--success);background:#eaf7ef;color:var(--success)}
+.blank-input.wrong{border-color:var(--primary-light);background:#fef0ee;color:var(--primary-light)}
+.check-btn{background:var(--h-color);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.5rem 1.2rem;margin-top:.8rem;transition:background .2s}
+.check-btn:hover{background:#0d2137}
+.result-msg{margin-top:.7rem;font-weight:700;font-size:1rem;padding:.5rem .9rem;border-radius:8px;display:inline-block}
+.result-msg.good{background:#eaf7ef;color:var(--success)}
+.result-msg.bad{background:#fef0ee;color:var(--primary-light)}
+
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="header">
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <h1>Lição 29 — Cidadania e Diversidade Cultural</h1>
+  <div class="meta">
+    <span>🌍 Módulo 12</span>
+    <span>🎯 Nível A2</span>
+    <span>📚 Vocabulário + Gramática</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- VOCAB: Institutions -->
+  <div class="section">
+    <h2 data-en="Institutions and Key Concepts">🏛️ Instituições e Conceitos-Chave</h2>
+    <div class="institution-grid">
+      <div class="institution-card">
+        <div class="acronym">ACM</div>
+        <div class="full">Alto Comissariado para as Migrações</div>
+        <div class="desc">Apoia a integração dos imigrantes em Portugal.</div>
+      </div>
+      <div class="institution-card">
+        <div class="acronym">CLAII</div>
+        <div class="full">Centro Local de Apoio à Integração de Imigrantes</div>
+        <div class="desc">Centro local de apoio prático para imigrantes.</div>
+      </div>
+      <div class="institution-card">
+        <div class="acronym">SEF</div>
+        <div class="full">Serviço de Estrangeiros e Fronteiras</div>
+        <div class="desc">Serviço de imigração e fronteiras de Portugal.</div>
+      </div>
+      <div class="institution-card">
+        <div class="acronym">SNS</div>
+        <div class="full">Serviço Nacional de Saúde</div>
+        <div class="desc">Serviço de saúde público — acesso igual para imigrantes.</div>
+      </div>
+    </div>
+    <div class="vocab-grid" style="margin-top:1rem">
+      <div class="vocab-card"><div class="pt">a nacionalidade</div><div class="en">nationality</div></div>
+      <div class="vocab-card"><div class="pt">a autorização de residência</div><div class="en">residence permit</div></div>
+      <div class="vocab-card"><div class="pt">a cidadania</div><div class="en">citizenship</div></div>
+      <div class="vocab-card"><div class="pt">o recenseamento eleitoral</div><div class="en">electoral registration</div></div>
+      <div class="vocab-card"><div class="pt">o direito ao voto</div><div class="en">right to vote</div></div>
+      <div class="vocab-card"><div class="pt">o número de contribuinte</div><div class="en">tax number (NIF)</div></div>
+    </div>
+  </div>
+
+  <!-- Rights and Duties -->
+  <div class="section">
+    <h2 data-en="Rights and Duties in Portugal">⚖️ Direitos e Deveres em Portugal</h2>
+    <div class="rights-grid">
+      <div class="rights-card rights">
+        <h4 class="r-title">Direitos / Rights</h4>
+        <ul>
+          <li>acesso ao SNS</li>
+          <li>acesso à educação</li>
+          <li>direito ao trabalho</li>
+          <li>direito ao voto (após 3–5 anos)</li>
+          <li>proteção contra discriminação</li>
+        </ul>
+      </div>
+      <div class="rights-card duties">
+        <h4 class="d-title">Deveres / Duties</h4>
+        <ul>
+          <li>respeitar a lei</li>
+          <li>pagar impostos</li>
+          <li>aprender português</li>
+          <li>contribuir para a comunidade</li>
+          <li>renovar documentos a tempo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAMMAR: Infinitivo Pessoal -->
+  <div class="section">
+    <h2 data-en="Grammar: Personal vs Impersonal Infinitive">📖 Gramática: Infinitivo Pessoal vs Impessoal</h2>
+    <div class="contrast-grid">
+      <div class="contrast-card impessoal">
+        <h4 class="imp">Infinitivo Impessoal</h4>
+        <p style="font-size:.9rem;margin-bottom:.5rem">Neutro, sem sujeito específico.</p>
+        <ul style="font-size:.9rem;list-style:none;padding:0">
+          <li>"É importante respeitar outras culturas."</li>
+          <li>"Não fumar."</li>
+          <li>"Proibido estacionar."</li>
+        </ul>
+      </div>
+      <div class="contrast-card pessoal">
+        <h4 class="pes" data-en="Personal Infinitive">Infinitivo Pessoal</h4>
+        <p style="font-size:.9rem;margin-bottom:.5rem">Com sujeito específico — o infinitivo é conjugado.</p>
+        <ul style="font-size:.9rem;list-style:none;padding:0">
+          <li>"Para <strong>alugares</strong> uma casa, precisas de documentos." (tu)</li>
+          <li>"É preciso <strong>termos</strong> um certificado." (nós)</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="color:var(--h-color);font-family:'Nunito',sans-serif;margin:1rem 0 .5rem" data-en="Personal Infinitive Conjugation">Conjugação do Infinitivo Pessoal</h3>
+    <table>
+      <tr><th data-en="Person (grammatical)">Pessoa</th><th>alugar</th><th>ter</th><th>ir</th></tr>
+      <tr><td>eu</td><td>alugar</td><td>ter</td><td>ir</td></tr>
+      <tr><td>tu</td><td class="highlight-cell">alugares</td><td class="highlight-cell">teres</td><td class="highlight-cell">ires</td></tr>
+      <tr><td>ele / ela / você</td><td>alugar</td><td>ter</td><td>ir</td></tr>
+      <tr><td>nós</td><td class="highlight-cell">alugarmos</td><td class="highlight-cell">termos</td><td class="highlight-cell">irmos</td></tr>
+      <tr><td>eles / elas / vocês</td><td class="highlight-cell">alugarem</td><td class="highlight-cell">terem</td><td class="highlight-cell">irem</td></tr>
+    </table>
+    <div class="triggers">
+      <h4 data-en="Used after prepositions and impersonal expressions:">Usado após preposições e expressões impessoais:</h4>
+      <div class="trigger-pills">
+        <span data-en="for / in order to">para</span><span data-en="by / through / because of">por</span><span data-en="without">sem</span><span data-en="until / up to">até</span><span data-en="before">antes de</span>
+        <span data-en="after">depois de</span><span data-en="despite / even though">apesar de</span><span data-en="it's better">é melhor</span><span data-en="it's necessary / you need to">é preciso</span>
+        <span data-en="it's necessary">é necessário</span><span data-en="in case of / in the event of">no caso de</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cultural spotlight -->
+  <div class="section">
+    <h2 data-en="Cultural Diversity in Portugal">🌍 Diversidade Cultural em Portugal</h2>
+    <div class="cultural-box">
+      <h3>🌍 Portugal Multicultural <button class="btn-lang" onclick="toggleCulturalBox(this)" data-en="See in English / Hide">🇬🇧 EN</button></h3>
+      <p>Portugal tem uma longa história de emigração e imigração. Hoje é um país multicultural com comunidades de muitos países, especialmente do <strong>Brasil</strong>, <strong>PALOP</strong> (Países Africanos de Língua Oficial Portuguesa — Angola, Cabo Verde, Moçambique, Guiné-Bissau, São Tomé e Príncipe) e países do <strong>Leste Europeu</strong> (Ucrânia, Moldávia, Roménia).</p>
+      <p style="margin-top:.7rem">Os imigrantes em situação regular têm os mesmos direitos de acesso ao SNS, à educação e ao trabalho que os cidadãos portugueses.</p>
+      <div class="cb-en">
+        <p>Portugal has a long history of emigration and immigration. Today it is a multicultural country with communities from many nations, especially from <strong>Brazil</strong>, <strong>PALOP</strong> (Portuguese-speaking African Countries — Angola, Cape Verde, Mozambique, Guinea-Bissau, São Tomé and Príncipe) and <strong>Eastern European</strong> countries (Ukraine, Moldova, Romania).</p>
+        <p style="margin-top:.6rem">Immigrants with legal status have the same rights of access to the SNS (national health service), education, and employment as Portuguese citizens.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXAMPLES -->
+  <div class="section">
+    <h2 data-en="Example Sentences">💬 Frases de Exemplo</h2>
+    <button class="btn-showall" onclick="toggleAll(this,'#examples-29')">👁 Show all translations</button>
+    <ul class="ex-list" id="examples-29">
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">É necessário os imigrantes terem um número de contribuinte.</div>
+          <div class="ex-en">Immigrants need to have a tax number.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Para alugares uma casa, precisas de um contrato de trabalho.</div>
+          <div class="ex-en">To rent a house, you need a work contract.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Ser cidadão significa envolver-se ativamente na vida da comunidade.</div>
+          <div class="ex-en">Being a citizen means being actively involved in community life.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">Os imigrantes em situação regular têm os mesmos direitos de acesso ao SNS.</div>
+          <div class="ex-en">Immigrants with legal status have the same rights to NHS access.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+      <li class="ex-item">
+        <div style="flex:1">
+          <div class="ex-pt">É importante aprendermos português para nos integrarmos melhor.</div>
+          <div class="ex-en">It's important for us to learn Portuguese to integrate better.</div>
+        </div>
+        <button class="trans-btn" onclick="toggleTrans(this)">EN</button>
+      </li>
+    </ul>
+  </div>
+
+  <!-- EXERCISE -->
+  <div class="section">
+    <h2 data-en="Exercise — Personal Infinitive">✏️ Exercício — Infinitivo Pessoal</h2>
+    <p style="color:var(--text-muted);margin-bottom:1rem">Complete com o Infinitivo Pessoal do verbo indicado:</p>
+    <div class="fitb-block" id="fitb-29">
+      <div class="fitb-item">1. É necessário os imigrantes <input class="blank-input" data-answer="terem" placeholder="..."> (ter) um número de contribuinte.</div>
+      <div class="fitb-item">2. Para <input class="blank-input" data-answer="alugares" placeholder="..."> (alugar, tu) uma casa, precisas de documentos.</div>
+      <div class="fitb-item">3. É preciso <input class="blank-input" data-answer="termos" placeholder="..."> (ter, nós) um certificado de português.</div>
+      <div class="fitb-item">4. Eles vieram antes de <input class="blank-input" data-answer="terem" placeholder="..."> (ter, eles) os documentos prontos.</div>
+      <div class="fitb-item">5. É melhor <input class="blank-input" data-answer="irem" placeholder="..."> (ir, vocês) ao ACM pessoalmente.</div>
+      <button class="check-btn" onclick="checkFITB('fitb-29')">✔ Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="fitb-29-result" class="result-msg" style="display:none"></div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleCulturalBox(btn){var box=btn.closest('.cultural-box');var en=box.querySelector('.cb-en');var v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'🇬🇧 EN':'🇵🇹 PT';}
+function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
+function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
+function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.style.display='inline-block';r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>

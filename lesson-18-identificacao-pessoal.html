@@ -1,0 +1,439 @@
+<!--
+  LESSON: Identificação e Caracterização Pessoal
+  NUMBER: 18
+  TOPIC: Vocabulary / Grammar
+  LEVEL: A1/A2
+  SOURCE: Caderno de Formação PPT — Ficha Modular 1
+  CREATED: 2026-06-25
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lição 18 — Identificação Pessoal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#c0392b;--primary-light:#e74c3c;--accent:#f39c12;--bg:#fdfaf6;--surface:#fff;--text:#2c2c2c;--text-muted:#7f8c8d;--success:#27ae60;--border:#e8e0d5;--trans-bg:#eaf6f0;--trans-border:#a8d8bb;}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text);}
+    .lesson-header{background:linear-gradient(135deg,#8e44ad,#6c3483);color:white;padding:48px 24px 36px;text-align:center;}
+    .lesson-number{font-size:.9rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.75;margin-bottom:8px;}
+    .lesson-title{font-family:'Nunito',sans-serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:12px;}
+    .lesson-subtitle{font-size:1.1rem;opacity:.85;margin-bottom:20px;}
+    .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+    .badge{padding:4px 14px;border-radius:20px;font-size:.78rem;font-weight:700;letter-spacing:1px;}
+    .badge-level{background:rgba(255,255,255,.2);}
+    .badge-topic{background:var(--accent);color:#5d3a00;}
+    .back-link{display:inline-block;margin-top:20px;color:rgba(255,255,255,.8);text-decoration:none;font-size:.88rem;}
+    .back-link:hover{color:white;}
+    .container{max-width:860px;margin:0 auto;padding:40px 20px 60px;}
+    .section{background:var(--surface);border-radius:14px;padding:32px;margin-bottom:28px;box-shadow:0 2px 12px rgba(0,0,0,.05);}
+    .section-title{font-family:'Nunito',sans-serif;font-size:1.5rem;color:var(--primary);margin-bottom:20px;display:flex;align-items:center;gap:10px;}
+    .section-title::after{content:'';flex:1;height:2px;background:var(--border);}
+    /* vocab */
+    .vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:12px;}
+    .vocab-card{background:var(--bg);border:1.5px solid var(--border);border-radius:10px;padding:10px 14px;}
+    .vocab-pt{font-weight:700;color:var(--primary);}
+    .vocab-en{font-size:.85rem;color:var(--text-muted);font-style:italic;}
+    /* spotlight */
+    .spotlight{background:#fff8e1;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:14px 0;}
+    .spotlight h4{font-weight:700;color:#7d5800;margin-bottom:6px;}
+    .spotlight p,.spotlight ul{font-size:.95rem;color:#5d4200;}
+    .spotlight ul{padding-left:1.2em;}
+    /* translation toggle */
+    .ex-list{list-style:none;padding:0;}
+    .ex-item{margin-bottom:8px;}
+    .ex-row{display:flex;align-items:flex-start;gap:10px;background:var(--bg);border-radius:8px;padding:10px 14px;}
+    .ex-pt{flex:1;}
+    .pt-word{color:var(--primary);font-weight:700;}
+    .ex-en{display:none;}
+    .ex-en.visible{display:block;font-size:.92rem;font-style:italic;color:#3a8c5c;background:var(--trans-bg);border-left:3px solid var(--trans-border);border-radius:0 6px 6px 0;padding:6px 12px;margin:0 0 4px;line-height:1.5;}
+    .trans-btn{flex-shrink:0;background:none;border:1.5px solid var(--border);border-radius:6px;padding:3px 9px;font-size:.78rem;font-weight:600;color:var(--text-muted);cursor:pointer;transition:all .18s;margin-top:2px;}
+    .trans-btn:hover,.trans-btn.active{border-color:var(--success);color:var(--success);background:var(--trans-bg);}
+    .trans-controls{display:flex;justify-content:flex-end;margin-bottom:12px;}
+    .btn-showall{background:none;border:1.5px solid var(--border);border-radius:6px;padding:5px 14px;font-family:'Open Sans',sans-serif;font-size:.82rem;color:var(--text-muted);cursor:pointer;}
+    .btn-showall:hover{border-color:var(--success);color:var(--success);}
+    /* exercise */
+    .exercise-block{background:var(--bg);border-radius:10px;padding:22px;margin-top:14px;border:1.5px solid var(--border);}
+    .blank-input{border:none;border-bottom:2px solid var(--primary);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);min-width:110px;outline:none;padding:0 4px;transition:border-color .2s;}
+    .blank-input.correct{border-bottom-color:var(--success);color:var(--success);font-weight:700;}
+    .blank-input.wrong{border-bottom-color:var(--primary);color:var(--primary);}
+    .check-btn{margin-top:14px;background:var(--primary);color:white;border:none;border-radius:8px;padding:10px 22px;font-family:'Open Sans',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;}
+    .check-btn:hover{background:var(--primary-light);}
+    .result-msg{margin-top:10px;font-weight:600;font-size:.95rem;}
+    .result-msg.good{color:var(--success);}
+    .result-msg.bad{color:var(--primary);}
+    /* id card */
+    .id-card{background:linear-gradient(135deg,#f0f4ff,#e8ecf8);border:2px solid #6c3483;border-radius:12px;padding:22px 26px;margin-top:14px;}
+    .id-field{display:flex;gap:16px;align-items:center;margin-bottom:12px;flex-wrap:wrap;}
+    .id-label{font-weight:700;color:#6c3483;min-width:160px;font-size:.92rem;}
+    .id-input{flex:1;border:none;border-bottom:2px solid #c5a8e0;background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);outline:none;padding:3px 4px;}
+    .id-input:focus{border-bottom-color:#6c3483;}
+    /* table */
+    .gram-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem;}
+    .gram-table th{background:var(--primary);color:white;padding:9px 12px;text-align:left;}
+    .gram-table td{padding:8px 12px;border-bottom:1px solid var(--border);}
+    .gram-table tr:last-child td{border-bottom:none;}
+    .gram-table tr:nth-child(even) td{background:var(--bg);}
+    .gram-form{font-weight:700;color:var(--primary);}
+    @media(max-width:600px){.id-field{flex-direction:column;align-items:flex-start;}.id-label{min-width:auto;}}
+  
+  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
+  .btn-answer:hover { background: var(--trans-bg); }
+
+  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
+  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+
+  /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
+  [data-en] { cursor: help; }
+  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+</style>
+</head>
+<body>
+<div class="lesson-header">
+  <div class="lesson-number">Lição 18 · Módulo 1</div>
+  <h1 class="lesson-title">Identificação Pessoal</h1>
+  <p class="lesson-subtitle">Personal Identity — Who are you? Where are you from?</p>
+  <div class="badges"><span class="badge badge-level">A1/A2</span><span class="badge badge-topic">Vocabulário + Gramática</span></div>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+</div>
+<div class="container">
+
+  <!-- ID CARD ACTIVITY -->
+  <div class="section">
+    <h2 class="section-title" data-en="Identification Form">Ficha de Identificação</h2>
+    <p style="color:var(--text-muted);font-size:.95rem;margin-bottom:8px;">Fill in your own details in Portuguese. This is the same form used at SEF (immigration services).</p>
+    <div class="id-card">
+      <div class="id-field"><span class="id-label">Nome / Apelido:</span><input class="id-input" placeholder="Ex: Ahmed Ali"></div>
+      <div class="id-field"><span class="id-label">Nacionalidade:</span><input class="id-input" placeholder="Ex: paquistanês/a"></div>
+      <div class="id-field"><span class="id-label">Local de nascimento:</span><input class="id-input" placeholder="Ex: Islamabad"></div>
+      <div class="id-field"><span class="id-label">Data de nascimento:</span><input class="id-input" placeholder="dd/mm/aaaa"></div>
+      <div class="id-field"><span class="id-label">Estado civil:</span><input class="id-input" placeholder="solteiro/a · casado/a · divorciado/a"></div>
+      <div class="id-field"><span class="id-label">Morada:</span><input class="id-input" placeholder="Rua, nº, andar"></div>
+      <div class="id-field"><span class="id-label">Profissão:</span><input class="id-input" placeholder="Ex: pintor, professora…"></div>
+    </div>
+  </div>
+
+  <!-- VOCABULARY -->
+  <div class="section">
+    <h2 class="section-title" data-en="Essential Vocabulary">Vocabulário Essencial</h2>
+    <h3 style="font-family:'Nunito',sans-serif;font-size:1.1rem;color:var(--text);margin-bottom:10px;" data-en="Family">Família</h3>
+    <div class="vocab-grid">
+      <div class="vocab-card"><div class="vocab-pt">o marido / a mulher</div><div class="vocab-en">husband / wife</div></div>
+      <div class="vocab-card"><div class="vocab-pt">o pai / a mãe</div><div class="vocab-en">father / mother</div></div>
+      <div class="vocab-card"><div class="vocab-pt">o filho / a filha</div><div class="vocab-en">son / daughter</div></div>
+      <div class="vocab-card"><div class="vocab-pt">o irmão / a irmã</div><div class="vocab-en">brother / sister</div></div>
+      <div class="vocab-card"><div class="vocab-pt">o avô / a avó</div><div class="vocab-en">grandfather / grandmother</div></div>
+      <div class="vocab-card"><div class="vocab-pt">o tio / a tia</div><div class="vocab-en">uncle / aunt</div></div>
+      <div class="vocab-card"><div class="vocab-pt">o primo / a prima</div><div class="vocab-en">cousin (m/f)</div></div>
+      <div class="vocab-card"><div class="vocab-pt">o sobrinho / a sobrinha</div><div class="vocab-en">nephew / niece</div></div>
+    </div>
+    <h3 style="font-family:'Nunito',sans-serif;font-size:1.1rem;color:var(--text);margin:20px 0 10px;" data-en="Countries and Nationalities">Países e Nacionalidades</h3>
+    <table class="gram-table">
+      <thead data-en="Country"><tr><th>País</th><th>Masc.</th><th>Fem.</th><th data-en="Language">Língua</th></tr></thead>
+      <tbody>
+        <tr><td>Portugal</td><td class="gram-form">português</td><td class="gram-form">portuguesa</td><td>português</td></tr>
+        <tr><td>França</td><td class="gram-form">francês</td><td class="gram-form">francesa</td><td>francês</td></tr>
+        <tr><td>China</td><td class="gram-form">chinês</td><td class="gram-form">chinesa</td><td>mandarim</td></tr>
+        <tr><td>Brasil</td><td class="gram-form">brasileiro</td><td class="gram-form">brasileira</td><td>português</td></tr>
+        <tr><td>Paquistão</td><td class="gram-form">paquistanês</td><td class="gram-form">paquistanesa</td><td>urdu</td></tr>
+        <tr><td>Ucrânia</td><td class="gram-form">ucraniano</td><td class="gram-form">ucraniana</td><td>ucraniano</td></tr>
+        <tr><td>Índia</td><td class="gram-form">indiano</td><td class="gram-form">indiana</td><td>hindi</td></tr>
+        <tr><td>Angola</td><td class="gram-form">angolano</td><td class="gram-form">angolana</td><td>português</td></tr>
+      </tbody>
+    </table>
+    <div class="spotlight" style="margin-top:16px;">
+      <h4 data-en="Tip: &quot;Sou&quot; (not &quot;Eu sou um&quot;) — no article before profession or nationality">💡 Sou (não "Eu sou um") — profissão e nacionalidade sem artigo</h4>
+      <p>Unlike English, Portuguese drops the article before nationality and profession:<br>
+      <strong>Sou médico.</strong> (not "Sou um médico") &nbsp;·&nbsp; <strong>Sou portuguesa.</strong></p>
+    </div>
+  </div>
+
+  <!-- GRAMMAR: VERB SER -->
+  <div class="section">
+    <h2 class="section-title" data-en="Grammar — Verb SER (to be)">Gramática — Verbo SER</h2>
+    <table class="gram-table">
+      <thead data-en="Pronoun"><tr><th>Pronome</th><th>SER</th><th data-en="Example">Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td>eu</td><td class="gram-form">sou</td><td>Sou paquistanês.</td></tr>
+        <tr><td>tu</td><td class="gram-form">és</td><td>Tu és de Lisboa?</td></tr>
+        <tr><td>ele / ela / você</td><td class="gram-form">é</td><td>Ela é enfermeira.</td></tr>
+        <tr><td>nós</td><td class="gram-form">somos</td><td>Somos imigrantes.</td></tr>
+        <tr><td>eles / elas / vocês</td><td class="gram-form">são</td><td>Eles são de Pequim.</td></tr>
+      </tbody>
+    </table>
+    <div class="spotlight">
+      <h4>💡 Interrogativos essenciais</h4>
+      <ul>
+        <li><strong>Qual é o seu nome?</strong> — What is your name?</li>
+        <li><strong>De onde é?</strong> — Where are you from?</li>
+        <li><strong>Onde vive / mora?</strong> — Where do you live?</li>
+        <li><strong>Qual é a sua profissão?</strong> — What is your job?</li>
+        <li><strong>Que idade tem?</strong> — How old are you?</li>
+      </ul>
+    </div>
+    <!-- example sentences -->
+    <div class="trans-controls"><button class="btn-showall" onclick="toggleAll(this,'.ex-list-ser')">👁 Show all translations</button></div>
+    <ul class="ex-list ex-list-ser">
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">Eu <span class="pt-word">sou</span> da Ucrânia. <span class="pt-word">Sou</span> ucraniana.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">I am from Ukraine. I am Ukrainian.</div></li>
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">De onde <span class="pt-word">é</span> o senhor? <span class="pt-word">Sou</span> do Paquistão.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">Where are you from, sir? I'm from Pakistan.</div></li>
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">A Olga <span class="pt-word">é</span> solteira e mora em Lisboa.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">Olga is single and lives in Lisbon.</div></li>
+      <li class="ex-item"><div class="ex-row"><div class="ex-pt">Nós <span class="pt-word">somos</span> casados e temos dois filhos.</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">We are married and have two children.</div></li>
+    </ul>
+  </div>
+
+  <!-- GRAMMAR: PREPOSIÇÕES DE/EM -->
+  <div class="section">
+    <h2 class="section-title" data-en="Grammar — Prepositions of Place">Gramática — Preposições de Lugar</h2>
+    <table class="gram-table">
+      <thead data-en="Preposition"><tr><th>Preposição</th><th>+</th><th>Artigo</th><th>Resultado</th><th>Uso</th></tr></thead>
+      <tbody>
+        <tr><td>de</td><td>+</td><td>o</td><td class="gram-form">do</td><td>Sou <em>do</em> Paquistão.</td></tr>
+        <tr><td>de</td><td>+</td><td>a</td><td class="gram-form">da</td><td>Sou <em>da</em> Ucrânia.</td></tr>
+        <tr><td>de</td><td>+</td><td>os</td><td class="gram-form">dos</td><td>Sou <em>dos</em> EUA.</td></tr>
+        <tr><td>em</td><td>+</td><td>o</td><td class="gram-form">no</td><td>Moro <em>no</em> Porto.</td></tr>
+        <tr><td>em</td><td>+</td><td>a</td><td class="gram-form">na</td><td>Trabalho <em>na</em> escola.</td></tr>
+      </tbody>
+    </table>
+    <div class="spotlight">
+      <h4 data-en="Tip: Countries with no article">💡 Países sem artigo</h4>
+      <p>Some countries take no article and use <strong>de</strong> directly: <em>Sou de Portugal · de Marrocos · de Angola · de França</em>.</p>
+    </div>
+  </div>
+
+  <!-- EXERCISE 1: FILL IN SER + DE/EM -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 1 — Fill in with de / do / da / dos / das">Exercício 1 — Complete com de / do / da / dos / das</h2>
+    <div class="exercise-block" id="ex1">
+      <ol style="padding-left:1.4em;line-height:2.4;">
+        <li>Sou <input class="blank-input" data-answer="de" style="width:70px"> Portugal.</li>
+        <li>Ela é <input class="blank-input" data-answer="da" style="width:70px"> China.</li>
+        <li>Somos <input class="blank-input" data-answer="do" style="width:70px"> Brasil.</li>
+        <li>Eles são <input class="blank-input" data-answer="dos" style="width:80px"> Estados Unidos.</li>
+        <li>Ela chegou <input class="blank-input" data-answer="da" style="width:70px"> Índia.</li>
+        <li>O Ahmed é <input class="blank-input" data-answer="do" style="width:70px"> Paquistão.</li>
+        <li>Sou <input class="blank-input" data-answer="de" style="width:70px"> Angola.</li>
+        <li>Eles vieram <input class="blank-input" data-answer="das" style="width:80px"> Filipinas.</li>
+      </ol>
+      <button class="check-btn" onclick="checkFITB('ex1')">Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="ex1-result" class="result-msg"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 2: NO SEF DIALOGUE GAPS -->
+  <div class="section">
+    <h2 class="section-title" data-en="Exercise 2 — Dialogue at the SEF (immigration office)">Exercício 2 — Diálogo no SEF</h2>
+    <p style="color:var(--text-muted);font-size:.95rem;margin-bottom:12px;">Complete with: <strong>é · sou · mora · tem · fica · qual</strong></p>
+    <div class="exercise-block" id="ex2">
+      <p style="line-height:2.5;font-size:1rem;">
+        A: Bom dia! <input class="blank-input" data-answer="Qual" style="width:80px"> é o seu nome?<br>
+        B: O meu nome <input class="blank-input" data-answer="é" style="width:60px"> Ahmed Ali.<br>
+        A: De onde <input class="blank-input" data-answer="é" style="width:60px">?<br>
+        B: <input class="blank-input" data-answer="Sou" style="width:70px"> do Paquistão.<br>
+        A: Onde <input class="blank-input" data-answer="mora" style="width:80px">?<br>
+        B: Moro em Odivelas. A minha casa <input class="blank-input" data-answer="fica" style="width:70px"> perto do metro.<br>
+        A: Que idade <input class="blank-input" data-answer="tem" style="width:60px">?<br>
+        B: Tenho 32 anos.
+      </p>
+      <button class="check-btn" onclick="checkFITB('ex2')">Verificar</button>
+        <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+        <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="ex2-result" class="result-msg"></div>
+    </div>
+  </div>
+
+</div>
+<script>
+function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
+function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
+function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
+
+function showAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = inp.dataset.answer;
+    inp.style.borderColor = '#27ae60';
+    inp.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.value = sel.dataset.answer;
+    sel.style.borderColor = '#27ae60';
+    sel.style.background = '#eaf6f0';
+  });
+  scope.querySelectorAll('.match-item[data-pair]').forEach(function(el) {
+    el.classList.remove('wrong', 'selected');
+    el.classList.add('correct', 'disabled');
+    el.style.pointerEvents = 'none';
+  });
+}
+
+function clearAnswers(btn) {
+  var scope = btn
+    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
+    : document;
+  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+    inp.value = '';
+    inp.style.borderColor = '';
+    inp.style.background = '';
+    inp.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('select[data-answer]').forEach(function(sel) {
+    sel.selectedIndex = 0;
+    sel.style.borderColor = '';
+    sel.style.background = '';
+    sel.classList.remove('correct', 'wrong');
+  });
+  scope.querySelectorAll('.match-item').forEach(function(el) {
+    el.classList.remove('correct', 'wrong', 'disabled', 'selected');
+    el.style.pointerEvents = '';
+    el.style.background = '';
+    el.style.borderColor = '';
+  });
+  scope.querySelectorAll('[class*="result-msg"]').forEach(function(el) {
+    el.textContent = '';
+    el.style.display = 'none';
+    el.className = 'result-msg';
+  });
+  scope.querySelectorAll('.word-chip.used').forEach(function(chip) {
+    chip.classList.remove('used');
+  });
+}
+
+/* ── Auto hover-translations ── */
+(function() {
+  // 1. Vocab cards: attach EN text as data-en to the PT element
+  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
+    var ptEl = card.querySelector('.vocab-pt, .pt');
+    var enEl = card.querySelector('.vocab-en, .en');
+    if (ptEl && enEl) {
+      var t = enEl.textContent.trim();
+      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
+    }
+  });
+
+  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
+  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
+    var sib = td.nextElementSibling;
+    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
+      td.setAttribute('data-en', sib.textContent.trim());
+    }
+  });
+
+  // 3. Section titles and exercise headings — dictionary lookup
+  var dict = {
+    'Vocabul': 'Vocabulary',
+    'Gramática': 'Grammar',
+    'Frases de Exemplo': 'Example Sentences',
+    'Notas Culturais': 'Cultural Notes',
+    'Correspondência': 'Matching exercise',
+    'Diálogo': 'Dialogue',
+    'Destaque': 'Spotlight',
+    'Conjugação': 'Conjugation',
+    'Exercício': 'Exercise',
+    'Preenche': 'Fill in the blanks',
+    'Corrige': 'Correct the sentences',
+    'Liga': 'Match the pairs',
+    'Escolhe': 'Choose the correct option',
+    'Coloca': 'Place / sort the words',
+    'Completa': 'Complete the sentences',
+    'Associa': 'Match / associate',
+    'Reescreve': 'Rewrite the sentences',
+    'Seleciona': 'Select the correct answer',
+    'Género': 'Grammatical gender (M/F)',
+    'Masculino': 'Masculine',
+    'Feminino': 'Feminine',
+    'Singular': 'Singular',
+    'Plural': 'Plural',
+    'Infinitivo': 'Infinitive',
+    'Pretérito': 'Past tense',
+    'Imperativo': 'Imperative (commands)',
+    'Imperfeito': 'Imperfect past',
+    'Perfeito': 'Perfect past',
+    'Conjuntivo': 'Subjunctive',
+    'Pronome': 'Pronoun',
+    'Preposi': 'Preposition',
+    'Articulo': 'Article',
+    'Adjetivo': 'Adjective',
+    'Advérbio': 'Adverb',
+    'Conector': 'Connector / conjunction',
+  };
+
+  document.querySelectorAll(
+    '.section-title, .exercise-block h4, .exercise-block h3, ' +
+    '.match-col-title, .cat-label, .col-title, ' +
+    '.spotlight h4, .lesson-topic, .lesson-subtitle'
+  ).forEach(function(el) {
+    if (el.getAttribute('data-en')) return;
+    var text = el.textContent.trim();
+    Object.keys(dict).forEach(function(pt) {
+      if (!el.getAttribute('data-en') && text.includes(pt)) {
+        el.setAttribute('data-en', dict[pt]);
+      }
+    });
+  });
+
+  // 4. Common button labels
+  var btnDict = {
+    'Verificar': 'Check your answers',
+    'Recomeçar': 'Start over / Reset',
+    'Ver respostas': 'Show answers',
+    'Limpar': 'Clear',
+    'Show all translations': 'Show all English translations',
+  };
+  document.querySelectorAll('button').forEach(function(btn) {
+    var t = btn.textContent.trim();
+    Object.keys(btnDict).forEach(function(pt) {
+      if (t === pt && !btn.getAttribute('data-en')) {
+        btn.setAttribute('data-en', btnDict[pt]);
+        btn.style.cursor = 'pointer'; // override cursor: help
+      }
+    });
+  });
+})();
+
+  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
+  (function() {
+    var tip = document.getElementById('pt-tooltip');
+    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
+    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var hideTimer;
+    document.addEventListener('mouseover', function(e) {
+      if (!enabled) return;
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      clearTimeout(hideTimer);
+      tip.textContent = el.getAttribute('data-en');
+      tip.style.opacity = '1';
+      positionTip(e);
+    });
+    document.addEventListener('mousemove', function(e) {
+      if (enabled && tip.style.opacity === '1') positionTip(e);
+    });
+    document.addEventListener('mouseout', function(e) {
+      var el = e.target.closest('[data-en]');
+      if (!el) return;
+      var to = e.relatedTarget;
+      if (to && el.contains(to)) return;
+      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+    });
+    function positionTip(e) {
+      var x = e.clientX, y = e.clientY;
+      var tw = tip.offsetWidth, th = tip.offsetHeight;
+      var vw = window.innerWidth;
+      var left = x + 14;
+      var top = y - th - 10;
+      if (left + tw > vw - 8) left = x - tw - 14;
+      if (top < 6) top = y + 20;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    }
+  })();
+</script>
+</body>
+</html>
