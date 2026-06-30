@@ -12,22 +12,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lição 03 — Festividades Portuguesas</title>
+<title>Lição 03 — Festividades Portuguesas · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
 <style>
-  :root {
-    --primary: #c0392b; --primary-light: #e74c3c; --accent: #f39c12;
-    --bg: #fdfaf6; --surface: #ffffff; --text: #2c2c2c; --text-muted: #7f8c8d;
-    --success: #27ae60; --error: #e74c3c; --border: #e8e0d5;
-  }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
-  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+.top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
   .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; }
   .top-nav a:hover { opacity:1; }
   .top-nav span { color:white; opacity:0.4; }
-  .hero { background:linear-gradient(135deg, #8e2de2 0%, #c0392b 100%); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
-  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-header { background:linear-gradient(135deg, #8e2de2 0%, #c0392b 100%); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .lesson-header-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
   .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
   .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(2rem,5vw,3.2rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
   .hero h1 em { color:var(--accent); font-style:italic; }
@@ -72,16 +67,23 @@
   .back-btn:hover { background:var(--primary-light); }
   footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
 
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
@@ -91,8 +93,8 @@
   <a href="#">Lição 03</a>
 </div>
 
-<div class="hero">
-  <div class="hero-inner">
+<div class="lesson-header">
+  <div class="lesson-header-inner">
     <div class="lesson-badge">🎉 Lição 03 · Cultura · A2</div>
     <h1>Festividades<br><em>Portuguesas</em></h1>
     <p>Tradições, comidas e símbolos das principais festas do calendário português</p>
@@ -100,6 +102,166 @@
   <div class="hero-bg">03</div>
 </div>
 
+
+<div class="lesson-img-wrap">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-label="Festa de Santo António, Lisboa">
+  <defs>
+    <linearGradient id="s03sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a0a2e"/><stop offset="100%" stop-color="#3d1f6e"/>
+    </linearGradient>
+    <radialGradient id="s03glow" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#ff6b00" stop-opacity=".4"/><stop offset="100%" stop-color="#ff6b00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Night sky -->
+  <rect width="900" height="380" fill="url(#s03sky)"/>
+  <!-- Stars -->
+  <g fill="white">
+    <circle cx="50" cy="30" r="1.2" opacity=".9"/><circle cx="130" cy="55" r="1" opacity=".7"/>
+    <circle cx="200" cy="20" r="1.5" opacity=".8"/><circle cx="280" cy="45" r="1" opacity=".75"/>
+    <circle cx="350" cy="15" r="1.2" opacity=".85"/><circle cx="420" cy="40" r="1" opacity=".6"/>
+    <circle cx="500" cy="25" r="1.4" opacity=".9"/><circle cx="580" cy="50" r="1" opacity=".7"/>
+    <circle cx="640" cy="18" r="1.2" opacity=".8"/><circle cx="720" cy="38" r="1" opacity=".75"/>
+    <circle cx="800" cy="22" r="1.5" opacity=".85"/><circle cx="860" cy="48" r="1" opacity=".7"/>
+    <circle cx="80" cy="80" r="1" opacity=".5"/><circle cx="160" cy="90" r="1.2" opacity=".6"/>
+    <circle cx="450" cy="70" r="1" opacity=".65"/><circle cx="750" cy="65" r="1.3" opacity=".7"/>
+  </g>
+  <!-- Orange glow from below (festivities) -->
+  <rect x="0" y="200" width="900" height="180" fill="url(#s03glow)"/>
+  <!-- Buildings silhouette (Alfama) -->
+  <g fill="#1a0a2e">
+    <rect x="0" y="200" width="60" height="180"/><rect x="60" y="215" width="45" height="165"/>
+    <rect x="105" y="195" width="55" height="185"/><rect x="160" y="210" width="40" height="170"/>
+    <polygon points="160,180 180,210 140,210"/><rect x="200" y="205" width="50" height="175"/>
+    <rect x="250" y="220" width="35" height="160"/><rect x="285" y="200" width="48" height="180"/>
+    <polygon points="309,172 325,200 293,200"/>
+    <rect x="580" y="210" width="50" height="170"/><rect x="630" y="195" width="45" height="185"/>
+    <rect x="675" y="215" width="55" height="165"/><rect x="730" y="200" width="40" height="180"/>
+    <polygon points="750,175 765,200 735,200"/>
+    <rect x="770" y="218" width="50" height="162"/><rect x="820" y="205" width="45" height="175"/>
+    <rect x="865" y="220" width="35" height="160"/>
+  </g>
+  <!-- Street / ground -->
+  <rect x="0" y="318" width="900" height="62" fill="#2c1810"/>
+  <!-- Cobblestones pattern -->
+  <g fill="none" stroke="#3d2418" stroke-width="1" opacity=".5">
+    <path d="M0,340 Q45,335 90,340 Q135,345 180,340 Q225,335 270,340 Q315,345 360,340 Q405,335 450,340 Q495,345 540,340 Q585,335 630,340 Q675,345 720,340 Q765,335 810,340 Q855,345 900,340"/>
+    <path d="M0,355 Q45,350 90,355 Q135,360 180,355 Q225,350 270,355 Q315,360 360,355 Q405,350 450,355 Q495,360 540,355 Q585,350 630,355 Q675,360 720,355 Q765,350 810,355 Q855,360 900,355"/>
+  </g>
+  <!-- Bunting strings across top -->
+  <g>
+    <path d="M0,90 Q225,130 450,95 Q675,60 900,100" stroke="#555" stroke-width="1.2" fill="none"/>
+    <path d="M0,110 Q225,150 450,115 Q675,80 900,120" stroke="#444" stroke-width="1.2" fill="none"/>
+  </g>
+  <!-- Triangular bunting flags on string 1 -->
+  <g>
+    <polygon points="22,90 34,90 28,112" fill="#e74c3c"/>
+    <polygon points="58,98 70,98 64,120" fill="#f1c40f"/>
+    <polygon points="94,104 106,104 100,126" fill="#2ecc71"/>
+    <polygon points="130,108 142,108 136,130" fill="#9b59b6"/>
+    <polygon points="166,110 178,110 172,132" fill="#e74c3c"/>
+    <polygon points="202,108 214,108 208,130" fill="#3498db"/>
+    <polygon points="238,105 250,105 244,127" fill="#f39c12"/>
+    <polygon points="274,100 286,100 280,122" fill="#2ecc71"/>
+    <polygon points="310,95 322,95 316,117" fill="#e74c3c"/>
+    <polygon points="346,90 358,90 352,112" fill="#9b59b6"/>
+    <polygon points="382,88 394,88 388,110" fill="#f1c40f"/>
+    <polygon points="418,87 430,87 424,109" fill="#3498db"/>
+    <polygon points="454,90 466,90 460,112" fill="#e74c3c"/>
+    <polygon points="490,92 502,92 496,114" fill="#2ecc71"/>
+    <polygon points="526,95 538,95 532,117" fill="#f39c12"/>
+    <polygon points="562,98 574,98 568,120" fill="#9b59b6"/>
+    <polygon points="598,100 610,100 604,122" fill="#e74c3c"/>
+    <polygon points="634,99 646,99 640,121" fill="#f1c40f"/>
+    <polygon points="670,96 682,96 676,118" fill="#2ecc71"/>
+    <polygon points="706,92 718,92 712,114" fill="#3498db"/>
+    <polygon points="742,90 754,90 748,112" fill="#e74c3c"/>
+    <polygon points="778,92 790,92 784,114" fill="#f39c12"/>
+    <polygon points="814,96 826,96 820,118" fill="#9b59b6"/>
+    <polygon points="850,100 862,100 856,122" fill="#e74c3c"/>
+    <polygon points="878,104 890,104 884,126" fill="#2ecc71"/>
+  </g>
+  <!-- Lantern lights -->
+  <g>
+    <ellipse cx="130" cy="170" rx="14" ry="18" fill="#ff9500" opacity=".9"/>
+    <ellipse cx="130" cy="170" rx="9" ry="13" fill="#ffcc00"/>
+    <line x1="130" y1="152" x2="130" y2="145" stroke="#777" stroke-width="1.5"/>
+    <ellipse cx="320" cy="165" rx="14" ry="18" fill="#e74c3c" opacity=".9"/>
+    <ellipse cx="320" cy="165" rx="9" ry="13" fill="#ff8080"/>
+    <line x1="320" y1="147" x2="320" y2="140" stroke="#777" stroke-width="1.5"/>
+    <ellipse cx="510" cy="168" rx="14" ry="18" fill="#2ecc71" opacity=".9"/>
+    <ellipse cx="510" cy="168" rx="9" ry="13" fill="#80ffb0"/>
+    <line x1="510" y1="150" x2="510" y2="143" stroke="#777" stroke-width="1.5"/>
+    <ellipse cx="700" cy="163" rx="14" ry="18" fill="#9b59b6" opacity=".9"/>
+    <ellipse cx="700" cy="163" rx="9" ry="13" fill="#cc80ff"/>
+    <line x1="700" y1="145" x2="700" y2="138" stroke="#777" stroke-width="1.5"/>
+  </g>
+  <!-- Grill with sardines (center) -->
+  <g transform="translate(400,255)">
+    <!-- Grill stand -->
+    <rect x="-5" y="30" width="110" height="6" fill="#555" rx="3"/>
+    <line x1="0" y1="36" x2="-8" y2="55" stroke="#555" stroke-width="3"/>
+    <line x1="100" y1="36" x2="108" y2="55" stroke="#555" stroke-width="3"/>
+    <!-- Grill bars -->
+    <g stroke="#333" stroke-width="2.5" fill="none">
+      <line x1="0" y1="30" x2="100" y2="30"/>
+      <line x1="10" y1="20" x2="10" y2="36"/>
+      <line x1="25" y1="20" x2="25" y2="36"/>
+      <line x1="40" y1="20" x2="40" y2="36"/>
+      <line x1="55" y1="20" x2="55" y2="36"/>
+      <line x1="70" y1="20" x2="70" y2="36"/>
+      <line x1="85" y1="20" x2="85" y2="36"/>
+    </g>
+    <!-- Sardines on grill -->
+    <g>
+      <ellipse cx="15" cy="22" rx="14" ry="5" fill="#4a7c8f" transform="rotate(-15,15,22)"/>
+      <ellipse cx="15" cy="22" rx="4" ry="3" fill="#6ba3b5" transform="rotate(-15,15,22)"/>
+      <circle cx="7" cy="20" r="2" fill="#1a3a4a" transform="rotate(-15,15,22)"/>
+      <polygon points="26,28 30,22 30,30" fill="#4a7c8f" transform="rotate(-15,15,22)"/>
+    </g>
+    <g transform="translate(22,0)">
+      <ellipse cx="15" cy="22" rx="14" ry="5" fill="#3d6b7a" transform="rotate(-15,15,22)"/>
+      <ellipse cx="15" cy="22" rx="4" ry="3" fill="#5c94a6" transform="rotate(-15,15,22)"/>
+      <circle cx="7" cy="20" r="2" fill="#1a3a4a" transform="rotate(-15,15,22)"/>
+      <polygon points="26,28 30,22 30,30" fill="#3d6b7a" transform="rotate(-15,15,22)"/>
+    </g>
+    <g transform="translate(44,0)">
+      <ellipse cx="15" cy="22" rx="14" ry="5" fill="#4a7c8f" transform="rotate(-15,15,22)"/>
+      <ellipse cx="15" cy="22" rx="4" ry="3" fill="#6ba3b5" transform="rotate(-15,15,22)"/>
+      <circle cx="7" cy="20" r="2" fill="#1a3a4a" transform="rotate(-15,15,22)"/>
+    </g>
+    <!-- Smoke wisps -->
+    <g fill="none" stroke="#aaa" stroke-width="1" opacity=".4">
+      <path d="M15,15 Q18,5 12,0"/><path d="M40,12 Q44,2 38,-3"/>
+      <path d="M65,14 Q68,4 62,-1"/>
+    </g>
+  </g>
+  <!-- Manjerico (basil pot) -->
+  <g transform="translate(620,245)">
+    <rect x="0" y="40" width="50" height="30" fill="#c0392b" rx="4"/>
+    <rect x="-4" y="38" width="58" height="8" fill="#a93226" rx="2"/>
+    <!-- Basil leaves -->
+    <g fill="#27ae60">
+      <ellipse cx="25" cy="20" rx="8" ry="14"/>
+      <ellipse cx="12" cy="28" rx="7" ry="12" transform="rotate(-20,12,28)"/>
+      <ellipse cx="38" cy="28" rx="7" ry="12" transform="rotate(20,38,28)"/>
+      <ellipse cx="18" cy="10" rx="6" ry="10" transform="rotate(-10,18,10)"/>
+      <ellipse cx="32" cy="10" rx="6" ry="10" transform="rotate(10,32,10)"/>
+    </g>
+    <!-- Small flower -->
+    <g fill="#f1c40f">
+      <circle cx="25" cy="5" r="3"/>
+      <circle cx="20" cy="3" r="2"/><circle cx="30" cy="3" r="2"/>
+      <circle cx="25" cy="0" r="2"/>
+    </g>
+    <!-- Ribbon -->
+    <text x="25" y="60" text-anchor="middle" font-size="8" fill="white" font-family="Georgia,serif">Manjerico</text>
+  </g>
+  <!-- Label -->
+  <text x="450" y="368" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="white" opacity=".85" font-style="italic">Festa de Santo António · Lisboa, 12–13 de Junho</text>
+</svg>
+</div>
+</div>
 <main>
 
   <div class="section">
@@ -205,6 +367,12 @@
 
   <a href="index.html" class="back-btn">← Voltar ao índice</a>
 </main>
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-02-sef.html" class="nav-prev">← Lição 02</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-04-turismo.html" class="nav-next">Lição 04 →</a>
+</nav>
+
 <footer>Português Europeu · Lição 03 · 2026-05-21</footer>
 
 <script>
@@ -296,134 +464,22 @@ function clearMatchAnswers() {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explorar · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #c0392b;
+  --bg: #fdfaf6;
+  --surface: #fff;
+  --text: #2c2c2c;
+  --text-muted: #7f8c8d;
+  --border: #e8e0d5;
+  --shadow: 0 2px 14px rgba(0,0,0,.07);
+  --cat-grammar:  #4f46e5; --cat-grammar-bg:  #eef2ff;
+  --cat-vocab:    #0891b2; --cat-vocab-bg:    #e0f2fe;
+  --cat-culture:  #7c3aed; --cat-culture-bg:  #f5f3ff;
+  --cat-civic:    #c0392b; --cat-civic-bg:    #fee2e2;
+  --cat-daily:    #059669; --cat-daily-bg:    #d1fae5;
+  --cat-work:     #d97706; --cat-work-bg:     #fef3c7;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Open Sans', sans-serif; font-size: 16px; line-height: 1.6; background: var(--bg); color: var(--text); }
+
+/* Header */
+.header { background: linear-gradient(135deg, #1a3a5c, #0d2137); color: #fff; padding: 1.8rem 2rem 1.5rem; }
+.header-inner { max-width: 1060px; margin: 0 auto; }
+.top-links { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; flex-wrap: wrap; }
+.back-link { display: inline-flex; align-items: center; gap: 5px; color: #fff; text-decoration: none; opacity: .72; font-size: .88rem; transition: opacity .15s; }
+.back-link:hover { opacity: 1; }
+.header h1 { font-family: 'Nunito', sans-serif; font-size: 1.9rem; font-weight: 800; }
+.header p { opacity: .65; font-size: .9rem; margin-top: .3rem; }
+
+/* Toolbar */
+.toolbar { background: #fff; border-bottom: 1px solid var(--border); padding: .85rem 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+.toolbar-inner { max-width: 1060px; margin: 0 auto; padding: 0 1.5rem; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.search-wrap { position: relative; flex: 1; min-width: 180px; }
+.search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); font-size: .95rem; pointer-events: none; opacity: .45; }
+.search-input { width: 100%; border: 1.5px solid var(--border); border-radius: 10px; padding: 9px 12px 9px 36px; font-family: 'Open Sans', sans-serif; font-size: .9rem; outline: none; background: var(--surface); transition: border-color .15s; }
+.search-input:focus { border-color: var(--primary); }
+.filter-pills { display: flex; gap: 5px; flex-wrap: wrap; }
+.filter-pill { border: 1.5px solid var(--border); background: var(--surface); border-radius: 18px; padding: 5px 14px; font-size: .8rem; font-weight: 600; cursor: pointer; color: var(--text-muted); transition: all .15s; font-family: 'Open Sans', sans-serif; }
+.filter-pill:hover { border-color: var(--primary); color: var(--primary); }
+.filter-pill.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.filter-pill[data-cat="grammar"].active { background: var(--cat-grammar); border-color: var(--cat-grammar); }
+.filter-pill[data-cat="vocab"].active   { background: var(--cat-vocab);   border-color: var(--cat-vocab); }
+.filter-pill[data-cat="culture"].active { background: var(--cat-culture);  border-color: var(--cat-culture); }
+.filter-pill[data-cat="civic"].active   { background: var(--cat-civic);    border-color: var(--cat-civic); }
+.filter-pill[data-cat="daily"].active   { background: var(--cat-daily);    border-color: var(--cat-daily); }
+.filter-pill[data-cat="work"].active    { background: var(--cat-work);     border-color: var(--cat-work); }
+.result-count { font-size: .78rem; color: var(--text-muted); white-space: nowrap; margin-left: auto; }
+
+/* Main */
+.main { max-width: 1060px; margin: 0 auto; padding: 1.8rem 1.5rem 4rem; }
+
+/* ── GRID VIEW ── */
+.topic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+.topic-card {
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px;
+  padding: 20px 22px; display: flex; flex-direction: column; gap: 10px;
+  cursor: pointer; transition: box-shadow .18s, border-color .18s, transform .12s;
+  text-decoration: none; color: inherit;
+}
+.topic-card:hover { box-shadow: var(--shadow); border-color: #b8b0a8; transform: translateY(-2px); }
+.tc-top { display: flex; align-items: flex-start; gap: 12px; }
+.tc-icon { font-size: 1.8rem; line-height: 1; flex-shrink: 0; margin-top: 2px; }
+.tc-title-block { flex: 1; }
+.tc-title { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1.05rem; line-height: 1.2; }
+.tc-cat-badge { display: inline-block; font-size: .65rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; border-radius: 10px; padding: 2px 8px; margin-top: 4px; }
+.tc-hint { font-size: .84rem; color: var(--text-muted); line-height: 1.55; }
+.tc-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tc-tag { font-size: .72rem; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 2px 9px; color: var(--text-muted); }
+.tc-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 2px; border-top: 1px solid var(--border); padding-top: 10px; }
+.tc-count { font-size: .78rem; color: var(--text-muted); font-weight: 600; }
+.tc-arrow { font-size: .8rem; color: var(--text-muted); }
+
+/* Category colouring */
+.cat-grammar .tc-cat-badge { background: var(--cat-grammar-bg); color: var(--cat-grammar); }
+.cat-vocab   .tc-cat-badge { background: var(--cat-vocab-bg);   color: var(--cat-vocab); }
+.cat-culture .tc-cat-badge { background: var(--cat-culture-bg); color: var(--cat-culture); }
+.cat-civic   .tc-cat-badge { background: var(--cat-civic-bg);   color: var(--cat-civic); }
+.cat-daily   .tc-cat-badge { background: var(--cat-daily-bg);   color: var(--cat-daily); }
+.cat-work    .tc-cat-badge { background: var(--cat-work-bg);    color: var(--cat-work); }
+.cat-grammar .tc-tag { border-color: #c7d2fe; background: var(--cat-grammar-bg); }
+.cat-vocab   .tc-tag { border-color: #bae6fd; background: var(--cat-vocab-bg); }
+.cat-culture .tc-tag { border-color: #ddd6fe; background: var(--cat-culture-bg); }
+.cat-civic   .tc-tag { border-color: #fecaca; background: var(--cat-civic-bg); }
+.cat-daily   .tc-tag { border-color: #a7f3d0; background: var(--cat-daily-bg); }
+.cat-work    .tc-tag { border-color: #fde68a; background: var(--cat-work-bg); }
+.cat-grammar:hover { border-color: var(--cat-grammar); }
+.cat-vocab:hover   { border-color: var(--cat-vocab); }
+.cat-culture:hover { border-color: var(--cat-culture); }
+.cat-civic:hover   { border-color: var(--cat-civic); }
+.cat-daily:hover   { border-color: var(--cat-daily); }
+.cat-work:hover    { border-color: var(--cat-work); }
+
+/* ── DETAIL VIEW ── */
+#detail-view { display: none; }
+.detail-hero { border-radius: 18px; padding: 28px 30px; margin-bottom: 1.6rem; }
+.cat-grammar .detail-hero { background: var(--cat-grammar-bg); border: 2px solid #c7d2fe; }
+.cat-vocab   .detail-hero { background: var(--cat-vocab-bg);   border: 2px solid #bae6fd; }
+.cat-culture .detail-hero { background: var(--cat-culture-bg); border: 2px solid #ddd6fe; }
+.cat-civic   .detail-hero { background: var(--cat-civic-bg);   border: 2px solid #fecaca; }
+.cat-daily   .detail-hero { background: var(--cat-daily-bg);   border: 2px solid #a7f3d0; }
+.cat-work    .detail-hero { background: var(--cat-work-bg);    border: 2px solid #fde68a; }
+.detail-icon { font-size: 2.8rem; margin-bottom: .6rem; }
+.detail-badge { display: inline-block; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; border-radius: 12px; padding: 3px 12px; margin-bottom: .5rem; }
+.cat-grammar .detail-badge { background: #c7d2fe; color: var(--cat-grammar); }
+.cat-vocab   .detail-badge { background: #bae6fd; color: var(--cat-vocab); }
+.cat-culture .detail-badge { background: #ddd6fe; color: var(--cat-culture); }
+.cat-civic   .detail-badge { background: #fecaca; color: var(--cat-civic); }
+.cat-daily   .detail-badge { background: #a7f3d0; color: var(--cat-daily); }
+.cat-work    .detail-badge { background: #fde68a; color: var(--cat-work); }
+.detail-title { font-family: 'Nunito', sans-serif; font-size: 1.8rem; font-weight: 900; margin-bottom: .4rem; }
+.detail-hint { font-size: .95rem; color: var(--text-muted); max-width: 560px; line-height: 1.6; margin-bottom: 1rem; }
+.detail-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.detail-tag { font-size: .78rem; background: rgba(255,255,255,.7); border: 1px solid rgba(0,0,0,.1); border-radius: 12px; padding: 3px 11px; color: var(--text); }
+
+.lessons-heading { font-family: 'Nunito', sans-serif; font-size: 1.1rem; font-weight: 800; margin-bottom: 1rem; color: var(--text); }
+.lesson-cards { display: flex; flex-direction: column; gap: 12px; }
+.lesson-card-link {
+  display: flex; align-items: center; gap: 16px;
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 14px;
+  padding: 18px 22px; text-decoration: none; color: inherit;
+  transition: box-shadow .18s, border-color .18s, transform .12s;
+}
+.lesson-card-link:hover { box-shadow: var(--shadow); border-color: var(--primary); transform: translateX(4px); }
+.lc-num { font-family: 'Nunito', sans-serif; font-weight: 900; font-size: 1.4rem; color: var(--border); flex-shrink: 0; width: 36px; text-align: center; }
+.lc-body { flex: 1; }
+.lc-title { font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 1rem; color: var(--text); }
+.lc-sub { font-size: .82rem; color: var(--text-muted); margin-top: 2px; }
+.lc-arrow { font-size: 1.1rem; color: var(--text-muted); flex-shrink: 0; }
+.lesson-card-link:hover .lc-arrow { color: var(--primary); }
+
+/* Empty */
+.no-results { grid-column: 1/-1; text-align: center; padding: 3rem 1rem; color: var(--text-muted); }
+.no-results .big { font-size: 2.5rem; margin-bottom: .6rem; }
+
+/* Tooltip */
+#pt-tooltip { position: fixed; z-index: 9999; background: #1a3a5c; color: #fff; font-size: .8rem; padding: 5px 11px; border-radius: 7px; pointer-events: none; opacity: 0; transition: opacity .15s; max-width: 240px; line-height: 1.4; }
+[data-en] { cursor: help; }
+
+@media (max-width: 600px) {
+  .topic-grid { grid-template-columns: 1fr; }
+  .filter-pills { display: none; }
+  .detail-title { font-size: 1.4rem; }
+}
+</style>
+<script src="storage.js"></script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+<div id="pt-tooltip"></div>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="top-links">
+      <a href="index.html" class="back-link">← Voltar ao índice</a>
+      <a href="leitner.html" class="back-link" style="margin-left:auto;opacity:.55;font-size:.82rem">📚 Leitner</a>
+      <a href="settings.html" class="back-link" style="opacity:.55;font-size:.82rem">⚙️ Definições</a>
+    </div>
+    <h1 id="page-heading" data-en="Explore — browse course topics and themes">🗺️ Explorar</h1>
+    <p id="page-sub">Navegue pelos temas e tópicos do curso · <em>Browse topics and themes across all lessons</em></p>
+  </div>
+</div>
+
+<div class="toolbar" id="toolbar">
+  <div class="toolbar-inner">
+    <div class="search-wrap" id="search-area">
+      <span class="search-icon">🔍</span>
+      <input class="search-input" id="search-input" type="text" placeholder="Pesquisar tópico ou palavra-chave…" oninput="renderGrid()" autocomplete="off">
+    </div>
+    <div class="filter-pills" id="filter-pills">
+      <button class="filter-pill active" data-cat="all"     onclick="setFilter('all')"     data-en="Show all topics">Todos</button>
+      <button class="filter-pill" data-cat="grammar"  onclick="setFilter('grammar')"  data-en="Grammar topics">📐 Gramática</button>
+      <button class="filter-pill" data-cat="vocab"    onclick="setFilter('vocab')"    data-en="Vocabulary topics">📖 Vocabulário</button>
+      <button class="filter-pill" data-cat="daily"    onclick="setFilter('daily')"    data-en="Daily life topics">🏠 Vida Diária</button>
+      <button class="filter-pill" data-cat="culture"  onclick="setFilter('culture')"  data-en="Culture and leisure">🎉 Cultura</button>
+      <button class="filter-pill" data-cat="work"     onclick="setFilter('work')"     data-en="Work and study topics">💼 Trabalho</button>
+      <button class="filter-pill" data-cat="civic"    onclick="setFilter('civic')"    data-en="Civic and legal topics">🏛️ Cidadania</button>
+    </div>
+    <span class="result-count" id="result-count"></span>
+  </div>
+</div>
+
+<div class="main">
+  <!-- Grid view -->
+  <div id="grid-view">
+    <div class="topic-grid" id="topic-grid"></div>
+  </div>
+  <!-- Detail view -->
+  <div id="detail-view"></div>
+</div>
+
+<script>
+var CAT_LABELS = { grammar:'Gramática', vocab:'Vocabulário', daily:'Vida Diária', culture:'Cultura', work:'Trabalho', civic:'Cidadania' };
+var CAT_EN     = { grammar:'Grammar',   vocab:'Vocabulary',  daily:'Daily Life',  culture:'Culture', work:'Work & Study', civic:'Civic & Legal' };
+
+var LESSON_SUBS = {
+  'lesson-06-preposicoes.html':           'Preposições básicas: de, em, a, para, com',
+  'lesson-07-preposicoes-contraidas.html':'Contrações: do, da, no, na, ao, à…',
+  'lesson-08-destino.html':               'Preposições com destinos e movimentos',
+  'lesson-10-de-origem.html':             'Usar "de" para indicar origem',
+  'lesson-11-em-localizacao.html':        'Usar "em" para indicar localização',
+  'lesson-12-locucoes-lugar.html':        'dentro de, em cima de, ao lado de…',
+  'lesson-13-corpo-humano.html':          'Órgãos, membros e partes do rosto',
+  'lesson-14-saude-servicos.html':        'Sintomas, médicos e marcação de consultas',
+  'lesson-23-saude-sns.html':             'SNS, urgências e serviços de saúde',
+  'lesson-09-transportes.html':           'Autocarro, comboio, metro, carro…',
+  'lesson-18-identificacao-pessoal.html': 'Nome, morada, estado civil, documentos',
+  'lesson-28-noticias-textos.html':       'Notícias, cartas formais e informais',
+  'lesson-05-vocabulario.html':           'Estratégias de dedução e vocabulário avançado',
+  'lesson-22-compras-servicos.html':      'Lojas, serviços e como pedir direções',
+  'lesson-20-alimentacao.html':           'Alimentos, culinária e restaurantes',
+  'lesson-19-vida-quotidiana.html':       'Rotinas, horários e expressões de frequência',
+  'lesson-15-preterito-perfeito.html':    'Verbos regulares e irregulares no passado',
+  'lesson-16-imperativo.html':            'Ordens, conselhos — forma afirmativa e negativa',
+  'lesson-26-passado-presente.html':      'Imperfeito vs. presente do indicativo',
+  'lesson-27-habitos-recentes.html':      'Pretérito perfeito composto: tenho feito…',
+  'lesson-24-trabalho-gramatica.html':    'Infinitivo pessoal e vocabulário profissional',
+  'lesson-01-sintra.html':               'Visita a Sintra — pontos de interesse',
+  'lesson-04-turismo.html':              'Turismo em Portugal e vocabulário de viagem',
+  'lesson-03-festividades.html':         'Festas nacionais: Santo António, Natal…',
+  'lesson-21-festas-tempos-livres.html': 'Festas e actividades de lazer',
+  'lesson-17-profissoes.html':           'Profissões — géneros e formas masculino/feminino',
+  'lesson-25-estudos-experiencia.html':  'CV, entrevista de emprego e vocabulário académico',
+  'lesson-02-sef.html':                  'AIMA/SEF, vistos e autorização de residência',
+  'lesson-29-cidadania.html':            'Cidadania, direitos e documentos',
+};
+
+var TOPICS = [
+  { id:'preposicoes',    cat:'grammar', icon:'🔗', title:'Preposições: de e em',     en:'Prepositions: de and em',
+    hint:'Como usar "de" e "em" para expressar origem, destino e localização. Contrações com artigos (do, no, da, na…).',
+    enHint:'How to use "de" and "em" for origin, destination and location. Contractions with articles.',
+    tags:['de','em','na','no','do','da','contrações','origem','localização'],
+    lessons:['lesson-06-preposicoes.html','lesson-07-preposicoes-contraidas.html','lesson-08-destino.html','lesson-10-de-origem.html','lesson-11-em-localizacao.html'] },
+  { id:'lugar',          cat:'grammar', icon:'📍', title:'Locuções de Lugar',          en:'Location Phrases',
+    hint:'Expressões para descrever posição e localização espacial: dentro de, em cima de, ao lado de…',
+    enHint:'Expressions for spatial position: inside, on top of, next to, in front of…',
+    tags:['dentro de','em cima de','debaixo de','ao lado de','em frente de','posição'],
+    lessons:['lesson-12-locucoes-lugar.html'] },
+  { id:'preterito',      cat:'grammar', icon:'⏱️', title:'Pretérito Perfeito',         en:'Simple Past Tense',
+    hint:'Conjugação do passado simples para verbos regulares e irregulares frequentes.',
+    enHint:'Simple past conjugation for regular and common irregular verbs.',
+    tags:['passado','fui','fiz','tive','verbos irregulares','conjugação'],
+    lessons:['lesson-15-preterito-perfeito.html'] },
+  { id:'imperativo',     cat:'grammar', icon:'📢', title:'Imperativo',                  en:'Imperative Mood',
+    hint:'Dar ordens, conselhos e instruções. Formas afirmativas e negativas do imperativo.',
+    enHint:'Giving orders, advice and instructions. Affirmative and negative imperative forms.',
+    tags:['imperativo','ordens','conselhos','afirmativo','negativo','tome','evite'],
+    lessons:['lesson-16-imperativo.html'] },
+  { id:'passado-presente', cat:'grammar', icon:'🔄', title:'Passado vs. Presente',     en:'Past vs. Present Habits',
+    hint:'Contraste entre ações passadas e hábitos atuais. Imperfeito e presente do indicativo.',
+    enHint:'Contrasting past actions with current habits. Imperfect and present indicative.',
+    tags:['passado','presente','imperfeito','antes','agora','costumava'],
+    lessons:['lesson-26-passado-presente.html'] },
+  { id:'passado-recente', cat:'grammar', icon:'🕐', title:'Passado Recente',           en:'Recent Past (Perfect Continuous)',
+    hint:'Pretérito perfeito composto para ações recentes (tenho feito, tenho estado…).',
+    enHint:'Present perfect for recent ongoing actions (I have been doing…).',
+    tags:['tenho feito','recente','composto','hábitos recentes','ter + particípio'],
+    lessons:['lesson-27-habitos-recentes.html'] },
+  { id:'infinitivo',     cat:'grammar', icon:'✍️', title:'Infinitivo Pessoal',         en:'Personal Infinitive',
+    hint:'O infinitivo pessoal — uma característica exclusiva do Português Europeu.',
+    enHint:'The personal infinitive — a unique feature of European Portuguese.',
+    tags:['infinitivo pessoal','para irmos','subordinada','conjugação'],
+    lessons:['lesson-24-trabalho-gramatica.html'] },
+  { id:'corpo',          cat:'vocab',   icon:'🧍', title:'Corpo Humano',               en:'The Human Body',
+    hint:'Vocabulário do corpo humano — órgãos, membros, partes do rosto e géneros gramaticais.',
+    enHint:'Body vocabulary — organs, limbs, face parts and grammatical gender.',
+    tags:['cabeça','olho','braço','perna','masculino','feminino','anatomia'],
+    lessons:['lesson-13-corpo-humano.html'] },
+  { id:'saude',          cat:'vocab',   icon:'🏥', title:'Saúde e Serviços Médicos',   en:'Health & Medical Services',
+    hint:'Sintomas, especialidades médicas, marcação de consultas e o SNS.',
+    enHint:'Symptoms, medical specialties, booking appointments and the Portuguese NHS.',
+    tags:['médico','consulta','sintomas','SNS','urgência','receita','dói'],
+    lessons:['lesson-14-saude-servicos.html','lesson-23-saude-sns.html'] },
+  { id:'transportes',    cat:'vocab',   icon:'🚌', title:'Transportes',                en:'Transport',
+    hint:'Meios de transporte e como usar "de" vs "no/na" em Português.',
+    enHint:'Modes of transport and when to use "de" vs "no/na" in Portuguese.',
+    tags:['autocarro','comboio','metro','de autocarro','no carro','avião'],
+    lessons:['lesson-09-transportes.html'] },
+  { id:'identificacao',  cat:'vocab',   icon:'🙋', title:'Identificação Pessoal',      en:'Personal Identification',
+    hint:'Apresentar-se, descrever a origem, morada, estado civil e documentos.',
+    enHint:'Introducing yourself: origin, address, marital status and ID documents.',
+    tags:['nome','morada','nacionalidade','estado civil','passaporte','BI'],
+    lessons:['lesson-18-identificacao-pessoal.html'] },
+  { id:'textos',         cat:'vocab',   icon:'📝', title:'Tipos de Texto',             en:'Text Types & News',
+    hint:'Ler e escrever notícias, cartas formais e informais, relatórios.',
+    enHint:'Reading and writing news articles, formal and informal letters, reports.',
+    tags:['notícia','carta formal','carta informal','voz passiva','parágrafo'],
+    lessons:['lesson-28-noticias-textos.html'] },
+  { id:'vocab-avancado', cat:'vocab',   icon:'📚', title:'Vocabulário Avançado',       en:'Advanced Vocabulary Strategies',
+    hint:'Deduzir palavras desconhecidas a partir do contexto e da raiz da palavra.',
+    enHint:'Guessing unknown words from context, roots, prefixes and suffixes.',
+    tags:['consagrar','distinguir','insular','prefixos','sufixos','contexto'],
+    lessons:['lesson-05-vocabulario.html'] },
+  { id:'compras',        cat:'daily',   icon:'🛒', title:'Compras e Serviços',         en:'Shopping & Services',
+    hint:'Fazer compras, pedir ajuda e dar direções. Lojas e expressões práticas.',
+    enHint:'Shopping, asking for help and giving directions. Shops and practical phrases.',
+    tags:['farmácia','banco','correios','à esquerda','à direita','em frente'],
+    lessons:['lesson-22-compras-servicos.html'] },
+  { id:'alimentacao',    cat:'daily',   icon:'🍽️', title:'Alimentação',               en:'Food & Eating Out',
+    hint:'Alimentos, métodos de confeção, pedir no restaurante e expressões de quantidade.',
+    enHint:'Food, cooking methods, ordering at a restaurant and quantities.',
+    tags:['restaurante','ementa','fritar','grelhar','bacalhau','imperial'],
+    lessons:['lesson-20-alimentacao.html'] },
+  { id:'rotina',         cat:'daily',   icon:'🌅', title:'Rotina Diária',              en:'Daily Routine',
+    hint:'Descrever a rotina: horários, tarefas domésticas e expressões de frequência.',
+    enHint:'Describing daily routines: schedules, household tasks and frequency expressions.',
+    tags:['habitualmente','todos os dias','manhã','tarde','noite','rotina'],
+    lessons:['lesson-19-vida-quotidiana.html'] },
+  { id:'turismo',        cat:'culture', icon:'🏰', title:'Turismo em Portugal',        en:'Tourism in Portugal',
+    hint:'Lugares turísticos, pontos de interesse e vocabulário para visitas e viagens.',
+    enHint:'Tourist spots, points of interest and vocabulary for visits and travel in Portugal.',
+    tags:['Sintra','palácio','museu','passeio','paisagem','visita guiada'],
+    lessons:['lesson-01-sintra.html','lesson-04-turismo.html'] },
+  { id:'festividades',   cat:'culture', icon:'🎉', title:'Festividades e Tradições',   en:'Festivals & Traditions',
+    hint:'Festas nacionais, tradições culturais e celebrações portuguesas.',
+    enHint:'National festivals, cultural traditions and Portuguese celebrations.',
+    tags:['Santo António','Natal','bolo-rei','sardinhas','arraial','Páscoa'],
+    lessons:['lesson-03-festividades.html','lesson-21-festas-tempos-livres.html'] },
+  { id:'profissoes',     cat:'work',    icon:'👔', title:'Profissões',                 en:'Professions & Occupations',
+    hint:'Vocabulário de profissões. Géneros gramaticais e formas masculina/feminina.',
+    enHint:'Job vocabulary. Grammatical gender and masculine/feminine forms.',
+    tags:['médico','advogado','enfermeiro','bombeiro','jornalista','o/a'],
+    lessons:['lesson-17-profissoes.html'] },
+  { id:'estudos',        cat:'work',    icon:'🎓', title:'Estudos e Experiência',      en:'Education & Work Experience',
+    hint:'CV, carta de apresentação, entrevista de emprego e vocabulário académico.',
+    enHint:'CV, cover letter, job interviews and academic vocabulary.',
+    tags:['currículo','entrevista','candidatura','experiência','habilitações'],
+    lessons:['lesson-25-estudos-experiencia.html'] },
+  { id:'cidadania',      cat:'civic',   icon:'📋', title:'Documentos e Imigração',     en:'Documents & Immigration',
+    hint:'Imigração em Portugal: AIMA, autorização de residência, documentos e direitos.',
+    enHint:'Immigration in Portugal: AIMA, residence permit, required documents and rights.',
+    tags:['AIMA','SEF','visto','autorização de residência','NIF','segurança social'],
+    lessons:['lesson-02-sef.html','lesson-29-cidadania.html'] },
+];
+
+// ── State ──
+var currentFilter = 'all';
+
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+// ── GRID ──
+function renderGrid() {
+  var q = document.getElementById('search-input').value.toLowerCase().trim();
+  var grid = document.getElementById('topic-grid');
+  var shown = 0;
+  var html = TOPICS.map(function(t) {
+    if (currentFilter !== 'all' && t.cat !== currentFilter) return '';
+    if (q) {
+      var hay = (t.title+' '+t.en+' '+t.hint+' '+t.tags.join(' ')).toLowerCase();
+      if (hay.indexOf(q) < 0) return '';
+    }
+    shown++;
+    var n = t.lessons.length;
+    var lessonWord = n === 1 ? '1 lição' : n + ' lições';
+    var tagsHtml = t.tags.slice(0, 5).map(function(tag) {
+      return '<span class="tc-tag">' + esc(tag) + '</span>';
+    }).join('');
+    return '<div class="topic-card cat-' + t.cat + '" onclick="openTopic(\'' + t.id + '\')" tabindex="0" role="button">' +
+      '<div class="tc-top">' +
+        '<div class="tc-icon">' + t.icon + '</div>' +
+        '<div class="tc-title-block">' +
+          '<div class="tc-title" data-en="' + esc(t.en) + '">' + esc(t.title) + '</div>' +
+          '<span class="tc-cat-badge" data-en="' + esc(CAT_EN[t.cat]||'') + '">' + esc(CAT_LABELS[t.cat]||t.cat) + '</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="tc-hint" data-en="' + esc(t.enHint) + '">' + esc(t.hint) + '</div>' +
+      '<div class="tc-tags">' + tagsHtml + '</div>' +
+      '<div class="tc-footer">' +
+        '<span class="tc-count" data-en="' + n + ' related lesson' + (n!==1?'s':'') + '">📖 ' + esc(lessonWord) + '</span>' +
+        '<span class="tc-arrow" data-en="Click to see lessons">→</span>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+  if (shown === 0) html = '<div class="no-results"><div class="big">🔍</div><p>Nenhum tópico encontrado.</p></div>';
+  grid.innerHTML = html;
+  document.getElementById('result-count').textContent = shown + ' tópico' + (shown !== 1 ? 's' : '');
+}
+
+// ── DETAIL ──
+function openTopic(id) { location.hash = id; }
+
+function renderDetail(id) {
+  var t = TOPICS.find(function(x) { return x.id === id; });
+  if (!t) { showGrid(); return; }
+
+  document.getElementById('grid-view').style.display = 'none';
+  document.getElementById('search-area').style.display = 'none';
+  document.getElementById('filter-pills').style.display = 'none';
+  document.getElementById('result-count').style.display = 'none';
+  document.getElementById('detail-view').style.display = 'block';
+  document.getElementById('page-heading').textContent = t.icon + ' ' + t.title;
+  document.getElementById('page-heading').setAttribute('data-en', t.en);
+  document.getElementById('page-sub').innerHTML = '<a href="explore.html" style="color:#fff;opacity:.8;text-decoration:none">← Explorar</a> &nbsp;·&nbsp; ' + esc(CAT_LABELS[t.cat]);
+
+  var tagsHtml = t.tags.map(function(tag) {
+    return '<span class="detail-tag">' + esc(tag) + '</span>';
+  }).join('');
+
+  var lessonsHtml = t.lessons.map(function(file, i) {
+    var num = (file.match(/lesson-(\d+)/) || ['','?'])[1];
+    var lTitle = file.replace('lesson-','Lição ').replace(/-[a-z].*\.html/, '').replace('lesson-','');
+    // Better: extract from LESSON_SUBS keys
+    var sub = LESSON_SUBS[file] || '';
+    // Get lesson number
+    var numMatch = file.match(/lesson-(\d+)/);
+    var lessonNum = numMatch ? parseInt(numMatch[1]) : i+1;
+    // Title from filename
+    var namePart = file.replace(/^lesson-\d+-/, '').replace('.html','').replace(/-/g,' ');
+    var displayTitle = 'Lição ' + (lessonNum < 10 ? '0' : '') + lessonNum;
+    return '<a class="lesson-card-link" href="' + esc(file) + '">' +
+      '<div class="lc-num">' + (lessonNum < 10 ? '0' + lessonNum : lessonNum) + '</div>' +
+      '<div class="lc-body">' +
+        '<div class="lc-title">' + displayTitle + ' — ' + esc(sub.split('—')[0] || namePart) + '</div>' +
+        '<div class="lc-sub">' + esc(sub) + '</div>' +
+      '</div>' +
+      '<div class="lc-arrow">→</div>' +
+    '</a>';
+  }).join('');
+
+  document.getElementById('detail-view').innerHTML =
+    '<div class="cat-' + t.cat + '">' +
+      '<div class="detail-hero">' +
+        '<div class="detail-icon">' + t.icon + '</div>' +
+        '<div class="detail-badge" data-en="' + esc(CAT_EN[t.cat]||'') + '">' + esc(CAT_LABELS[t.cat]||t.cat) + '</div>' +
+        '<div class="detail-title" data-en="' + esc(t.en) + '">' + esc(t.title) + '</div>' +
+        '<div class="detail-hint" data-en="' + esc(t.enHint) + '">' + esc(t.hint) + '</div>' +
+        '<div class="detail-tags">' + tagsHtml + '</div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="lessons-heading" data-en="Lessons covering this topic">Lições relacionadas</div>' +
+    '<div class="lesson-cards">' + lessonsHtml + '</div>';
+}
+
+function showGrid() {
+  location.hash = '';
+  document.getElementById('grid-view').style.display = 'block';
+  document.getElementById('search-area').style.display = 'block';
+  document.getElementById('filter-pills').style.display = 'flex';
+  document.getElementById('result-count').style.display = 'inline';
+  document.getElementById('detail-view').style.display = 'none';
+  document.getElementById('detail-view').innerHTML = '';
+  document.getElementById('page-heading').textContent = '🗺️ Explorar';
+  document.getElementById('page-heading').setAttribute('data-en', 'Explore — browse course topics and themes');
+  document.getElementById('page-sub').innerHTML = 'Navegue pelos temas e tópicos do curso · <em>Browse topics and themes across all lessons</em>';
+}
+
+function setFilter(cat) {
+  currentFilter = cat;
+  document.querySelectorAll('.filter-pill').forEach(function(p) { p.classList.remove('active'); });
+  document.querySelector('.filter-pill[data-cat="' + cat + '"]').classList.add('active');
+  renderGrid();
+}
+
+// ── ROUTING ──
+function route() {
+  var hash = location.hash.replace('#', '').trim();
+  if (hash) {
+    renderDetail(hash);
+  } else {
+    showGrid();
+    renderGrid();
+  }
+}
+
+window.addEventListener('hashchange', route);
+
+// ── TOOLTIP ──
+(function() {
+  var tip = document.getElementById('pt-tooltip');
+  var enabled = Storage.getRaw('tooltipsEnabled') !== 'false';
+  var hideTimer;
+  document.addEventListener('mouseover', function(e) {
+    if (!enabled) return;
+    var el = e.target.closest('[data-en]');
+    if (!el) return;
+    clearTimeout(hideTimer);
+    tip.textContent = el.getAttribute('data-en');
+    tip.style.opacity = '1';
+    positionTip(e);
+  });
+  document.addEventListener('mousemove', function(e) {
+    if (enabled && tip.style.opacity === '1') positionTip(e);
+  });
+  document.addEventListener('mouseout', function(e) {
+    var el = e.target.closest('[data-en]');
+    if (!el) return;
+    var to = e.relatedTarget;
+    if (to && el.contains(to)) return;
+    hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+  });
+  function positionTip(e) {
+    var x = e.clientX, y = e.clientY, tw = tip.offsetWidth, th = tip.offsetHeight, vw = window.innerWidth;
+    var left = x + 14, top = y - th - 10;
+    if (left + tw > vw - 8) left = x - tw - 14;
+    if (top < 6) top = y + 20;
+    tip.style.left = left + 'px'; tip.style.top = top + 'px';
+  }
+})();
+
+// ── INIT ──
+route();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
+    });
+  });
+}
+</script>
+</body>
+</html>

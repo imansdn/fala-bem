@@ -12,22 +12,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lição 02 — No SEF</title>
+<title>Lição 02 — No SEF · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
 <style>
-  :root {
-    --primary: #c0392b; --primary-light: #e74c3c; --accent: #f39c12;
-    --bg: #fdfaf6; --surface: #ffffff; --text: #2c2c2c; --text-muted: #7f8c8d;
-    --success: #27ae60; --error: #e74c3c; --border: #e8e0d5;
-  }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:'Open Sans',sans-serif; background:var(--bg); color:var(--text); }
-  .top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
+.top-nav { background:var(--primary); padding:14px 40px; display:flex; align-items:center; gap:16px; }
   .top-nav a { color:white; text-decoration:none; opacity:0.75; font-size:0.85rem; transition:opacity 0.2s; }
   .top-nav a:hover { opacity:1; }
   .top-nav span { color:white; opacity:0.4; }
-  .hero { background:linear-gradient(135deg, #2c3e50 0%, #3d5166 100%); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
-  .hero-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
+  .lesson-header { background:linear-gradient(135deg, #2c3e50 0%, #3d5166 100%); color:white; padding:50px 40px 40px; position:relative; overflow:hidden; }
+  .lesson-header-inner { max-width:800px; margin:0 auto; position:relative; z-index:2; }
   .lesson-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.15); padding:6px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; }
   .hero h1 { font-family:'Nunito',sans-serif; font-size:clamp(2rem,5vw,3.2rem); font-weight:900; line-height:1.1; margin-bottom:12px; }
   .hero h1 em { color:var(--accent); font-style:italic; }
@@ -82,16 +77,23 @@
   .back-btn:hover { background:var(--primary-light); }
   footer { border-top:1px solid var(--border); padding:24px 40px; text-align:center; color:var(--text-muted); font-size:0.8rem; }
 
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
@@ -101,8 +103,8 @@
   <a href="#">Lição 02</a>
 </div>
 
-<div class="hero">
-  <div class="hero-inner">
+<div class="lesson-header">
+  <div class="lesson-header-inner">
     <div class="lesson-badge">🏢 Lição 02 · Diálogo · B1</div>
     <h1>No <em>SEF</em></h1>
     <p>Vocabulário administrativo, obrigações e linguagem formal para a vida prática em Portugal</p>
@@ -110,6 +112,84 @@
   <div class="hero-bg">02</div>
 </div>
 
+
+<div class="lesson-img-wrap">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-label="Torre de Belém, Lisboa">
+  <defs>
+    <linearGradient id="s02sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87b5d6"/><stop offset="100%" stop-color="#c8dff0"/>
+    </linearGradient>
+    <linearGradient id="s02water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e86c1"/><stop offset="100%" stop-color="#1a5276"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="900" height="380" fill="url(#s02sky)"/>
+  <!-- Clouds -->
+  <ellipse cx="150" cy="70" rx="95" ry="30" fill="white" opacity=".7"/>
+  <ellipse cx="210" cy="58" rx="60" ry="22" fill="white" opacity=".75"/>
+  <ellipse cx="680" cy="65" rx="80" ry="26" fill="white" opacity=".65"/>
+  <!-- Lisbon skyline silhouette (hills + buildings) -->
+  <g fill="#1a3a5c" opacity=".18">
+    <rect x="0" y="200" width="900" height="100"/>
+    <rect x="50" y="170" width="30" height="130"/><rect x="90" y="155" width="40" height="145"/>
+    <rect x="140" y="180" width="25" height="120"/><rect x="175" y="160" width="35" height="140"/>
+    <rect x="220" y="145" width="28" height="155"/><rect x="260" y="168" width="22" height="132"/>
+    <polygon points="290,120 305,168 275,168"/><rect x="285" y="168" width="40" height="132"/>
+    <rect x="600" y="175" width="35" height="125"/><rect x="645" y="158" width="30" height="142"/>
+    <rect x="685" y="170" width="40" height="130"/><rect x="735" y="148" width="28" height="152"/>
+    <rect x="773" y="165" width="35" height="135"/><rect x="818" y="180" width="42" height="120"/>
+    <polygon points="860,135 875,165 845,165"/><rect x="850" y="165" width="50" height="135"/>
+  </g>
+  <!-- Tagus River -->
+  <rect x="0" y="280" width="900" height="100" fill="url(#s02water)"/>
+  <!-- Water ripples -->
+  <g stroke="white" stroke-width="1" fill="none" opacity=".25">
+    <path d="M100,305 Q130,298 160,305"/><path d="M200,318 Q240,310 280,318"/>
+    <path d="M550,308 Q590,300 630,308"/><path d="M680,322 Q720,314 760,322"/>
+    <path d="M820,310 Q855,303 890,310"/>
+  </g>
+  <!-- Torre de Belém -->
+  <!-- Base platform -->
+  <rect x="368" y="260" width="164" height="25" fill="#d5c5a0" rx="3"/>
+  <!-- Main tower body -->
+  <rect x="392" y="130" width="116" height="140" fill="#e8d5a8" rx="4"/>
+  <!-- Tower decorative band -->
+  <rect x="392" y="190" width="116" height="12" fill="#c9b88a"/>
+  <!-- Windows on tower -->
+  <rect x="420" y="145" width="20" height="30" rx="10" fill="#8aa8c0"/>
+  <rect x="460" y="145" width="20" height="30" rx="10" fill="#8aa8c0"/>
+  <rect x="420" y="200" width="20" height="28" rx="10" fill="#8aa8c0"/>
+  <rect x="460" y="200" width="20" height="28" rx="10" fill="#8aa8c0"/>
+  <!-- Tower top (terrace) -->
+  <rect x="380" y="110" width="140" height="28" fill="#c9b88a" rx="2"/>
+  <!-- Turrets (small corner towers) -->
+  <rect x="378" y="75" width="32" height="55" fill="#d5c5a0" rx="3"/>
+  <rect x="490" y="75" width="32" height="55" fill="#d5c5a0" rx="3"/>
+  <!-- Turret tops -->
+  <polygon points="394,60 394,80 410,80" fill="#c9b88a"/>
+  <polygon points="506,60 506,80 522,80" fill="#c9b88a"/>
+  <!-- Central spire -->
+  <polygon points="450,40 450,80 460,80 462,60" fill="#b8a47c"/>
+  <polygon points="450,40 438,80 450,80" fill="#c9b88a"/>
+  <!-- Battlements top -->
+  <g fill="#c9b88a">
+    <rect x="380" y="104" width="12" height="12" rx="1"/><rect x="397" y="104" width="12" height="12" rx="1"/>
+    <rect x="414" y="104" width="12" height="12" rx="1"/><rect x="431" y="104" width="12" height="12" rx="1"/>
+    <rect x="448" y="104" width="12" height="12" rx="1"/><rect x="465" y="104" width="12" height="12" rx="1"/>
+    <rect x="482" y="104" width="12" height="12" rx="1"/><rect x="499" y="104" width="12" height="12" rx="1"/>
+  </g>
+  <!-- Portuguese flag on tower -->
+  <line x1="450" y1="40" x2="450" y2="10" stroke="#4a3728" stroke-width="2"/>
+  <rect x="450" y="10" width="22" height="15" fill="#006600"/>
+  <rect x="461" y="10" width="11" height="15" fill="#ff0000"/>
+  <!-- Reflection in water -->
+  <rect x="392" y="281" width="116" height="45" fill="#1a5276" opacity=".35" rx="0 0 4 4"/>
+  <!-- Label -->
+  <text x="450" y="355" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="white" opacity=".9" font-style="italic">Torre de Belém · Rio Tejo, Lisboa · Século XVI</text>
+</svg>
+</div>
+</div>
 <main>
 
   <div class="section">
@@ -240,6 +320,12 @@
 
   <a href="index.html" class="back-btn">← Voltar ao índice</a>
 </main>
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-01-sintra.html" class="nav-prev">← Lição 01</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-03-festividades.html" class="nav-next">Lição 03 →</a>
+</nav>
+
 <footer>Português Europeu · Lição 02 · 2026-05-21</footer>
 
 <script>
@@ -290,11 +376,7 @@ function checkFill() {
   }
 }
 
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -311,11 +393,7 @@ function showAnswers(btn) {
   });
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -344,134 +422,22 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

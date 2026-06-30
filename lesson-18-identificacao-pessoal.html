@@ -12,13 +12,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lição 18 — Identificação Pessoal</title>
+  <title>Lição 18 — Identificação Pessoal · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
   <style>
-    :root{--primary:#c0392b;--primary-light:#e74c3c;--accent:#f39c12;--bg:#fdfaf6;--surface:#fff;--text:#2c2c2c;--text-muted:#7f8c8d;--success:#27ae60;--border:#e8e0d5;--trans-bg:#eaf6f0;--trans-border:#a8d8bb;}
-    *{box-sizing:border-box;margin:0;padding:0;}
-    body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text);}
-    .lesson-header{background:linear-gradient(135deg,#8e44ad,#6c3483);color:white;padding:48px 24px 36px;text-align:center;}
+.lesson-header{background:linear-gradient(135deg,#8e44ad,#6c3483);color:white;padding:48px 24px 36px;text-align:center;}
     .lesson-number{font-size:.9rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.75;margin-bottom:8px;}
     .lesson-title{font-family:'Nunito',sans-serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:12px;}
     .lesson-subtitle{font-size:1.1rem;opacity:.85;margin-bottom:20px;}
@@ -43,28 +42,28 @@
     .spotlight p,.spotlight ul{font-size:.95rem;color:#5d4200;}
     .spotlight ul{padding-left:1.2em;}
     /* translation toggle */
-    .ex-list{list-style:none;padding:0;}
-    .ex-item{margin-bottom:8px;}
-    .ex-row{display:flex;align-items:flex-start;gap:10px;background:var(--bg);border-radius:8px;padding:10px 14px;}
-    .ex-pt{flex:1;}
+    
+    
+    
+    
     .pt-word{color:var(--primary);font-weight:700;}
-    .ex-en{display:none;}
-    .ex-en.visible{display:block;font-size:.92rem;font-style:italic;color:#3a8c5c;background:var(--trans-bg);border-left:3px solid var(--trans-border);border-radius:0 6px 6px 0;padding:6px 12px;margin:0 0 4px;line-height:1.5;}
-    .trans-btn{flex-shrink:0;background:none;border:1.5px solid var(--border);border-radius:6px;padding:3px 9px;font-size:.78rem;font-weight:600;color:var(--text-muted);cursor:pointer;transition:all .18s;margin-top:2px;}
-    .trans-btn:hover,.trans-btn.active{border-color:var(--success);color:var(--success);background:var(--trans-bg);}
-    .trans-controls{display:flex;justify-content:flex-end;margin-bottom:12px;}
-    .btn-showall{background:none;border:1.5px solid var(--border);border-radius:6px;padding:5px 14px;font-family:'Open Sans',sans-serif;font-size:.82rem;color:var(--text-muted);cursor:pointer;}
-    .btn-showall:hover{border-color:var(--success);color:var(--success);}
+    
+    
+    
+    .trans-btn:hover,
+    
+    
+    
     /* exercise */
     .exercise-block{background:var(--bg);border-radius:10px;padding:22px;margin-top:14px;border:1.5px solid var(--border);}
-    .blank-input{border:none;border-bottom:2px solid var(--primary);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);min-width:110px;outline:none;padding:0 4px;transition:border-color .2s;}
-    .blank-input.correct{border-bottom-color:var(--success);color:var(--success);font-weight:700;}
-    .blank-input.wrong{border-bottom-color:var(--primary);color:var(--primary);}
+    
+    
+    
     .check-btn{margin-top:14px;background:var(--primary);color:white;border:none;border-radius:8px;padding:10px 22px;font-family:'Open Sans',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;}
     .check-btn:hover{background:var(--primary-light);}
-    .result-msg{margin-top:10px;font-weight:600;font-size:.95rem;}
-    .result-msg.good{color:var(--success);}
-    .result-msg.bad{color:var(--primary);}
+    
+    
+    
     /* id card */
     .id-card{background:linear-gradient(135deg,#f0f4ff,#e8ecf8);border:2px solid #6c3483;border-radius:12px;padding:22px 26px;margin-top:14px;}
     .id-field{display:flex;gap:16px;align-items:center;margin-bottom:12px;flex-wrap:wrap;}
@@ -80,16 +79,23 @@
     .gram-form{font-weight:700;color:var(--primary);}
     @media(max-width:600px){.id-field{flex-direction:column;align-items:flex-start;}.id-label{min-width:auto;}}
   
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 <div class="lesson-header">
@@ -97,7 +103,45 @@
   <h1 class="lesson-title">Identificação Pessoal</h1>
   <p class="lesson-subtitle">Personal Identity — Who are you? Where are you from?</p>
   <div class="badges"><span class="badge badge-level">A1/A2</span><span class="badge badge-topic">Vocabulário + Gramática</span></div>
-  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> 
+</div>
+<div class="lesson-img-wrap">
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cartão de Cidadão português com campos de identificação pessoal">
+  <title>Identificação Pessoal — Cartão de Cidadão</title>
+  <defs>
+    <linearGradient id="g18bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a5f"/><stop offset="100%" style="stop-color:#1e40af"/>
+    </linearGradient>
+    <linearGradient id="g18c" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fefce8"/><stop offset="100%" style="stop-color:#fef9c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="380" fill="url(#g18bg)"/>
+  <rect x="150" y="45" width="600" height="290" rx="16" fill="url(#g18c)" stroke="#fbbf24" stroke-width="2.5"/>
+  <rect x="150" y="45" width="600" height="52" rx="16" fill="#1d4ed8"/>
+  <rect x="150" y="84" width="600" height="13" fill="#1d4ed8"/>
+  <rect x="150" y="45" width="32" height="52" rx="8" fill="#16a34a"/>
+  <rect x="182" y="45" width="20" height="52" fill="#dc2626"/>
+  <text x="460" y="78" font-family="Arial,sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="bold" letter-spacing="2">CARTÃO DE CIDADÃO · PORTUGAL</text>
+  <rect x="182" y="112" width="100" height="130" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+  <circle cx="232" cy="152" r="22" fill="#93c5fd"/>
+  <ellipse cx="232" cy="202" rx="28" ry="22" fill="#93c5fd"/>
+  <text x="310" y="132" font-family="Arial,sans-serif" font-size="9" fill="#6b7280">NOME / NAME</text>
+  <text x="310" y="150" font-family="Georgia,serif" font-size="15" fill="#1e3a5f" font-weight="bold">Maria Ana Silva Santos</text>
+  <text x="310" y="172" font-family="Arial,sans-serif" font-size="9" fill="#6b7280">DATA DE NASCIMENTO</text>
+  <text x="310" y="190" font-family="Georgia,serif" font-size="13" fill="#1e3a5f">15 de março de 1988</text>
+  <text x="310" y="212" font-family="Arial,sans-serif" font-size="9" fill="#6b7280">NATURALIDADE</text>
+  <text x="310" y="230" font-family="Georgia,serif" font-size="13" fill="#1e3a5f">Lisboa, Portugal</text>
+  <text x="310" y="252" font-family="Arial,sans-serif" font-size="9" fill="#6b7280">NÚMERO DE DOCUMENTO</text>
+  <text x="310" y="270" font-family="Georgia,serif" font-size="13" fill="#1e3a5f" letter-spacing="1">12 345 678 9 ZX 4</text>
+  <rect x="560" y="112" width="50" height="36" rx="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="568" y="120" width="34" height="20" rx="3" fill="#b45309" opacity="0.35"/>
+  <text x="560" y="176" font-family="Arial,sans-serif" font-size="9" fill="#6b7280">VALIDADE</text>
+  <text x="560" y="194" font-family="Georgia,serif" font-size="13" fill="#1e3a5f">15.03.2033</text>
+  <rect x="182" y="278" width="534" height="42" rx="4" fill="#f1f5f9"/>
+  <text x="192" y="296" font-family="monospace" font-size="8" fill="#9ca3af" letter-spacing="0.5">PRTSILVA&lt;&lt;MARIA&lt;ANA&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
+  <text x="192" y="312" font-family="monospace" font-size="8" fill="#9ca3af" letter-spacing="0.5">1234567890PRT8803154F3303150&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</text>
+</svg>
 </div>
 <div class="container">
 
@@ -248,15 +292,7 @@
 
 </div>
 <script>
-function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
-function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
-function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
-
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -273,11 +309,7 @@ function showAnswers(btn) {
   });
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -306,134 +338,32 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-17-profissoes.html" class="nav-prev">← Lição 17</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-19-vida-quotidiana.html" class="nav-next">Lição 19 →</a>
+</nav>
+
+<footer>
+  <p>Fala Bem 🇵🇹 · Lição 18 — Identificação Pessoal · <a href="index.html">← Voltar ao índice</a></p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

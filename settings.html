@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Definições — Português</title>
+<title>Definições · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -60,6 +61,11 @@ body { font-family: 'Open Sans', sans-serif; font-size: 17px; line-height: 1.7; 
 .reset-btn { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 8px 18px; font-family: 'Open Sans', sans-serif; font-size: .88rem; font-weight: 600; cursor: pointer; transition: all .18s; }
 .reset-btn:hover { border-color: var(--primary); color: var(--primary); }
 </style>
+<script src="storage.js"></script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
@@ -96,6 +102,20 @@ body { font-family: 'Open Sans', sans-serif; font-size: 17px; line-height: 1.7; 
     <div class="coming-soon">Mais definições em breve — tamanho do texto, tema de cor… &nbsp;<span style="font-weight:400;font-style:normal;opacity:.7">/ More settings coming soon — text size, colour theme…</span></div>
   </div>
 
+  <!-- Leitner shortcut -->
+  <div class="settings-group">
+    <div class="settings-group-title">Vocabulário <span class="group-title-en">/ Vocabulary</span></div>
+    <div class="setting-row">
+      <div class="setting-info">
+        <div class="setting-label">Caixas de Leitner</div>
+        <div class="setting-label-en">Leitner Box flashcards</div>
+        <div class="setting-desc">Sistema de repetição espaçada para memorizar vocabulário de todas as lições.</div>
+        <div class="setting-desc-en">Spaced repetition system to memorise vocabulary from all lessons.</div>
+      </div>
+      <a href="leitner.html" style="display:inline-flex;align-items:center;gap:6px;background:var(--primary);color:#fff;text-decoration:none;border-radius:8px;padding:9px 18px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.9rem;white-space:nowrap;flex-shrink:0">📚 Abrir</a>
+    </div>
+  </div>
+
   <!-- Reset -->
   <div class="settings-group">
     <div class="settings-group-title">Repor <span class="group-title-en">/ Reset</span></div>
@@ -118,21 +138,30 @@ body { font-family: 'Open Sans', sans-serif; font-size: 17px; line-height: 1.7; 
   var resetBtn    = document.getElementById('reset-btn');
 
   // Load saved state
-  hintsToggle.checked = localStorage.getItem('tooltipsEnabled') !== 'false';
+  hintsToggle.checked = Storage.getRaw('tooltipsEnabled') !== 'false';
 
   // Save on change
   hintsToggle.addEventListener('change', function() {
-    localStorage.setItem('tooltipsEnabled', hintsToggle.checked);
+    Storage.setRaw('tooltipsEnabled', hintsToggle.checked);
   });
 
   // Reset all
   resetBtn.addEventListener('click', function() {
-    localStorage.removeItem('tooltipsEnabled');
+    Storage.remove('tooltipsEnabled');
     hintsToggle.checked = true;
     resetBtn.innerHTML = '✓ Reposto <span style="font-size:.8em;opacity:.7">/ Done</span>';
     setTimeout(function() { resetBtn.innerHTML = 'Repor <span style="font-size:.8em;opacity:.7">/ Reset</span>'; }, 1800);
   });
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
+    });
+  });
+}
 </script>
 </body>
 </html>

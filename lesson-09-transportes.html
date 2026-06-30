@@ -12,39 +12,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lição 09 — Meios de Transporte</title>
+<title>Lição 09 — Meios de Transporte · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
 <style>
-  :root {
-    --primary: #c0392b;
-    --primary-light: #e74c3c;
-    --accent: #f39c12;
-    --bg: #fdfaf6;
-    --surface: #ffffff;
-    --text: #2c2c2c;
-    --text-muted: #7f8c8d;
-    --success: #27ae60;
-    --error: #e74c3c;
-    --border: #e8e0d5;
-    --trans-bg: #eaf6f0;
-    --trans-border: #a8d8bb;
-    --de-bg: #e8f4ff;
-    --de-border: #9ac5e8;
-    --em-bg: #fff4e0;
-    --em-border: #f0c060;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
-
-  /* ── NAV ── */
+/* ── NAV ── */
   .top-nav { background: var(--primary); padding: 14px 40px; display: flex; align-items: center; gap: 16px; }
   .top-nav a { color: white; text-decoration: none; opacity: 0.75; font-size: 0.9rem; }
   .top-nav a:hover { opacity: 1; }
   .top-nav span { color: white; opacity: 0.4; }
 
   /* ── HERO ── */
-  .hero { background: linear-gradient(135deg, #1a1a2e, #16213e, #c0392b); color: white; padding: 56px 40px 44px; position: relative; overflow: hidden; }
-  .hero-inner { max-width: 820px; margin: 0 auto; position: relative; z-index: 2; }
+  .lesson-header { background: linear-gradient(135deg, #1a1a2e, #16213e, #c0392b); color: white; padding: 56px 40px 44px; position: relative; overflow: hidden; }
+  .lesson-header-inner { max-width: 820px; margin: 0 auto; position: relative; z-index: 2; }
   .lesson-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.15); padding: 6px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 18px; }
   .hero h1 { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 900; line-height: 1.1; margin-bottom: 14px; }
   .hero h1 em { color: var(--accent); font-style: italic; }
@@ -87,21 +68,21 @@
   .transport-card .special { font-size: 0.85rem; background: #f0e8ff; color: #5a2d9a; border-radius: 4px; padding: 2px 8px; display: inline-block; font-weight: 600; }
 
   /* ── TRANSLATION ROWS ── */
-  .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
-  .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; display: flex; align-items: center; gap: 6px; transition: all 0.2s; }
-  .btn-showall:hover { border-color: var(--success); color: var(--success); }
-  .ex-list { list-style: none; }
-  .ex-item { border-bottom: 1px solid var(--border); padding: 2px 0; }
+  
+  
+  
+  
+  
   .ex-item:last-child { border-bottom: none; }
-  .ex-row { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0 4px; }
-  .ex-pt { flex: 1; font-size: 1.05rem; font-weight: 500; line-height: 1.6; }
+  
+  
   .ex-pt .prep { color: var(--primary); font-weight: 700; }
   .ex-pt .ctx { color: var(--text-muted); font-size: 0.85rem; }
   .ex-pt .highlight { color: #b06000; font-weight: 700; }
-  .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
-  .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
-  .ex-en { font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 8px 0; display: none; line-height: 1.5; }
-  .ex-en.visible { display: block; }
+  
+  .trans-btn:hover, 
+  
+  
 
   /* ── CONTRAST PAIRS ── */
   .contrast-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
@@ -124,9 +105,9 @@
   .drop-select { border: none; border-bottom: 2.5px solid var(--primary); background: transparent; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; color: var(--primary); padding: 2px 6px; cursor: pointer; outline: none; }
   .drop-select.correct { color: var(--success); border-color: var(--success); }
   .drop-select.wrong { color: var(--error); border-color: var(--error); }
-  .blank-input { display: inline-block; border: none; border-bottom: 2.5px solid var(--primary); background: transparent; width: 80px; text-align: center; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; color: var(--primary); padding: 2px 4px; outline: none; }
-  .blank-input.correct { color: var(--success); border-color: var(--success); background: #f0faf3; border-radius: 4px 4px 0 0; }
-  .blank-input.wrong { color: var(--error); border-color: var(--error); background: #fff0f0; border-radius: 4px 4px 0 0; }
+  
+  
+  
   .btn-row { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
   .btn-check { background: var(--primary); color: white; border: none; padding: 11px 26px; border-radius: 8px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
   .btn-check:hover { background: var(--primary-light); }
@@ -142,21 +123,28 @@
 
   @media(max-width:560px){
     .top-nav, main { padding-left: 20px; padding-right: 20px; }
-    .hero { padding: 40px 20px 32px; }
+    .lesson-header { padding: 40px 20px 32px; }
     .exercise-block, .rule-card { padding: 22px 18px; }
     .transport-grid { grid-template-columns: repeat(3, 1fr); }
   }
 
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
@@ -166,15 +154,71 @@
   <a href="#">Lição 09</a>
 </div>
 
-<div class="hero">
-  <div class="hero-inner">
+<div class="lesson-header">
+  <div class="lesson-header-inner">
     <div class="lesson-badge">📐 Lição 09 · Gramática · A2/B1</div>
     <h1>Meios de <em>Transporte</em></h1>
     <p>Quando usar <em>de</em> (genérico) vs. <em>no/na</em> (específico) — e o caso especial de <em>a pé</em></p>
   </div>
   <div class="hero-bg">🚌</div>
 </div>
-
+<div class="lesson-img-wrap">
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Transportes públicos de Lisboa: eléctrico, metro e autocarro">
+  <title>Transportes em Lisboa</title>
+  <defs>
+    <linearGradient id="g09sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7"/><stop offset="100%" style="stop-color:#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="g09road" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#6b7280"/><stop offset="100%" style="stop-color:#4b5563"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="380" fill="url(#g09sky)"/>
+  <!-- Ground -->
+  <rect x="0" y="290" width="900" height="90" fill="url(#g09road)"/>
+  <!-- Tram rails -->
+  <rect x="0" y="290" width="900" height="4" fill="#374151"/>
+  <rect x="0" y="302" width="900" height="4" fill="#374151"/>
+  <!-- Overhead wire -->
+  <line x1="0" y1="155" x2="900" y2="155" stroke="#6b7280" stroke-width="2"/>
+  <!-- Building BG -->
+  <rect x="0" y="60" width="140" height="230" fill="#f97316" opacity="0.7"/>
+  <rect x="20" y="80" width="30" height="40" rx="2" fill="#fed7aa" opacity="0.9"/>
+  <rect x="65" y="80" width="30" height="40" rx="2" fill="#fed7aa" opacity="0.9"/>
+  <rect x="20" y="140" width="30" height="40" rx="2" fill="#fed7aa" opacity="0.9"/>
+  <rect x="65" y="140" width="30" height="40" rx="2" fill="#fed7aa" opacity="0.9"/>
+  <rect x="760" y="80" width="140" height="210" fill="#6366f1" opacity="0.7"/>
+  <rect x="780" y="100" width="30" height="40" rx="2" fill="#c7d2fe" opacity="0.9"/>
+  <rect x="825" y="100" width="30" height="40" rx="2" fill="#c7d2fe" opacity="0.9"/>
+  <rect x="780" y="160" width="30" height="40" rx="2" fill="#c7d2fe" opacity="0.9"/>
+  <rect x="825" y="160" width="30" height="40" rx="2" fill="#c7d2fe" opacity="0.9"/>
+  <!-- Tram (yellow) -->
+  <rect x="160" y="205" width="270" height="85" rx="8" fill="#fbbf24"/>
+  <rect x="160" y="205" width="270" height="18" rx="5" fill="#f59e0b"/>
+  <rect x="180" y="228" width="48" height="42" rx="3" fill="#bfdbfe" stroke="white" stroke-width="2"/>
+  <rect x="241" y="228" width="48" height="42" rx="3" fill="#bfdbfe" stroke="white" stroke-width="2"/>
+  <rect x="302" y="228" width="48" height="42" rx="3" fill="#bfdbfe" stroke="white" stroke-width="2"/>
+  <rect x="362" y="235" width="42" height="55" rx="3" fill="#e5e7eb" stroke="white" stroke-width="2"/>
+  <circle cx="220" cy="294" r="16" fill="#374151"/><circle cx="220" cy="294" r="9" fill="#6b7280"/>
+  <circle cx="370" cy="294" r="16" fill="#374151"/><circle cx="370" cy="294" r="9" fill="#6b7280"/>
+  <text x="295" y="221" font-family="Arial,sans-serif" font-size="11" fill="#92400e" text-anchor="middle" font-weight="bold">28E · Eléctrico</text>
+  <line x1="295" y1="155" x2="295" y2="205" stroke="#374151" stroke-width="1.5"/>
+  <!-- Bus (green) -->
+  <rect x="490" y="200" width="220" height="90" rx="8" fill="#16a34a"/>
+  <rect x="490" y="200" width="220" height="22" rx="5" fill="#15803d"/>
+  <rect x="510" y="228" width="44" height="42" rx="3" fill="#bfdbfe" stroke="white" stroke-width="2"/>
+  <rect x="568" y="228" width="44" height="42" rx="3" fill="#bfdbfe" stroke="white" stroke-width="2"/>
+  <rect x="626" y="228" width="44" height="42" rx="3" fill="#bfdbfe" stroke="white" stroke-width="2"/>
+  <circle cx="530" cy="294" r="16" fill="#374151"/><circle cx="530" cy="294" r="9" fill="#6b7280"/>
+  <circle cx="670" cy="294" r="16" fill="#374151"/><circle cx="670" cy="294" r="9" fill="#6b7280"/>
+  <text x="600" y="218" font-family="Arial,sans-serif" font-size="11" fill="white" text-anchor="middle" font-weight="bold">701 · Autocarro</text>
+  <!-- Metro sign -->
+  <circle cx="750" cy="245" r="30" fill="#0c4a6e" stroke="white" stroke-width="3"/>
+  <text x="750" y="253" font-family="Arial,sans-serif" font-size="22" fill="white" text-anchor="middle" font-weight="bold">M</text>
+  <!-- Sun -->
+  <circle cx="820" cy="65" r="38" fill="#fbbf24"/>
+</svg>
+</div>
 <main>
 
   <!-- ════════════════════════
@@ -521,6 +565,12 @@
 
 </main>
 
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-08-destino.html" class="nav-prev">← Lição 08</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-10-de-origem.html" class="nav-next">Lição 10 →</a>
+</nav>
+
 <footer>
   Português Europeu · Lição 09 · Criado em 2026-05-21 · Claude (Anthropic)
 </footer>
@@ -590,11 +640,7 @@ function resetDropdowns(btn) {
   block.querySelector('.score-display').style.display = 'none';
 }
 
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -611,11 +657,7 @@ function showAnswers(btn) {
   });
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -644,134 +686,22 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

@@ -12,26 +12,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lição 13 — O Corpo Humano</title>
+  <title>Lição 13 — O Corpo Humano · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
   <style>
-    :root {
-      --primary: #c0392b;
-      --primary-light: #e74c3c;
-      --accent: #f39c12;
-      --bg: #fdfaf6;
-      --surface: #ffffff;
-      --text: #2c2c2c;
-      --text-muted: #7f8c8d;
-      --success: #27ae60;
-      --border: #e8e0d5;
-      --trans-bg: #eaf6f0;
-      --trans-border: #a8d8bb;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
-
-    /* HEADER */
+/* HEADER */
     .lesson-header { background: linear-gradient(135deg, var(--primary) 0%, #922b21 100%); color: white; padding: 48px 24px 36px; text-align: center; }
     .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
     .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
@@ -66,18 +52,18 @@
     .spotlight p { font-size: 0.95rem; color: #5d4200; }
 
     /* EXAMPLE SENTENCES */
-    .ex-list { list-style: none; padding: 0; }
-    .ex-item { margin-bottom: 8px; }
-    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
-    .ex-pt { flex: 1; }
+    
+    
+    
+    
     .pt-word { color: var(--primary); font-weight: 700; }
-    .ex-en { display: none; }
-    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
-    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
-    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
-    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
-    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
-    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+    
+    
+    
+    .trans-btn:hover, 
+    
+    
+    
 
     /* EXERCISES */
     .exercise-block { background: var(--bg); border-radius: 10px; padding: 22px; margin-top: 16px; border: 1.5px solid var(--border); }
@@ -93,9 +79,9 @@
     .match-item.disabled { cursor: default; }
     .check-btn { margin-top: 16px; background: var(--primary); color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
     .check-btn:hover { background: var(--primary-light); }
-    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
-    .result-msg.good { color: var(--success); }
-    .result-msg.bad { color: var(--primary); }
+    
+    
+    
 
     /* CATEGORISE EXERCISE */
     .category-section { margin-top: 20px; }
@@ -110,16 +96,23 @@
     .placed-chip .remove-x { color: var(--primary); font-weight: 700; font-size: 0.8rem; }
     .cat-row { margin-bottom: 16px; }
   
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
@@ -131,9 +124,54 @@
     <span class="badge badge-level">A1</span>
     <span class="badge badge-topic">Vocabulário</span>
   </div>
-  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> 
 </div>
-
+<div class="lesson-img-wrap">
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Silhueta do corpo humano com partes identificadas em português">
+  <title>O Corpo Humano em Português</title>
+  <defs>
+    <linearGradient id="g13bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/><stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="380" fill="url(#g13bg)"/>
+  <g transform="translate(330,8)">
+    <ellipse cx="110" cy="44" rx="36" ry="40" fill="#f3d5b5" stroke="#e8b88a" stroke-width="2"/>
+    <rect x="88" y="80" width="44" height="22" rx="5" fill="#f3d5b5"/>
+    <rect x="58" y="100" width="104" height="118" rx="14" fill="#f3d5b5" stroke="#e8b88a" stroke-width="2"/>
+    <rect x="22" y="104" width="34" height="100" rx="14" fill="#f3d5b5" stroke="#e8b88a" stroke-width="1.5" transform="rotate(4,39,154)"/>
+    <rect x="164" y="104" width="34" height="100" rx="14" fill="#f3d5b5" stroke="#e8b88a" stroke-width="1.5" transform="rotate(-4,181,154)"/>
+    <rect x="64" y="216" width="38" height="120" rx="14" fill="#f3d5b5" stroke="#e8b88a" stroke-width="1.5"/>
+    <rect x="118" y="216" width="38" height="120" rx="14" fill="#f3d5b5" stroke="#e8b88a" stroke-width="1.5"/>
+    <circle cx="89" cy="40" r="6" fill="#1e293b"/>
+    <circle cx="131" cy="40" r="6" fill="#1e293b"/>
+    <path d="M94 60 Q110 68 126 60" stroke="#c2855a" stroke-width="2" fill="none"/>
+  </g>
+  <line x1="330" y1="52" x2="265" y2="52" stroke="#64748b" stroke-width="1"/>
+  <text x="260" y="56" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">cabeça</text>
+  <line x1="336" y1="40" x2="270" y2="28" stroke="#64748b" stroke-width="1"/>
+  <text x="265" y="32" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">olhos</text>
+  <line x1="354" y1="70" x2="280" y2="78" stroke="#64748b" stroke-width="1"/>
+  <text x="275" y="82" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">boca</text>
+  <line x1="350" y1="160" x2="278" y2="170" stroke="#64748b" stroke-width="1"/>
+  <text x="273" y="174" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">braço</text>
+  <line x1="350" y1="200" x2="278" y2="210" stroke="#64748b" stroke-width="1"/>
+  <text x="273" y="214" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">mão</text>
+  <line x1="380" y1="272" x2="278" y2="282" stroke="#64748b" stroke-width="1"/>
+  <text x="273" y="286" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">perna</text>
+  <line x1="378" y1="316" x2="278" y2="328" stroke="#64748b" stroke-width="1"/>
+  <text x="273" y="332" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">joelho</text>
+  <line x1="370" y1="358" x2="278" y2="362" stroke="#64748b" stroke-width="1"/>
+  <text x="273" y="366" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0" text-anchor="end">pé</text>
+  <line x1="470" y1="108" x2="555" y2="92" stroke="#64748b" stroke-width="1"/>
+  <text x="560" y="96" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0">ombro</text>
+  <line x1="490" y1="148" x2="555" y2="148" stroke="#64748b" stroke-width="1"/>
+  <text x="560" y="152" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0">peito</text>
+  <line x1="488" y1="185" x2="555" y2="192" stroke="#64748b" stroke-width="1"/>
+  <text x="560" y="196" font-family="Arial,sans-serif" font-size="12" fill="#e2e8f0">barriga</text>
+  <text x="440" y="368" font-family="Georgia,serif" font-size="14" fill="#94a3b8" text-anchor="middle">O Corpo Humano</text>
+</svg>
+</div>
 <div class="container">
 
   <!-- BODY DIAGRAM -->
@@ -510,11 +548,7 @@ function checkGender() {
   else { res.textContent = `${correct}/${total} correcto — tenta outra vez!`; res.className = correct >= total*0.7 ? 'result-msg good' : 'result-msg bad'; }
 }
 
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -560,11 +594,7 @@ function clearGenderAnswers() {
   if (res) { res.textContent = ''; res.className = 'result-msg'; }
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -593,134 +623,32 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-12-locucoes-lugar.html" class="nav-prev">← Lição 12</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-14-saude-servicos.html" class="nav-next">Lição 14 →</a>
+</nav>
+
+<footer>
+  <p>Fala Bem 🇵🇹 · Lição 13 — O Corpo Humano · <a href="index.html">← Voltar ao índice</a></p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

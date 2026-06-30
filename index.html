@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Português — Curso de Língua</title>
+<title>Fala Bem 🇵🇹 — Curso de Português</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -408,18 +409,120 @@
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
   [data-en] { cursor: help; }
   #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+
+  /* ── Progress tracking ── */
+  .progress-section {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 28px;
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .progress-label {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .progress-label span { color: var(--primary); }
+  .progress-bar-wrap { flex: 1; min-width: 140px; }
+  .progress-bar-track {
+    height: 10px;
+    background: var(--border);
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary), #e74c3c);
+    border-radius: 99px;
+    transition: width 0.5s ease;
+    width: 0%;
+  }
+  .progress-pct {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 5px;
+    text-align: right;
+  }
+  .progress-reset {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 12px;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    transition: color 0.15s, border-color 0.15s;
+    white-space: nowrap;
+  }
+  .progress-reset:hover { color: var(--primary); border-color: var(--primary); }
+
+  /* visited card badge */
+  .lesson-card { position: relative; }
+  .lesson-card.visited { border-top-color: var(--success) !important; }
+  .lesson-card.visited .lesson-number {
+    background: var(--success);
+    color: white;
+  }
+  /* ── Done toggle button on each card ── */
+  .card-done-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    background: var(--bg);
+    color: transparent;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.18s, border-color 0.18s, color 0.18s;
+    z-index: 2;
+    padding: 0;
+    line-height: 1;
+  }
+  .card-done-btn:hover {
+    border-color: var(--success);
+    color: var(--success);
+  }
+  .lesson-card.visited .card-done-btn {
+    background: var(--success);
+    border-color: var(--success);
+    color: #fff;
+  }
 </style>
+<script src="storage.js"></script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
 <header>
   <div class="flag-stripe"></div>
   <div class="header-inner">
-    <div class="header-tag" data-en="Portuguese Language Course">Curso de Língua Portuguesa</div>
+    <div class="header-tag" data-en="European Portuguese Language Course">🇵🇹 Fala Bem</div>
     <h1>Aprender<br><em>Português</em></h1>
     <p data-en="A collection of interactive European Portuguese lessons, built from real learning sessions.">Uma coleção de lições interativas de Português Europeu, construídas a partir de sessões de aprendizagem reais.</p>
     <div class="header-deco">PT</div>
-    <a href="settings.html" style="display:inline-flex;align-items:center;gap:5px;margin-top:1.2rem;color:#fff;text-decoration:none;opacity:.65;font-size:.85rem;font-family:'Open Sans',sans-serif;transition:opacity .15s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.65">⚙️ Definições</a>
+    <div style="display:flex;align-items:center;gap:18px;margin-top:1.2rem;flex-wrap:wrap;">
+      <a href="explore.html" data-en="Explore vocabulary — search and browse all words by topic" style="display:inline-flex;align-items:center;gap:7px;color:#fff;text-decoration:none;background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.3);border-radius:20px;padding:7px 18px;font-size:.88rem;font-family:'Nunito',sans-serif;font-weight:700;transition:all .18s" onmouseover="this.style.background='rgba(255,255,255,0.25)'" onmouseout="this.style.background='rgba(255,255,255,0.15)'">🔎 Explorar</a>
+      <a href="leitner.html" data-en="Leitner Boxes — vocabulary spaced repetition" style="display:inline-flex;align-items:center;gap:7px;color:#fff;text-decoration:none;background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.3);border-radius:20px;padding:7px 18px;font-size:.88rem;font-family:'Nunito',sans-serif;font-weight:700;transition:all .18s" onmouseover="this.style.background='rgba(255,255,255,0.25)'" onmouseout="this.style.background='rgba(255,255,255,0.15)'">📚 Leitner</a>
+      <a href="settings.html" style="display:inline-flex;align-items:center;gap:5px;color:#fff;text-decoration:none;opacity:.65;font-size:.85rem;font-family:'Open Sans',sans-serif;transition:opacity .15s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.65">⚙️ Definições</a>
+    </div>
   </div>
   <div class="stats-bar">
     <div class="stats-inner">
@@ -433,6 +536,16 @@
 <main>
   <h2 class="section-title" data-en="Lessons">Lições</h2>
   <p class="section-subtitle" data-en="Click a lesson to open it — each one includes vocabulary, grammar and interactive exercises.">Clique numa lição para a abrir — cada uma inclui vocabulário, gramática e exercícios interativos.</p>
+
+  <!-- PROGRESS BAR -->
+  <div class="progress-section" id="progress-section">
+    <div class="progress-label" id="progress-label">0 / 29 <span>lições</span> visitadas</div>
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-fill"></div></div>
+      <div class="progress-pct" id="progress-pct">0%</div>
+    </div>
+    <button class="progress-reset" id="progress-reset" title="Repõe o progresso">↺ Repor</button>
+  </div>
 
   <!-- TOOLBAR: filter + view toggle -->
   <div class="toolbar">
@@ -463,319 +576,7 @@
   <p class="result-count" id="result-count"></p>
 
   <div class="lessons-grid" id="lessons-grid">
-
-    <a href="lesson-01-sintra.html" class="lesson-card" data-types="Diálogo" data-date="2026-05-21" data-num="1">
-      <div class="lesson-number">01</div>
-      <div class="lesson-topic" data-en="Dialogue">Diálogo</div>
-      <h3>Um fim de semana em Sintra</h3>
-      <p>Ana e Pedro planeiam uma visita a Sintra com amigos polacos. Vocabulário turístico e futuro próximo.</p>
-      <div class="lesson-meta">
-        <span class="level">B1</span>
-        <span class="type-dialogue type">Diálogo</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-02-sef.html" class="lesson-card" data-types="Diálogo" data-date="2026-05-21" data-num="2">
-      <div class="lesson-number">02</div>
-      <div class="lesson-topic" data-en="Dialogue · Everyday Life">Diálogo · Vida Prática</div>
-      <h3>No SEF — Autorização de Residência</h3>
-      <p>Balbir renova a sua autorização de residência permanente. Vocabulário administrativo e obrigações.</p>
-      <div class="lesson-meta">
-        <span class="level">B1</span>
-        <span class="type-dialogue type">Diálogo</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-03-festividades.html" class="lesson-card" data-types="Cultura" data-date="2026-05-21" data-num="3">
-      <div class="lesson-number">03</div>
-      <div class="lesson-topic" data-en="Culture · Vocabulary">Cultura · Vocabulário</div>
-      <h3>Festividades Portuguesas</h3>
-      <p>Santo António, Natal, Fim de Ano e São Martinho — tradições, comidas e símbolos de cada festa.</p>
-      <div class="lesson-meta">
-        <span class="level">A2</span>
-        <span class="type-culture type">Cultura</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-04-turismo.html" class="lesson-card" data-types="Vocabulário" data-date="2026-05-21" data-num="4">
-      <div class="lesson-number">04</div>
-      <div class="lesson-topic" data-en="Vocabulary · Reading">Vocabulário · Leitura</div>
-      <h3>Potencial Turístico de Portugal</h3>
-      <p>Clima, gastronomia, paisagens, hospitalidade — vocabulário descritivo e concordância de adjetivos.</p>
-      <div class="lesson-meta">
-        <span class="level">B1</span>
-        <span class="type-vocabulary type">Vocabulário</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-05-vocabulario.html" class="lesson-card" data-types="Vocabulário" data-date="2026-05-21" data-num="5">
-      <div class="lesson-number">05</div>
-      <div class="lesson-topic" data-en="Vocabulary · Exercise">Vocabulário · Exercício</div>
-      <h3>Palavras em Contexto Turístico</h3>
-      <p>Consagrar, distinguir, insular — identificar o significado de palavras destacadas por contexto.</p>
-      <div class="lesson-meta">
-        <span class="level">B1</span>
-        <span class="type-vocabulary type">Vocabulário</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-06-preposicoes.html" class="lesson-card" data-types="Gramática" data-date="2026-05-21" data-num="6">
-      <div class="lesson-number">06</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Preposições: a, de, para, em</h3>
-      <p>Tempo, direção e transportes. A distinção crucial entre <em>para</em> (longa permanência) e <em>a</em> (curta).</p>
-      <div class="lesson-meta">
-        <span class="level">B1</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-07-preposicoes-contraidas.html" class="lesson-card" data-types="Gramática" data-date="2026-05-21" data-num="7">
-      <div class="lesson-number">07</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Preposições Contraídas, Tempo e Direção</h3>
-      <p>Como combinar preposições com artigos (no, ao, do, pelo…), exprimir tempo com <em>às / das / ao</em> e escolher o destino certo.</p>
-      <div class="lesson-meta">
-        <span class="level">A2/B1</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-08-destino.html" class="lesson-card" data-types="Gramática" data-date="2026-05-21" data-num="8">
-      <div class="lesson-number">08</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Preposições de Direção e Destino</h3>
-      <p>Ir <em>à</em> pastelaria vs. <em>para</em> Lisboa — quando a viagem é curta ou longa, e como contrair com o artigo.</p>
-      <div class="lesson-meta">
-        <span class="level">A2/B1</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-09-transportes.html" class="lesson-card" data-types="Gramática" data-date="2026-05-21" data-num="9">
-      <div class="lesson-number">09</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Preposições com Meios de Transporte</h3>
-      <p><em>De</em> autocarro (genérico) vs. <em>no</em> autocarro número 11 (específico). O caso especial de <em>a pé</em>.</p>
-      <div class="lesson-meta">
-        <span class="level">A2/B1</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-10-de-origem.html" class="lesson-card" data-types="Gramática" data-date="2026-05-21" data-num="10">
-      <div class="lesson-number">10</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Preposição DE — Origem</h3>
-      <p>Dizer de onde somos — quando usar <em>de</em>, <em>do</em>, <em>da</em>, <em>dos</em> ou <em>das</em> com países e cidades.</p>
-      <div class="lesson-meta">
-        <span class="level">A2</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-11-em-localizacao.html" class="lesson-card" data-types="Gramática" data-date="2026-05-21" data-num="11">
-      <div class="lesson-number">11</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Preposição EM — Localização + Tempo</h3>
-      <p><em>No, na, nos, nas</em> — onde se mora e está · <em>Às, ao, à</em> — a que horas com estar e morar.</p>
-      <div class="lesson-meta">
-        <span class="level">A2</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-12-locucoes-lugar.html" class="lesson-card" data-types="Gramática" data-date="2026-05-21" data-num="12">
-      <div class="lesson-number">12</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Locuções Preposicionais de Lugar</h3>
-      <p>Dentro de, em cima de, debaixo de, ao lado de, em frente de, atrás de, entre — com exercícios visuais.</p>
-      <div class="lesson-meta">
-        <span class="level">A1/A2</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 21 mai 2026</div>
-    </a>
-
-    <a href="lesson-13-corpo-humano.html" class="lesson-card" data-types="Vocabulário" data-date="2026-06-25" data-num="13">
-      <div class="lesson-number">13</div>
-      <div class="lesson-topic" data-en="Vocabulary">Vocabulário</div>
-      <h3>O Corpo Humano</h3>
-      <p>Partes do corpo com diagrama SVG — cabeça, braço, perna, pé e mais. Exercícios de correspondência e género.</p>
-      <div class="lesson-meta">
-        <span class="level">A1</span>
-        <span class="type-vocabulary type">Vocabulário</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-14-saude-servicos.html" class="lesson-card" data-types="Vocabulário" data-date="2026-06-25" data-num="14">
-      <div class="lesson-number">14</div>
-      <div class="lesson-topic" data-en="Vocabulary">Vocabulário</div>
-      <h3>Saúde e Serviços</h3>
-      <p>Especialidades médicas, sintomas, o verbo <em>doer</em> (doi-me / doem-me) e diálogos em contexto de saúde.</p>
-      <div class="lesson-meta">
-        <span class="level">A1</span>
-        <span class="type-vocabulary type">Vocabulário</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-15-preterito-perfeito.html" class="lesson-card" data-types="Gramática" data-date="2026-06-25" data-num="15">
-      <div class="lesson-number">15</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Pretérito Perfeito Simples</h3>
-      <p>O passado simples em Português — verbos regulares e irregulares, com textos para completar: No campo, Na cozinha, A história da Júlia.</p>
-      <div class="lesson-meta">
-        <span class="level">A1</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-16-imperativo.html" class="lesson-card" data-types="Gramática" data-date="2026-06-25" data-num="16">
-      <div class="lesson-number">16</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Imperativo — Dar Ordens e Conselhos</h3>
-      <p>Formação do imperativo afirmativo e negativo. Conselhos de saúde reescritos com <em>tome, evite, beba, durma…</em></p>
-      <div class="lesson-meta">
-        <span class="level">A1</span>
-        <span class="type-grammar type">Gramática</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-17-profissoes.html" class="lesson-card" data-types="Vocabulário" data-date="2026-06-25" data-num="17">
-      <div class="lesson-number">17</div>
-      <div class="lesson-topic" data-en="Vocabulary">Vocabulário</div>
-      <h3>Profissões</h3>
-      <p>13 profissões com definições — farmacêutico, bombeiro, cirurgião e mais. Exercício de colocações verbais: <em>atender o telefone, cortar a relva…</em></p>
-      <div class="lesson-meta">
-        <span class="level">A1</span>
-        <span class="type-vocabulary type">Vocabulário</span>
-      </div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-18-identificacao-pessoal.html" class="lesson-card" data-types="Vocabulário Gramática" data-date="2026-06-25" data-num="18">
-      <div class="lesson-number">18</div>
-      <div class="lesson-topic" data-en="Vocabulary · Grammar">Vocabulário · Gramática</div>
-      <h3>Identificação Pessoal</h3>
-      <p>Ficha de identificação, família, países e nacionalidades. Verbo <em>ser</em>, preposições <em>de/em</em>, interrogativos.</p>
-      <div class="lesson-meta"><span class="level">A1/A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-19-vida-quotidiana.html" class="lesson-card" data-types="Vocabulário Gramática" data-date="2026-06-25" data-num="19">
-      <div class="lesson-number">19</div>
-      <div class="lesson-topic" data-en="Vocabulary · Grammar">Vocabulário · Gramática</div>
-      <h3>A Vida Quotidiana</h3>
-      <p>Rotinas diárias, refeições, transportes. Verbos reflexos (<em>levantar-se, deitar-se</em>), <em>estar a</em> + infinitivo, advérbios de frequência.</p>
-      <div class="lesson-meta"><span class="level">A1/A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-20-alimentacao.html" class="lesson-card" data-types="Vocabulário Gramática" data-date="2026-06-25" data-num="20">
-      <div class="lesson-number">20</div>
-      <div class="lesson-topic" data-en="Vocabulary · Grammar">Vocabulário · Gramática</div>
-      <h3>Alimentação</h3>
-      <p>Alimentos por categoria, o café português, técnicas de confeção. Verbos irregulares: <em>fazer, querer, poder, trazer, pôr</em>. Grau comparativo.</p>
-      <div class="lesson-meta"><span class="level">A1/A2</span><span class="type-vocabulary type">Vocabulário</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-21-festas-tempos-livres.html" class="lesson-card" data-types="Vocabulário Gramática Cultura" data-date="2026-06-25" data-num="21">
-      <div class="lesson-number">21</div>
-      <div class="lesson-topic">Vocabulário · Cultura</div>
-      <h3>Festas e Tempos Livres</h3>
-      <p>Lazer, desportos, estações do ano, clima e festas populares. Verbos irregulares: <em>dizer, ouvir, dar</em>. Preposição <em>em</em> com épocas.</p>
-      <div class="lesson-meta"><span class="level">A1/A2</span><span class="type-culture type">Cultura</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-22-compras-servicos.html" class="lesson-card" data-types="Vocabulário Gramática" data-date="2026-06-25" data-num="22">
-      <div class="lesson-number">22</div>
-      <div class="lesson-topic" data-en="Vocabulary · Grammar">Vocabulário · Gramática</div>
-      <h3>Compras, Serviços e Direções</h3>
-      <p>Lojas, correios, banco, SEF. Dar e pedir direções. Verbo <em>saber</em>, imperativo para instruções, preposição <em>por/pelo/pela</em>.</p>
-      <div class="lesson-meta"><span class="level">A1/A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-23-saude-sns.html" class="lesson-card" data-types="Vocabulário" data-date="2026-06-25" data-num="23">
-      <div class="lesson-number">23</div>
-      <div class="lesson-topic">Vocabulário · Prática</div>
-      <h3>Saúde e SNS</h3>
-      <p>Serviços de saúde, números de emergência, sintomas. Expressões de conselho: <em>deve, tem de, é necessário</em>. Cuidado com <em>estar constipado</em>!</p>
-      <div class="lesson-meta"><span class="level">A1/A2</span><span class="type-vocabulary type">Vocabulário</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-24-trabalho-gramatica.html" class="lesson-card" data-types="Gramática" data-date="2026-06-25" data-num="24">
-      <div class="lesson-number">24</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Trabalho — Gramática</h3>
-      <p>Perfis de profissões, pretérito perfeito regular completo, preposições de regência: <em>chegar a, sair de, entrar em</em>.</p>
-      <div class="lesson-meta"><span class="level">A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-25-estudos-experiencia.html" class="lesson-card" data-types="Vocabulário Gramática" data-date="2026-06-25" data-num="25">
-      <div class="lesson-number">25</div>
-      <div class="lesson-topic" data-en="Vocabulary · Grammar">Vocabulário · Gramática</div>
-      <h3>Estudos e Experiência Profissional</h3>
-      <p>CV, carta de apresentação, qualificações académicas. Pretérito Perfeito irregular (8 verbos), <em>há</em> vs <em>desde</em>.</p>
-      <div class="lesson-meta"><span class="level">A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-26-passado-presente.html" class="lesson-card" data-types="Gramática" data-date="2026-06-25" data-num="26">
-      <div class="lesson-number">26</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Passado e Presente</h3>
-      <p>Pretérito Imperfeito — hábitos e descrições do passado. Verbos irregulares: <em>ser, ter, ir, vir, pôr</em>. Imperfeito vs Perfeito, <em>costumar</em> + infinitivo.</p>
-      <div class="lesson-meta"><span class="level">A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-27-habitos-recentes.html" class="lesson-card" data-types="Gramática" data-date="2026-06-25" data-num="27">
-      <div class="lesson-number">27</div>
-      <div class="lesson-topic" data-en="Grammar">Gramática</div>
-      <h3>Hábitos Recentes</h3>
-      <p>Pretérito Perfeito Composto — <em>tenho visto, têm trabalhado…</em> Particípios irregulares: feito, dito, posto, visto. PPC vs PPS.</p>
-      <div class="lesson-meta"><span class="level">A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-28-noticias-textos.html" class="lesson-card" data-types="Vocabulário Gramática" data-date="2026-06-25" data-num="28">
-      <div class="lesson-number">28</div>
-      <div class="lesson-topic" data-en="Vocabulary · Grammar">Vocabulário · Gramática</div>
-      <h3>Notícias e Textos</h3>
-      <p>Tipos de texto, cartas formais e informais, emails. Pronomes relativos (<em>que, quem, onde</em>), voz passiva, pronomes indefinidos.</p>
-      <div class="lesson-meta"><span class="level">A2</span><span class="type-grammar type">Gramática</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
-    <a href="lesson-29-cidadania.html" class="lesson-card" data-types="Vocabulário Cultura" data-date="2026-06-25" data-num="29">
-      <div class="lesson-number">29</div>
-      <div class="lesson-topic">Vocabulário · Cultura</div>
-      <h3>Cidadania e Diversidade Cultural</h3>
-      <p>ACM, CLAII, SEF, SNS — instituições e direitos. Infinitivo pessoal vs impessoal: <em>para alugares, é preciso termos…</em></p>
-      <div class="lesson-meta"><span class="level">A2</span><span class="type-culture type">Cultura</span></div>
-      <div class="lesson-date" data-en="Date added">Adicionado em 25 jun 2026</div>
-    </a>
-
+    <!-- Lesson cards rendered by JavaScript from lessons.json -->
   </div>
 
   <div class="agent-card">
@@ -790,7 +591,87 @@
   Português Europeu · Criado em 2026-05-21 · Sessão de aprendizagem com Claude (Anthropic)
 </footer>
 
+<script src="lessons-data.js"></script>
 <script>
+// ── Handle lesson completion routed via URL params (?done=fname or ?undo=fname) ──
+// Lessons navigate here with this param instead of writing to their own localStorage,
+// because file:// protocol in Safari isolates localStorage per page.
+(function() {
+  try {
+    var params = new URLSearchParams(location.search);
+    var done = params.get('done');
+    var undo = params.get('undo');
+    if (!done && !undo) return;
+    var KEY = 'fb_visited';
+    var v = JSON.parse(localStorage.getItem(KEY) || '[]');
+    if (done && v.indexOf(done) === -1) v.push(done);
+    if (undo) v = v.filter(function(x) { return x !== undo; });
+    localStorage.setItem(KEY, JSON.stringify(v));
+    // Clean the URL so refreshing doesn't re-apply the action
+    history.replaceState(null, '', location.pathname);
+  } catch(e) {}
+})();
+
+// ── Constants — must be declared before any call to renderProgress ──
+var PROGRESS_TOTAL = 29;
+var PROGRESS_KEY   = 'fb_visited';
+
+// ── LESSON DATA — loaded from lessons.json ──
+// LESSONS_DATA comes from lessons-data.js (loaded before this script)
+
+function renderLessonCards(lessons) {
+  var grid = document.getElementById('lessons-grid');
+  grid.innerHTML = '';
+  var monthNames = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  lessons.forEach(function(l) {
+    var d = new Date(l.date);
+    var dateStr = d.getDate() + ' ' + monthNames[d.getMonth()] + ' ' + d.getFullYear();
+    var card = document.createElement('a');
+    card.href = l.href;
+    card.className = 'lesson-card';
+    card.dataset.types = l.types;
+    card.dataset.date  = l.date;
+    card.dataset.num   = l.num;
+    card.innerHTML =
+      '<div class="lesson-number">' + String(l.num).padStart(2,'0') + '</div>' +
+      '<div class="lesson-topic">' + l.topic + '</div>' +
+      '<h3>' + l.title + '</h3>' +
+      '<p>' + l.description + '</p>' +
+      '<div class="lesson-meta">' +
+        '<span class="level">' + l.level + '</span>' +
+        '<span class="' + l.badgeClass + ' type">' + l.types.split(' ')[0] + '</span>' +
+      '</div>' +
+      '<div class="lesson-date">Adicionado em ' + dateStr + '</div>';
+
+    // ── Done toggle: lives entirely inside index.html — no cross-page storage needed ──
+    var doneBtn = document.createElement('button');
+    doneBtn.className = 'card-done-btn';
+    doneBtn.title = 'Marcar como concluída';
+    doneBtn.setAttribute('aria-label', 'Marcar lição como concluída');
+    doneBtn.innerHTML = '✓';
+    doneBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var fname = l.href.split('/').pop();
+      var v = JSON.parse(localStorage.getItem('fb_visited') || '[]');
+      var idx = v.indexOf(fname);
+      if (idx === -1) { v.push(fname); doneBtn.title = 'Marcar como não concluída'; }
+      else            { v.splice(idx, 1); doneBtn.title = 'Marcar como concluída'; }
+      localStorage.setItem('fb_visited', JSON.stringify(v));
+      renderProgress();
+    });
+    card.appendChild(doneBtn);
+
+    grid.appendChild(card);
+  });
+  applyFilter();
+  updateCount();
+  if (typeof renderProgress === 'function') renderProgress();
+}
+
+// LESSONS_DATA is pre-loaded from lessons-data.js <script> tag
+renderLessonCards(LESSONS_DATA);
+
 // ── FILTER ──
 const cards = () => document.querySelectorAll('.lesson-card');
 const countEl = document.getElementById('result-count');
@@ -839,15 +720,78 @@ document.getElementById('sort-select').addEventListener('change', function() {
 });
 
 // ── VIEW TOGGLE ──
+// Restore saved view on page load
+(function() {
+  var saved = Storage.getRaw('indexView') || 'grid';
+  var target = document.querySelector('.view-btn[data-view="' + saved + '"]');
+  if (target) {
+    document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
+    target.classList.add('active');
+    grid.classList.toggle('list-view', saved === 'list');
+  }
+})();
+
 document.querySelectorAll('.view-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     grid.classList.toggle('list-view', btn.dataset.view === 'list');
+    Storage.setRaw('indexView', btn.dataset.view);
   });
 });
 
 updateCount();
+
+// ── PROGRESS TRACKING ──
+
+function renderProgress() {
+  var raw = localStorage.getItem(PROGRESS_KEY);
+  var visited = [];
+  try { visited = raw ? JSON.parse(raw) : []; } catch(e) { visited = []; }
+  var count = visited.length;
+  var pct = Math.round((count / PROGRESS_TOTAL) * 100);
+
+  var section = document.getElementById('progress-section');
+  var label   = document.getElementById('progress-label');
+  var fill    = document.getElementById('progress-fill');
+  var pctEl   = document.getElementById('progress-pct');
+
+  if (!section) return;
+  section.style.display = 'flex';
+  label.innerHTML = count + ' / ' + PROGRESS_TOTAL + ' <span>lições</span> visitadas';
+  fill.style.width = pct + '%';
+  pctEl.textContent = pct + '%';
+
+  // Mark visited lesson cards — compare just the filename portion
+  document.querySelectorAll('.lesson-card').forEach(function(card) {
+    var href = card.getAttribute('href') || '';
+    // getAttribute returns the relative path as-is (e.g. "lesson-01-sintra.html")
+    var fname = decodeURIComponent(href.split('/').pop().split('?')[0]);
+    card.classList.toggle('visited', visited.indexOf(fname) !== -1);
+  });
+}
+
+// Reset button
+document.getElementById('progress-reset').addEventListener('click', function() {
+  if (confirm('Repor o progresso? Todas as lições serão marcadas como não visitadas.')) {
+    localStorage.removeItem(PROGRESS_KEY);
+    renderProgress();
+  }
+});
+
+// Re-render whenever this page becomes active again:
+// pageshow covers back-button / bfcache restoration
+window.addEventListener('pageshow', function() { renderProgress(); });
+// visibilitychange covers tab-switching
+document.addEventListener('visibilitychange', function() {
+  if (document.visibilityState === 'visible') renderProgress();
+});
+// storage fires when another tab writes to localStorage
+window.addEventListener('storage', function(e) {
+  if (e.key === PROGRESS_KEY || e.key === null) renderProgress();
+});
+
+renderProgress();
 
 /* ── Auto hover-translations ── */
 (function() {
@@ -945,7 +889,7 @@ updateCount();
   (function() {
     var tip = document.getElementById('pt-tooltip');
     if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
+    var enabled = Storage.getRaw('tooltipsEnabled') !== 'false';
     var hideTimer;
     document.addEventListener('mouseover', function(e) {
       if (!enabled) return;
@@ -978,6 +922,15 @@ updateCount();
       tip.style.top = top + 'px';
     }
   })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
+    });
+  });
+}
 </script>
 </body>
 </html>

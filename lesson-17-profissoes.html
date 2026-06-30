@@ -12,26 +12,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lição 17 — Profissões</title>
+  <title>Lição 17 — Profissões · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
   <style>
-    :root {
-      --primary: #c0392b;
-      --primary-light: #e74c3c;
-      --accent: #f39c12;
-      --bg: #fdfaf6;
-      --surface: #ffffff;
-      --text: #2c2c2c;
-      --text-muted: #7f8c8d;
-      --success: #27ae60;
-      --border: #e8e0d5;
-      --trans-bg: #eaf6f0;
-      --trans-border: #a8d8bb;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
-
-    /* HEADER */
+/* HEADER */
     .lesson-header { background: linear-gradient(135deg, #1a5276 0%, #0f3460 100%); color: white; padding: 48px 24px 36px; text-align: center; }
     .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
     .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
@@ -72,18 +58,18 @@
     .spotlight p { font-size: 0.95rem; color: #5d4200; }
 
     /* TRANSLATION TOGGLE */
-    .ex-list { list-style: none; padding: 0; }
-    .ex-item { margin-bottom: 8px; }
-    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
-    .ex-pt { flex: 1; }
+    
+    
+    
+    
     .pt-word { color: var(--primary); font-weight: 700; }
-    .ex-en { display: none; }
-    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
-    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
-    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
-    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
-    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
-    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+    
+    
+    
+    .trans-btn:hover, 
+    
+    
+    
 
     /* EXERCISE BLOCKS */
     .exercise-block { background: var(--bg); border-radius: 10px; padding: 24px; margin-top: 16px; border: 1.5px solid var(--border); }
@@ -110,9 +96,9 @@
 
     .check-btn { margin-top: 16px; background: #1a5276; color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
     .check-btn:hover { background: #154360; }
-    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
-    .result-msg.good { color: var(--success); }
-    .result-msg.bad  { color: var(--primary); }
+    
+    
+    
 
     /* VERB-NOUN SELECT EXERCISE */
     .colloc-list { list-style: none; padding: 0; counter-reset: cl; }
@@ -123,16 +109,23 @@
     .colloc-select.correct { border-color: var(--success); background: var(--trans-bg); }
     .colloc-select.wrong   { border-color: var(--primary); background: #fdecea; }
   
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
@@ -144,9 +137,45 @@
     <span class="badge badge-level">A1</span>
     <span class="badge badge-topic">Vocabulário</span>
   </div>
-  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> 
 </div>
-
+<div class="lesson-img-wrap">
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seis profissões em português: médico, professor, engenheiro, cozinheiro, polícia, arquiteto">
+  <title>Profissões em Português Europeu</title>
+  <rect width="900" height="380" fill="#fdf4ff"/>
+  <text x="450" y="36" font-family="Georgia,serif" font-size="20" fill="#581c87" text-anchor="middle" font-weight="bold">Profissões</text>
+  <rect x="40" y="54" width="240" height="120" rx="12" fill="white" stroke="#e879f9" stroke-width="2"/>
+  <text x="80" y="110" font-family="Arial,sans-serif" font-size="32">🩺</text>
+  <text x="135" y="96" font-family="Georgia,serif" font-size="16" fill="#581c87" font-weight="bold">médico/a</text>
+  <text x="135" y="116" font-family="Arial,sans-serif" font-size="12" fill="#9333ea">doctor</text>
+  <text x="135" y="136" font-family="Arial,sans-serif" font-size="11" fill="#a855f7">hospital</text>
+  <rect x="330" y="54" width="240" height="120" rx="12" fill="white" stroke="#818cf8" stroke-width="2"/>
+  <text x="370" y="110" font-family="Arial,sans-serif" font-size="32">📚</text>
+  <text x="425" y="96" font-family="Georgia,serif" font-size="16" fill="#3730a3" font-weight="bold">professor/a</text>
+  <text x="425" y="116" font-family="Arial,sans-serif" font-size="12" fill="#4f46e5">teacher</text>
+  <text x="425" y="136" font-family="Arial,sans-serif" font-size="11" fill="#6366f1">escola</text>
+  <rect x="620" y="54" width="240" height="120" rx="12" fill="white" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="660" y="110" font-family="Arial,sans-serif" font-size="32">⚙️</text>
+  <text x="715" y="96" font-family="Georgia,serif" font-size="16" fill="#065f46" font-weight="bold">engenheiro/a</text>
+  <text x="715" y="116" font-family="Arial,sans-serif" font-size="12" fill="#059669">engineer</text>
+  <text x="715" y="136" font-family="Arial,sans-serif" font-size="11" fill="#10b981">empresa</text>
+  <rect x="40" y="204" width="240" height="120" rx="12" fill="white" stroke="#fca5a5" stroke-width="2"/>
+  <text x="80" y="260" font-family="Arial,sans-serif" font-size="32">👨‍🍳</text>
+  <text x="135" y="246" font-family="Georgia,serif" font-size="16" fill="#9f1239" font-weight="bold">cozinheiro/a</text>
+  <text x="135" y="266" font-family="Arial,sans-serif" font-size="12" fill="#e11d48">cook / chef</text>
+  <text x="135" y="286" font-family="Arial,sans-serif" font-size="11" fill="#f43f5e">restaurante</text>
+  <rect x="330" y="204" width="240" height="120" rx="12" fill="white" stroke="#93c5fd" stroke-width="2"/>
+  <text x="370" y="260" font-family="Arial,sans-serif" font-size="32">👮</text>
+  <text x="425" y="246" font-family="Georgia,serif" font-size="16" fill="#1e3a8a" font-weight="bold">polícia</text>
+  <text x="425" y="266" font-family="Arial,sans-serif" font-size="12" fill="#1d4ed8">police officer</text>
+  <text x="425" y="286" font-family="Arial,sans-serif" font-size="11" fill="#3b82f6">esquadra</text>
+  <rect x="620" y="204" width="240" height="120" rx="12" fill="white" stroke="#fde68a" stroke-width="2"/>
+  <text x="660" y="260" font-family="Arial,sans-serif" font-size="32">📐</text>
+  <text x="715" y="246" font-family="Georgia,serif" font-size="16" fill="#78350f" font-weight="bold">arquiteto/a</text>
+  <text x="715" y="266" font-family="Arial,sans-serif" font-size="12" fill="#b45309">architect</text>
+  <text x="715" y="286" font-family="Arial,sans-serif" font-size="11" fill="#d97706">atelier</text>
+</svg>
+</div>
 <div class="container">
 
   <!-- SELF-DESCRIPTION -->
@@ -584,11 +613,7 @@ function checkColloc() {
   }
 }
 
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -605,11 +630,7 @@ function showAnswers(btn) {
   });
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -638,134 +659,32 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-16-imperativo.html" class="nav-prev">← Lição 16</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-18-identificacao-pessoal.html" class="nav-next">Lição 18 →</a>
+</nav>
+
+<footer>
+  <p>Fala Bem 🇵🇹 · Lição 17 — Profissões · <a href="index.html">← Voltar ao índice</a></p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

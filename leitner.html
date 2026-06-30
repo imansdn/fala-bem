@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caixas de Leitner · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #c0392b;
+  --primary-light: #e74c3c;
+  --accent: #f39c12;
+  --bg: #fdfaf6;
+  --surface: #fff;
+  --text: #2c2c2c;
+  --text-muted: #7f8c8d;
+  --border: #e8e0d5;
+  --blue: #3b82f6;
+  --blue-bg: #dbeafe;
+  --yellow: #d97706;
+  --yellow-bg: #fef3c7;
+  --green: #16a34a;
+  --green-bg: #dcfce7;
+  --shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Open Sans', sans-serif; font-size: 16px; line-height: 1.6; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+/* ── Header ── */
+.header { background: linear-gradient(135deg, #1a3a5c, #0d2137); color: #fff; padding: 1.8rem 2rem 1.5rem; }
+.header-inner { max-width: 900px; margin: 0 auto; }
+.top-links { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+.back-link { display: inline-flex; align-items: center; gap: 5px; color: #fff; text-decoration: none; opacity: .75; font-size: .88rem; transition: opacity .15s; }
+.back-link:hover { opacity: 1; }
+.header-title { display: flex; align-items: baseline; gap: 14px; }
+.header h1 { font-family: 'Nunito', sans-serif; font-size: 1.9rem; font-weight: 800; }
+.header-sub { opacity: .65; font-size: .9rem; }
+
+/* ── Stats bar ── */
+.stats-bar { background: #fff; border-bottom: 1px solid var(--border); padding: .8rem 0; }
+.stats-inner { max-width: 900px; margin: 0 auto; padding: 0 1.5rem; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.stat-box { display: flex; flex-direction: column; align-items: center; background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; padding: 8px 16px; min-width: 80px; cursor: default; }
+.stat-box.box-new { border-color: var(--blue); background: var(--blue-bg); }
+.stat-box.box-learning { border-color: var(--yellow); background: var(--yellow-bg); }
+.stat-box.box-known { border-color: var(--green); background: var(--green-bg); }
+.stat-box.box-due { border-color: var(--primary); background: #fee2e2; }
+.stat-num { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1.4rem; line-height: 1; }
+.stat-label { font-size: .7rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; margin-top: 2px; }
+.box-new .stat-num { color: var(--blue); }
+.box-learning .stat-num { color: var(--yellow); }
+.box-known .stat-num { color: var(--green); }
+.box-due .stat-num { color: var(--primary); }
+.stats-divider { width: 1px; height: 40px; background: var(--border); margin: 0 4px; }
+
+/* ── Tabs ── */
+.tabs { max-width: 900px; margin: 1.2rem auto 0; padding: 0 1.5rem; display: flex; gap: 6px; }
+.tab-btn { background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px; padding: 9px 22px; font-family: 'Nunito', sans-serif; font-weight: 700; font-size: .92rem; color: var(--text-muted); cursor: pointer; transition: all .18s; }
+.tab-btn:hover { border-color: var(--primary); color: var(--primary); }
+.tab-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.tab-badge { display: inline-flex; align-items: center; justify-content: center; background: rgba(255,255,255,.3); color: inherit; border-radius: 10px; font-size: .72rem; font-weight: 700; padding: 1px 7px; margin-left: 6px; }
+.tab-btn:not(.active) .tab-badge { background: var(--primary-light); color: #fff; }
+
+/* ── Main container ── */
+.main { max-width: 900px; margin: 0 auto; padding: 1.5rem 1.5rem 4rem; }
+.panel { display: none; }
+.panel.active { display: block; }
+
+/* ── STUDY PANEL ── */
+.study-empty { text-align: center; padding: 3rem 1rem; }
+.study-empty .big-emoji { font-size: 3rem; margin-bottom: 1rem; }
+.study-empty h2 { font-family: 'Nunito', sans-serif; font-size: 1.4rem; font-weight: 800; margin-bottom: .5rem; }
+.study-empty p { color: var(--text-muted); font-size: .95rem; }
+
+.study-progress { display: flex; align-items: center; gap: 12px; margin-bottom: 1.4rem; }
+.nav-btn { background: var(--surface); border: 1.5px solid var(--border); border-radius: 8px; width: 34px; height: 34px; font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--text-muted); flex-shrink: 0; transition: border-color .15s, color .15s; display: flex; align-items: center; justify-content: center; }
+.nav-btn:hover { border-color: var(--primary); color: var(--primary); }
+.nav-btn:disabled { opacity: .3; cursor: default; pointer-events: none; }
+.progress-track { flex: 1; background: var(--border); border-radius: 4px; height: 6px; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--green); border-radius: 4px; transition: width .3s; }
+.progress-text { font-size: .85rem; color: var(--text-muted); font-weight: 600; white-space: nowrap; }
+
+/* Flashcard */
+.flashcard-wrap { perspective: 1200px; margin: 0 auto; max-width: 560px; }
+.flashcard { width: 100%; min-height: 240px; position: relative; cursor: pointer; }
+.card-inner { width: 100%; min-height: 240px; position: relative; transition: transform .45s cubic-bezier(.4,0,.2,1); transform-style: preserve-3d; }
+.card-inner.flipped { transform: rotateY(180deg); }
+.card-face { position: absolute; width: 100%; min-height: 240px; backface-visibility: hidden; background: var(--surface); border: 2px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; }
+.card-back-face { transform: rotateY(180deg); border-color: #a7f3d0; background: #f0fdf4; }
+.card-label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--text-muted); margin-bottom: .8rem; }
+.card-word { font-family: 'Nunito', sans-serif; font-size: 2rem; font-weight: 800; color: var(--text); text-align: center; line-height: 1.2; }
+.card-back-face .card-word { color: var(--green); }
+.card-lesson-link { margin-top: .8rem; font-size: .78rem; color: var(--text-muted); text-decoration: none; }
+.card-lesson-link:hover { color: var(--primary); }
+.card-context { background: #f0fdf4; border-left: 3px solid var(--green); border-radius: 0 10px 10px 0; padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; }
+.card-context.generated { background: #f8f7ff; border-left-color: #818cf8; }
+.card-context-item { display: flex; flex-direction: column; gap: 2px; }
+.card-context-item + .card-context-item { border-top: 1px solid #d1fae5; padding-top: 6px; }
+.ctx-pt { font-size: .88rem; font-style: italic; color: var(--text); line-height: 1.5; }
+.ctx-en { font-size: .78rem; color: var(--text-muted); line-height: 1.4; }
+.ctx-badge { font-size: .65rem; font-weight: 700; color: #6366f1; background: #ede9fe; border-radius: 8px; padding: 1px 7px; margin-left: 6px; font-style: normal; vertical-align: middle; }
+.card-refs { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: .6rem; }
+.dict-link { display: inline-flex; align-items: center; gap: 4px; font-size: .75rem; color: var(--blue); text-decoration: none; background: var(--blue-bg); border: 1px solid #bfdbfe; border-radius: 12px; padding: 3px 10px; transition: background .15s; }
+.dict-link:hover { background: #bfdbfe; }
+.wc-refs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.wc-dict-link { font-size: .68rem; color: var(--blue); text-decoration: none; background: var(--blue-bg); border: 1px solid #bfdbfe; border-radius: 10px; padding: 2px 8px; transition: background .13s; }
+.wc-dict-link:hover { background: #bfdbfe; }
+.card-box-badge { position: absolute; top: 14px; right: 14px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 20px; font-size: .7rem; font-weight: 700; padding: 2px 10px; color: var(--text-muted); }
+.card-tap-hint { font-size: .78rem; color: var(--text-muted); margin-top: 1rem; }
+
+/* Answer buttons */
+.answer-btns { display: flex; gap: 12px; max-width: 560px; margin: 1.2rem auto 0; opacity: 0; pointer-events: none; transition: opacity .25s; }
+.answer-btns.visible { opacity: 1; pointer-events: auto; }
+.btn-know { flex: 1; background: var(--green); color: #fff; border: none; border-radius: 12px; padding: 14px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1rem; cursor: pointer; transition: transform .12s, filter .12s; }
+.btn-know:hover { filter: brightness(1.1); transform: translateY(-1px); }
+.btn-again { flex: 1; background: #fff; color: var(--primary); border: 2px solid var(--primary); border-radius: 12px; padding: 14px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1rem; cursor: pointer; transition: transform .12s, background .15s; }
+.btn-again:hover { background: #fee2e2; transform: translateY(-1px); }
+.btn-sub { font-size: .75rem; display: block; font-weight: 400; opacity: .75; margin-top: 3px; }
+
+/* Session complete */
+.session-done { text-align: center; padding: 2.5rem 1rem; }
+.session-done .big-emoji { font-size: 3rem; }
+.session-done h2 { font-family: 'Nunito', sans-serif; font-size: 1.5rem; font-weight: 800; margin: .8rem 0 .4rem; }
+.session-done p { color: var(--text-muted); }
+.session-done .session-stats { display: flex; justify-content: center; gap: 20px; margin: 1.4rem 0; }
+.session-done .ss-item { text-align: center; }
+.session-done .ss-num { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1.6rem; }
+.session-done .ss-lbl { font-size: .75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: .05em; }
+.btn-primary { background: var(--primary); color: #fff; border: none; border-radius: 10px; padding: 12px 28px; font-family: 'Nunito', sans-serif; font-weight: 700; font-size: .95rem; cursor: pointer; transition: filter .15s; }
+.btn-primary:hover { filter: brightness(1.1); }
+
+/* ── BROWSE PANEL ── */
+.browse-controls { display: flex; gap: 10px; margin-bottom: 1.2rem; flex-wrap: wrap; align-items: center; }
+.filter-btn { background: var(--surface); border: 1.5px solid var(--border); border-radius: 20px; padding: 6px 16px; font-family: 'Open Sans', sans-serif; font-size: .82rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all .15s; }
+.filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+.filter-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+.filter-btn.f-new.active { background: var(--blue); border-color: var(--blue); }
+.filter-btn.f-learning.active { background: var(--yellow); border-color: var(--yellow); }
+.filter-btn.f-known.active { background: var(--green); border-color: var(--green); }
+.search-box { border: 1.5px solid var(--border); border-radius: 8px; padding: 7px 14px; font-family: 'Open Sans', sans-serif; font-size: .88rem; flex: 1; min-width: 140px; outline: none; background: var(--surface); }
+.search-box:focus { border-color: var(--primary); }
+
+.word-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.word-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; position: relative; transition: box-shadow .15s; }
+.word-card:hover { box-shadow: var(--shadow); }
+.word-card.status-new { border-color: var(--blue); background: #f0f7ff; }
+.word-card.status-learning { border-color: var(--yellow); background: #fffbf0; }
+.word-card.status-known { border-color: var(--green); background: #f0fdf4; }
+.wc-pt { font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 1rem; color: var(--text); }
+.wc-en { font-size: .82rem; color: var(--text-muted); font-style: italic; }
+.wc-lesson { font-size: .72rem; color: var(--text-muted); margin-top: 4px; }
+.wc-lesson a { color: var(--text-muted); text-decoration: none; }
+.wc-lesson a:hover { color: var(--primary); }
+.wc-status { position: absolute; top: 10px; right: 10px; width: 10px; height: 10px; border-radius: 50%; }
+.status-new .wc-status { background: var(--blue); }
+.status-learning .wc-status { background: var(--yellow); }
+.status-known .wc-status { background: var(--green); }
+.wc-box { position: absolute; bottom: 10px; right: 10px; font-size: .68rem; font-weight: 700; color: var(--text-muted); }
+.wc-custom-badge { font-size: .65rem; font-weight: 700; background: #fef3c7; color: #92400e; border-radius: 10px; padding: 1px 7px; margin-left: 4px; vertical-align: middle; }
+.wc-remove-btn { position: absolute; top: 7px; right: 8px; background: none; border: none; color: #d1d5db; font-size: 1rem; line-height: 1; cursor: pointer; padding: 2px 4px; border-radius: 4px; transition: color .15s, background .15s; }
+.wc-remove-btn:hover { color: #dc2626; background: #fee2e2; }
+
+/* ── PROGRESS PANEL ── */
+.progress-section { margin-bottom: 2rem; }
+.progress-section h2 { font-family: 'Nunito', sans-serif; font-size: 1.15rem; font-weight: 800; margin-bottom: 1rem; }
+.box-list { display: flex; flex-direction: column; gap: 10px; }
+.box-row { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px 18px; }
+.box-row-icon { font-size: 1.4rem; width: 36px; text-align: center; }
+.box-row-info { flex: 1; }
+.box-row-title { font-family: 'Nunito', sans-serif; font-weight: 700; font-size: .95rem; }
+.box-row-desc { font-size: .78rem; color: var(--text-muted); margin-top: 1px; }
+.box-row-bar { flex: 2; }
+.bar-track { background: var(--bg); border-radius: 4px; height: 8px; overflow: hidden; border: 1px solid var(--border); }
+.bar-fill { height: 100%; border-radius: 4px; transition: width .5s; }
+.bar-count { font-size: .8rem; font-weight: 600; color: var(--text-muted); margin-top: 4px; }
+.box1-fill { background: var(--blue); }
+.box2-fill { background: #818cf8; }
+.box3-fill { background: var(--yellow); }
+.box4-fill { background: #f97316; }
+.box5-fill { background: var(--green); }
+
+.reset-section { margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1.5rem; }
+.reset-section h3 { font-family: 'Nunito', sans-serif; font-weight: 700; margin-bottom: .5rem; color: var(--text-muted); font-size: .9rem; text-transform: uppercase; letter-spacing: .05em; }
+.btn-danger { background: none; border: 1.5px solid #fca5a5; color: #dc2626; border-radius: 8px; padding: 8px 18px; font-family: 'Open Sans', sans-serif; font-size: .85rem; font-weight: 600; cursor: pointer; transition: all .18s; }
+.btn-danger:hover { background: #fee2e2; border-color: #dc2626; }
+
+/* Tooltip */
+#pt-tooltip { position: fixed; z-index: 9999; background: #1a3a5c; color: #fff; font-size: .8rem; padding: 5px 11px; border-radius: 7px; pointer-events: none; opacity: 0; transition: opacity .15s; max-width: 240px; line-height: 1.4; }
+[data-en] { cursor: help; }
+
+@media(max-width: 600px) {
+  .header h1 { font-size: 1.4rem; }
+  .word-grid { grid-template-columns: 1fr 1fr; }
+  .card-word { font-size: 1.5rem; }
+  .answer-btns { flex-direction: column; }
+  .tabs { flex-wrap: wrap; }
+}
+</style>
+<script src="storage.js"></script>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+<div id="pt-tooltip"></div>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="top-links">
+      <a href="index.html" class="back-link">← Voltar ao índice</a>
+      <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.55;font-size:.82rem">⚙️ Definições</a>
+    </div>
+    <div class="header-title">
+      <h1 data-en="Leitner Boxes — Spaced Repetition">📚 Caixas de Leitner</h1>
+    </div>
+    <p style="opacity:.65;font-size:.88rem;margin-top:.3rem">Repita o vocabulário no momento certo — <em>Spaced repetition system</em></p>
+  </div>
+</div>
+
+<!-- Stats bar -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-box box-due" data-en="Words due for review today">
+      <span class="stat-num" id="stat-due">0</span>
+      <span class="stat-label">Para rever</span>
+    </div>
+    <div class="stats-divider"></div>
+    <div class="stat-box box-new" data-en="New words — not yet started">
+      <span class="stat-num" id="stat-new">0</span>
+      <span class="stat-label">Novas</span>
+    </div>
+    <div class="stat-box box-learning" data-en="Words in learning — in active Leitner boxes">
+      <span class="stat-num" id="stat-learning">0</span>
+      <span class="stat-label">A aprender</span>
+    </div>
+    <div class="stat-box box-known" data-en="Known words — box 5">
+      <span class="stat-num" id="stat-known">0</span>
+      <span class="stat-label">Conhecidas</span>
+    </div>
+  </div>
+</div>
+
+<!-- Tab navigation -->
+<div class="tabs">
+  <button class="tab-btn active" onclick="showPanel('study')" id="tab-study">
+    📖 Estudar <span class="tab-badge" id="badge-due">0</span>
+  </button>
+  <button class="tab-btn" onclick="showPanel('browse')" id="tab-browse">
+    🔍 Palavras
+  </button>
+  <button class="tab-btn" onclick="showPanel('progress')" id="tab-progress">
+    📊 Progresso
+  </button>
+</div>
+
+<div class="main">
+
+  <!-- ── STUDY PANEL ── -->
+  <div class="panel active" id="panel-study">
+    <!-- empty state -->
+    <div class="study-empty" id="study-empty" style="display:none">
+      <div class="big-emoji">🎉</div>
+      <h2>Tudo em dia!</h2>
+      <p>Não há palavras para rever hoje. Volte amanhã para continuar.</p>
+      <p style="margin-top:.5rem;font-size:.85rem;color:var(--text-muted);font-style:italic">Nothing to review today — come back tomorrow!</p>
+      <button class="btn-primary" style="margin-top:1.5rem" onclick="startNewWords()">+ Iniciar palavras novas</button>
+    </div>
+
+    <!-- session complete -->
+    <div class="session-done" id="session-done" style="display:none">
+      <div class="big-emoji">✅</div>
+      <h2>Sessão concluída!</h2>
+      <p style="font-style:italic;color:var(--text-muted)">Session complete — great work!</p>
+      <div class="session-stats">
+        <div class="ss-item"><div class="ss-num" id="ss-correct" style="color:var(--green)">0</div><div class="ss-lbl">Corretas</div></div>
+        <div class="ss-item"><div class="ss-num" id="ss-again" style="color:var(--primary)">0</div><div class="ss-lbl">A rever</div></div>
+        <div class="ss-item"><div class="ss-num" id="ss-total">0</div><div class="ss-lbl">Total</div></div>
+      </div>
+      <button class="btn-primary" onclick="startSession()">🔄 Rever outra vez</button>
+    </div>
+
+    <!-- flashcard area -->
+    <div id="study-active" style="display:none">
+      <div class="study-progress">
+        <button class="nav-btn" id="btn-prev" onclick="prevCard()" title="Carta anterior">‹</button>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+        <span class="progress-text" id="progress-text">0 / 0</span>
+        <button class="nav-btn" id="btn-skip" onclick="skipCard()" title="Saltar esta carta">›</button>
+      </div>
+
+      <div class="flashcard-wrap">
+        <div class="flashcard" id="flashcard" onclick="flipCard()">
+          <div class="card-inner" id="card-inner">
+            <div class="card-face">
+              <div class="card-box-badge" id="card-box-badge">Caixa 1</div>
+              <div class="card-label">Português</div>
+              <div class="card-word" id="card-word-front">—</div>
+              <div class="card-tap-hint">👆 Clique para ver a tradução</div>
+            </div>
+            <div class="card-face card-back-face">
+              <div class="card-label">English</div>
+              <div class="card-word" id="card-word-back">—</div>
+              <a class="card-lesson-link" id="card-lesson-link" href="#">📖 Ver lição</a>
+              <div class="card-refs" id="card-refs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="card-context" style="display:none;max-width:560px;margin:.9rem auto 0"></div>
+
+      <div class="answer-btns" id="answer-btns">
+        <button class="btn-again" onclick="answerCard(false)" data-en="I don't know it yet — word goes back to Box 1 and repeats tomorrow">
+          ✗ Ainda não sei
+          <span class="btn-sub">volta à Caixa 1</span>
+        </button>
+        <button class="btn-know" onclick="answerCard(true)" data-en="I know it! — word moves up to the next box with a longer review interval">
+          ✓ Sei!
+          <span class="btn-sub">avança para a caixa seguinte</span>
+        </button>
+      </div>
+      <div style="text-align:center;margin-top:.9rem">
+        <button onclick="removeCurrentCard()" style="background:none;border:none;color:var(--text-muted);font-size:.82rem;cursor:pointer;padding:4px 10px;border-radius:6px;transition:color .15s,background .15s" onmouseover="this.style.color='#dc2626';this.style.background='#fee2e2'" onmouseout="this.style.color='';this.style.background=''">🗑 Remover esta palavra</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── BROWSE PANEL ── -->
+  <div class="panel" id="panel-browse">
+    <div class="browse-controls">
+      <button class="filter-btn active" onclick="setFilter('all', this)" data-en="Show all words">Todas</button>
+      <button class="filter-btn f-new" onclick="setFilter('new', this)" data-en="Show new words only">🔵 Novas</button>
+      <button class="filter-btn f-learning" onclick="setFilter('learning', this)" data-en="Show words being learned">🟡 A aprender</button>
+      <button class="filter-btn f-known" onclick="setFilter('known', this)" data-en="Show known words">🟢 Conhecidas</button>
+      <input class="search-box" type="text" id="search-input" placeholder="Pesquisar palavras…" oninput="renderBrowse()">
+    </div>
+    <div class="word-grid" id="word-grid"></div>
+  </div>
+
+  <!-- ── PROGRESS PANEL ── -->
+  <div class="panel" id="panel-progress">
+    <div class="progress-section">
+      <h2 data-en="Words in each Leitner box">Distribuição por caixas</h2>
+      <div class="box-list" id="box-list"></div>
+    </div>
+    <div class="reset-section">
+      <h3>Repor / Reset</h3>
+      <p style="font-size:.85rem;color:var(--text-muted);margin-bottom:.8rem">Repõe todo o progresso das caixas de Leitner. As lições não são afetadas.</p>
+      <button class="btn-danger" id="reset-leitner-btn" onclick="resetLeitner()">🗑 Repor progresso</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="vocab-data.js"></script>
+<script>
+// ── VOCABULARY DATA — pre-loaded from vocab-data.js <script> tag ──
+// VOCAB_DATA is already set as a global by vocab-data.js
+
+// merge custom words into VOCAB_DATA on startup
+(function() {
+  try {
+    var custom = Storage.get('leitner_custom_v1', []);
+    custom.forEach(function(w) {
+      if (w.pt && w.en && !VOCAB_DATA.some(function(v){ return v.pt === w.pt; })) {
+        VOCAB_DATA.push({ pt: w.pt, en: w.en, lesson: w.lesson || '', lessonTitle: '' });
+      }
+    });
+  } catch(e) {}
+})();
+
+// ── DICTIONARY REFERENCES ──
+// Add more dictionaries here later — each appears as a pill link on cards
+var DICTIONARIES = [
+  { name: 'Infopédia', flag: '🔍', base: 'https://www.infopedia.pt/dicionarios/lingua-portuguesa/', clean: true },
+  { name: 'Google',    flag: '🌐', base: 'https://translate.google.com/?sl=pt-PT&tl=en&text=', suffix: '&op=translate', clean: false },
+  // { name: 'Priberam', flag: '📖', base: 'https://dicionario.priberam.org/', clean: true },
+  // { name: 'Linguee',  flag: '🌍', base: 'https://www.linguee.com/portuguese-english/search?source=auto&query=', clean: false },
+];
+
+function wordForDict(ptText) {
+  // Take just the first alternative if slashed (e.g. "fresco / frio" → "fresco")
+  var w = ptText.split('/')[0].trim();
+  // Strip leading article so "o autocarro" → "autocarro"
+  w = w.replace(/^(o\/a|os\/as|o|a|os|as)\s+/i, '').trim();
+  return encodeURIComponent(w);
+}
+
+function dictLinksHTML(ptText, extraClass) {
+  extraClass = extraClass || '';
+  return DICTIONARIES.map(function(d) {
+    var word = d.clean ? wordForDict(ptText) : encodeURIComponent(ptText.split('/')[0].trim());
+    var url = d.base + word + (d.suffix || '');
+    return '<a href="' + url + '" target="_blank" rel="noopener" class="' + extraClass + '" data-en="Look up in ' + d.name + '" onclick="event.stopPropagation()">' + d.flag + ' ' + d.name + '</a>';
+  }).join('');
+}
+
+// ── LEITNER ENGINE ──
+var BOX_INTERVALS = [0, 1, 2, 4, 7, 99]; // days to next review per box (index = box number)
+var STORAGE_KEY = 'leitner_v1';
+var browseFilter = 'all';
+
+function today() {
+  return new Date().toISOString().slice(0, 10); // YYYY-MM-DD
+}
+function addDays(dateStr, n) {
+  var d = new Date(dateStr);
+  d.setDate(d.getDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+function wordKey(w) {
+  return w.pt + '|' + w.lesson;
+}
+
+function loadState() {
+  return Storage.get(STORAGE_KEY, {});
+}
+function saveState(s) {
+  Storage.set(STORAGE_KEY, s);;
+}
+function getWordState(key, state) {
+  return state[key] || { box: 0, nextReview: today(), status: 'new' };
+}
+function isRemovedWord(w, state) {
+  var ws = state[wordKey(w)];
+  return !!(ws && ws.removed);
+}
+function removeWord(w) {
+  if (!confirm('Remover "' + w.pt + '" do Leitner?')) return;
+  var key = wordKey(w);
+  var state = loadState();
+  state[key] = Object.assign(state[key] || {}, { removed: true });
+  saveState(state);
+  if (w.custom) {
+    try {
+      var custom = Storage.get('leitner_custom_v1', []);
+      custom = custom.filter(function(c) { return c.pt.toLowerCase() !== w.pt.toLowerCase(); });
+      Storage.set('leitner_custom_v1', custom);
+    } catch(e) {}
+  }
+  updateStats();
+  renderBrowse();
+  renderProgress();
+}
+
+function calcStatus(ws) {
+  if (ws.box === 0) return 'new';
+  if (ws.box >= 5) return 'known';
+  return 'learning';
+}
+
+function isDue(ws) {
+  if (ws.box === 0) return true; // new words are always "due"
+  return ws.nextReview <= today();
+}
+
+// ── STATS ──
+function computeStats() {
+  var state = loadState();
+  var counts = { new: 0, learning: 0, known: 0, due: 0 };
+  VOCAB_DATA.forEach(function(w) {
+    if (isRemovedWord(w, state)) return;
+    var ws = getWordState(wordKey(w), state);
+    var status = calcStatus(ws);
+    counts[status]++;
+    if (isDue(ws) && status !== 'known') counts.due++;
+  });
+  return counts;
+}
+function updateStats() {
+  var c = computeStats();
+  document.getElementById('stat-due').textContent = c.due;
+  document.getElementById('stat-new').textContent = c.new;
+  document.getElementById('stat-learning').textContent = c.learning;
+  document.getElementById('stat-known').textContent = c.known;
+  document.getElementById('badge-due').textContent = c.due;
+}
+
+// ── STUDY SESSION ──
+var session = { queue: [], idx: 0, correct: 0, again: 0, flipped: false };
+
+function getDueWords() {
+  var state = loadState();
+  return VOCAB_DATA.filter(function(w) {
+    if (isRemovedWord(w, state)) return false;
+    var ws = getWordState(wordKey(w), state);
+    return isDue(ws) && calcStatus(ws) !== 'known';
+  });
+}
+
+function startSession() {
+  var due = getDueWords();
+  if (due.length === 0) {
+    showEmpty();
+    return;
+  }
+  // Shuffle
+  due = due.slice().sort(function() { return Math.random() - .5; });
+  session.queue = due;
+  session.idx = 0;
+  session.correct = 0;
+  session.again = 0;
+  session.flipped = false;
+  document.getElementById('study-empty').style.display = 'none';
+  document.getElementById('session-done').style.display = 'none';
+  document.getElementById('study-active').style.display = 'block';
+  showCurrentCard();
+}
+
+function startNewWords() {
+  // Start 10 new words from box 0
+  var state = loadState();
+  var newWords = VOCAB_DATA.filter(function(w) {
+    return !isRemovedWord(w, state) && getWordState(wordKey(w), state).box === 0;
+  }).slice(0, 10);
+  if (newWords.length === 0) {
+    alert('Não há palavras novas! Todas as palavras já foram iniciadas.');
+    return;
+  }
+  session.queue = newWords.slice().sort(function() { return Math.random() - .5; });
+  session.idx = 0;
+  session.correct = 0;
+  session.again = 0;
+  session.flipped = false;
+  document.getElementById('study-empty').style.display = 'none';
+  document.getElementById('session-done').style.display = 'none';
+  document.getElementById('study-active').style.display = 'block';
+  showCurrentCard();
+}
+
+function showEmpty() {
+  document.getElementById('study-active').style.display = 'none';
+  document.getElementById('session-done').style.display = 'none';
+  document.getElementById('study-empty').style.display = 'block';
+}
+
+function showCurrentCard() {
+  if (session.idx >= session.queue.length) {
+    showSessionDone();
+    return;
+  }
+  var w = session.queue[session.idx];
+  var state = loadState();
+  var ws = getWordState(wordKey(w), state);
+  var total = session.queue.length;
+  var done = session.idx;
+
+  // Progress bar
+  document.getElementById('progress-fill').style.width = (done / total * 100) + '%';
+  document.getElementById('progress-text').textContent = done + ' / ' + total;
+  document.getElementById('btn-prev').disabled = session.idx <= 0;
+
+  // Card content
+  document.getElementById('card-word-front').textContent = w.pt;
+  document.getElementById('card-word-back').textContent = w.en;
+  document.getElementById('card-lesson-link').href = w.lesson;
+  document.getElementById('card-lesson-link').textContent = '📖 ' + w.lessonTitle;
+  document.getElementById('card-refs').innerHTML = dictLinksHTML(w.pt, 'dict-link');
+  var box = ws.box === 0 ? 1 : ws.box;
+  document.getElementById('card-box-badge').textContent = 'Caixa ' + box;
+
+  // Pre-build context block (shown on flip)
+  var ctxEl = document.getElementById('card-context');
+  ctxEl.style.display = 'none';
+  ctxEl.innerHTML = '';
+  if (w.sentences && w.sentences.length) {
+    var isGenerated = w.sentences[0].generated;
+    ctxEl.className = 'card-context' + (isGenerated ? ' generated' : '');
+    w.sentences.forEach(function(s, idx) {
+      var item = document.createElement('div');
+      item.className = 'card-context-item';
+      var badge = (isGenerated && idx === 0) ? '<span class="ctx-badge">✨ gerada</span>' : '';
+      item.innerHTML = '<div class="ctx-pt">«' + esc(s.pt) + '»' + badge + '</div>' + (s.en ? '<div class="ctx-en">' + esc(s.en) + '</div>' : '');
+      ctxEl.appendChild(item);
+    });
+  }
+
+  // Reset flip
+  session.flipped = false;
+  document.getElementById('card-inner').classList.remove('flipped');
+  document.getElementById('answer-btns').classList.remove('visible');
+}
+
+function flipCard() {
+  var inner = document.getElementById('card-inner');
+  var btns  = document.getElementById('answer-btns');
+  var ctx   = document.getElementById('card-context');
+  if (!session.flipped) {
+    session.flipped = true;
+    inner.classList.add('flipped');
+    setTimeout(function() {
+      btns.classList.add('visible');
+      if (ctx.innerHTML) ctx.style.display = 'block';
+    }, 250);
+  } else {
+    session.flipped = false;
+    inner.classList.remove('flipped');
+    btns.classList.remove('visible');
+    ctx.style.display = 'none';
+  }
+}
+
+function answerCard(correct) {
+  var w = session.queue[session.idx];
+  var key = wordKey(w);
+  var state = loadState();
+  var ws = getWordState(key, state);
+
+  if (correct) {
+    // Move up one box (max 5)
+    var newBox = Math.min((ws.box || 0) + 1, 5);
+    var interval = BOX_INTERVALS[newBox];
+    state[key] = { box: newBox, nextReview: addDays(today(), interval), status: calcStatus({box: newBox}) };
+    session.correct++;
+  } else {
+    // Back to box 1
+    state[key] = { box: 1, nextReview: addDays(today(), BOX_INTERVALS[1]), status: 'learning' };
+    session.again++;
+  }
+  saveState(state);
+
+  session.idx++;
+  showCurrentCard();
+  updateStats();
+}
+
+function showSessionDone() {
+  document.getElementById('study-active').style.display = 'none';
+  document.getElementById('session-done').style.display = 'block';
+  document.getElementById('ss-correct').textContent = session.correct;
+  document.getElementById('ss-again').textContent = session.again;
+  document.getElementById('ss-total').textContent = session.correct + session.again;
+}
+
+function prevCard() {
+  if (session.idx <= 0) return;
+  session.idx--;
+  showCurrentCard();
+}
+
+function skipCard() {
+  if (session.idx >= session.queue.length) return;
+  var w = session.queue.splice(session.idx, 1)[0];
+  session.queue.push(w);
+  showCurrentCard();
+}
+
+function removeCurrentCard() {
+  var w = session.queue[session.idx];
+  if (!confirm('Remover "' + w.pt + '" do Leitner?')) return;
+  var key = wordKey(w);
+  var state = loadState();
+  state[key] = Object.assign(state[key] || {}, { removed: true });
+  saveState(state);
+  if (w.custom) {
+    try {
+      var custom = Storage.get('leitner_custom_v1', []);
+      custom = custom.filter(function(c) { return c.pt.toLowerCase() !== w.pt.toLowerCase(); });
+      Storage.set('leitner_custom_v1', custom);
+    } catch(e) {}
+  }
+  session.queue.splice(session.idx, 1);
+  updateStats();
+  showCurrentCard();
+}
+
+// ── BROWSE PANEL ──
+function setFilter(f, btn) {
+  browseFilter = f;
+  document.querySelectorAll('.filter-btn').forEach(function(b) { b.classList.remove('active'); });
+  btn.classList.add('active');
+  renderBrowse();
+}
+
+function renderBrowse() {
+  var state = loadState();
+  var q = (document.getElementById('search-input').value || '').toLowerCase();
+  var grid = document.getElementById('word-grid');
+  grid.innerHTML = '';
+  var shown = 0;
+  VOCAB_DATA.forEach(function(w) {
+    if (isRemovedWord(w, state)) return;
+    var ws = getWordState(wordKey(w), state);
+    var status = calcStatus(ws);
+    if (browseFilter !== 'all' && status !== browseFilter) return;
+    if (q && w.pt.toLowerCase().indexOf(q) < 0 && w.en.toLowerCase().indexOf(q) < 0) return;
+    var box = ws.box === 0 ? '—' : ws.box;
+    var card = document.createElement('div');
+    card.className = 'word-card status-' + status;
+    card.innerHTML =
+      '<div class="wc-pt">' + esc(w.pt) + '</div>' +
+      '<div class="wc-en">' + esc(w.en) + '</div>' +
+      '<div class="wc-lesson"><a href="' + esc(w.lesson) + '">' + esc(w.lessonTitle || w.lesson) + '</a>' +
+        (w.custom ? ' <span class="wc-custom-badge" data-en="Word you added manually via right-click">✨ personalizada</span>' : '') +
+      '</div>' +
+      '<div class="wc-refs">' + dictLinksHTML(w.pt, 'wc-dict-link') + '</div>' +
+      '<div class="wc-box">Caixa ' + box + '</div>';
+    var removeBtn = document.createElement('button');
+    removeBtn.className = 'wc-remove-btn';
+    removeBtn.title = 'Remover do Leitner';
+    removeBtn.textContent = '×';
+    removeBtn.onclick = (function(ww) { return function(e) { e.stopPropagation(); removeWord(ww); }; })(w);
+    card.appendChild(removeBtn);
+    grid.appendChild(card);
+    shown++;
+  });
+  if (shown === 0) {
+    grid.innerHTML = '<p style="color:var(--text-muted);font-size:.9rem;grid-column:1/-1;padding:2rem 0;text-align:center">Nenhuma palavra encontrada.</p>';
+  }
+}
+
+function esc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+// ── PROGRESS PANEL ──
+function renderProgress() {
+  var state = loadState();
+  var boxes = [0, 0, 0, 0, 0, 0]; // index = box 0-5
+  VOCAB_DATA.forEach(function(w) {
+    if (isRemovedWord(w, state)) return;
+    var ws = getWordState(wordKey(w), state);
+    boxes[ws.box || 0]++;
+  });
+  var total = VOCAB_DATA.filter(function(w) { return !isRemovedWord(w, state); }).length;
+  var boxInfo = [
+    { icon: '🔵', label: 'Caixa 0 — Novas', desc: 'Palavras ainda não iniciadas', fillClass: 'box1-fill', color: 'var(--blue)' },
+    { icon: '📥', label: 'Caixa 1 — Diária', desc: 'Rever todos os dias', fillClass: 'box1-fill', color: 'var(--blue)' },
+    { icon: '📦', label: 'Caixa 2 — 2 dias', desc: 'Rever de 2 em 2 dias', fillClass: 'box2-fill', color: '#818cf8' },
+    { icon: '📦', label: 'Caixa 3 — 4 dias', desc: 'Rever de 4 em 4 dias', fillClass: 'box3-fill', color: 'var(--yellow)' },
+    { icon: '📦', label: 'Caixa 4 — 7 dias', desc: 'Rever semanalmente', fillClass: 'box4-fill', color: '#f97316' },
+    { icon: '✅', label: 'Caixa 5 — Conhecidas', desc: 'Palavras dominadas!', fillClass: 'box5-fill', color: 'var(--green)' },
+  ];
+  var list = document.getElementById('box-list');
+  list.innerHTML = '';
+  boxInfo.forEach(function(info, i) {
+    var count = boxes[i] || 0;
+    var pct = total > 0 ? (count / total * 100) : 0;
+    var row = document.createElement('div');
+    row.className = 'box-row';
+    row.innerHTML =
+      '<div class="box-row-icon">' + info.icon + '</div>' +
+      '<div class="box-row-info"><div class="box-row-title">' + info.label + '</div><div class="box-row-desc">' + info.desc + '</div></div>' +
+      '<div class="box-row-bar"><div class="bar-track"><div class="bar-fill ' + info.fillClass + '" style="width:' + pct.toFixed(1) + '%"></div></div><div class="bar-count">' + count + ' palavra' + (count !== 1 ? 's' : '') + '</div></div>';
+    list.appendChild(row);
+  });
+}
+
+function resetLeitner() {
+  if (!confirm('Tem a certeza? Todo o progresso do Leitner será apagado.')) return;
+  Storage.remove(STORAGE_KEY);
+  var btn = document.getElementById('reset-leitner-btn');
+  btn.textContent = '✓ Reposto';
+  setTimeout(function() { btn.innerHTML = '🗑 Repor progresso'; }, 2000);
+  updateStats();
+  renderBrowse();
+  renderProgress();
+}
+
+// ── PANEL SWITCHING ──
+function showPanel(name) {
+  document.querySelectorAll('.panel').forEach(function(p) { p.classList.remove('active'); });
+  document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+  document.getElementById('panel-' + name).classList.add('active');
+  document.getElementById('tab-' + name).classList.add('active');
+  if (name === 'browse') renderBrowse();
+  if (name === 'progress') renderProgress();
+}
+
+// ── TOOLTIP ──
+(function() {
+  var tip = document.getElementById('pt-tooltip');
+  var enabled = Storage.getRaw('tooltipsEnabled') !== 'false';
+  var hideTimer;
+  document.addEventListener('mouseover', function(e) {
+    if (!enabled) return;
+    var el = e.target.closest('[data-en]');
+    if (!el) return;
+    clearTimeout(hideTimer);
+    tip.textContent = el.getAttribute('data-en');
+    tip.style.opacity = '1';
+    positionTip(e);
+  });
+  document.addEventListener('mousemove', function(e) {
+    if (enabled && tip.style.opacity === '1') positionTip(e);
+  });
+  document.addEventListener('mouseout', function(e) {
+    var el = e.target.closest('[data-en]');
+    if (!el) return;
+    var to = e.relatedTarget;
+    if (to && el.contains(to)) return;
+    hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
+  });
+  function positionTip(e) {
+    var x = e.clientX, y = e.clientY;
+    var tw = tip.offsetWidth, th = tip.offsetHeight;
+    var vw = window.innerWidth;
+    var left = x + 14;
+    var top = y - th - 10;
+    if (left + tw > vw - 8) left = x - tw - 14;
+    if (top < 6) top = y + 20;
+    tip.style.left = left + 'px';
+    tip.style.top = top + 'px';
+  }
+})();
+
+// ── INIT ──
+updateStats();
+startSession();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
+    });
+  });
+}
+</script>
+</body>
+</html>

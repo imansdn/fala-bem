@@ -11,13 +11,12 @@
 <html lang="pt">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lição 21 — Festas e Tempos Livres</title>
+  <title>Lição 21 — Festas e Tempos Livres · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
   <style>
-    :root{--primary:#c0392b;--primary-light:#e74c3c;--accent:#f39c12;--bg:#fdfaf6;--surface:#fff;--text:#2c2c2c;--text-muted:#7f8c8d;--success:#27ae60;--border:#e8e0d5;--trans-bg:#eaf6f0;--trans-border:#a8d8bb;}
-    *{box-sizing:border-box;margin:0;padding:0;}
-    body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text);}
-    .lesson-header{background:linear-gradient(135deg,#f39c12,#d68910);color:white;padding:48px 24px 36px;text-align:center;}
+.lesson-header{background:linear-gradient(135deg,#f39c12,#d68910);color:white;padding:48px 24px 36px;text-align:center;}
     .lesson-number{font-size:.9rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.75;margin-bottom:8px;}
     .lesson-title{font-family:'Nunito',sans-serif;font-size:clamp(2rem,5vw,3rem);margin-bottom:12px;}
     .lesson-subtitle{font-size:1.1rem;opacity:.85;margin-bottom:20px;}
@@ -38,26 +37,26 @@
     .spotlight{background:#fff8e1;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:14px 0;}
     .spotlight h4{font-weight:700;color:#7d5800;margin-bottom:6px;}
     .spotlight p{font-size:.95rem;color:#5d4200;}
-    .ex-list{list-style:none;padding:0;}
-    .ex-item{margin-bottom:8px;}
-    .ex-row{display:flex;align-items:flex-start;gap:10px;background:var(--bg);border-radius:8px;padding:10px 14px;}
-    .ex-pt{flex:1;}
+    
+    
+    
+    
     .pt-word{color:var(--primary);font-weight:700;}
-    .ex-en{display:none;}
-    .ex-en.visible{display:block;font-size:.92rem;font-style:italic;color:#3a8c5c;background:var(--trans-bg);border-left:3px solid var(--trans-border);border-radius:0 6px 6px 0;padding:6px 12px;margin:0 0 4px;line-height:1.5;}
-    .trans-btn{flex-shrink:0;background:none;border:1.5px solid var(--border);border-radius:6px;padding:3px 9px;font-size:.78rem;font-weight:600;color:var(--text-muted);cursor:pointer;transition:all .18s;margin-top:2px;}
-    .trans-btn:hover,.trans-btn.active{border-color:var(--success);color:var(--success);background:var(--trans-bg);}
-    .trans-controls{display:flex;justify-content:flex-end;margin-bottom:12px;}
-    .btn-showall{background:none;border:1.5px solid var(--border);border-radius:6px;padding:5px 14px;font-family:'Open Sans',sans-serif;font-size:.82rem;color:var(--text-muted);cursor:pointer;}
-    .btn-showall:hover{border-color:var(--success);color:var(--success);}
+    
+    
+    
+    .trans-btn:hover,
+    
+    
+    
     .exercise-block{background:var(--bg);border-radius:10px;padding:22px;margin-top:14px;border:1.5px solid var(--border);}
-    .blank-input{border:none;border-bottom:2px solid var(--primary);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);min-width:100px;outline:none;padding:0 4px;}
-    .blank-input.correct{border-bottom-color:var(--success);color:var(--success);font-weight:700;}
-    .blank-input.wrong{border-bottom-color:var(--primary);color:var(--primary);}
+    
+    
+    
     .check-btn{margin-top:14px;background:var(--primary);color:white;border:none;border-radius:8px;padding:10px 22px;font-family:'Open Sans',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;}
-    .result-msg{margin-top:10px;font-weight:600;font-size:.95rem;}
-    .result-msg.good{color:var(--success);}
-    .result-msg.bad{color:var(--primary);}
+    
+    
+    
     .conj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:12px;}
     .conj-table{border-radius:10px;overflow:hidden;border:1.5px solid var(--border);}
     .conj-header{background:var(--primary);color:white;padding:9px 14px;font-weight:700;font-size:.9rem;}
@@ -72,16 +71,23 @@
     .season-name{font-weight:700;font-size:1rem;margin-bottom:6px;}
     .season-weather{font-size:.9rem;color:var(--text-muted);}
   
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 <div class="lesson-header">
@@ -89,7 +95,63 @@
   <h1 class="lesson-title">Festas e Tempos Livres</h1>
   <p class="lesson-subtitle">Leisure, Festivals, Weather & Seasons</p>
   <div class="badges"><span class="badge badge-level">A1/A2</span><span class="badge badge-topic">Vocabulário + Gramática</span></div>
-  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> 
+</div>
+<div class="lesson-img-wrap">
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calendário de junho com Santo António destacado e atividades de tempos livres">
+  <title>Festas e Tempos Livres em Portugal</title>
+  <defs>
+    <linearGradient id="g21bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4c1d95"/><stop offset="100%" style="stop-color:#5b21b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="380" fill="url(#g21bg)"/>
+  <rect x="50" y="40" width="380" height="310" rx="14" fill="#1e1b4b" stroke="#6d28d9" stroke-width="2"/>
+  <rect x="50" y="40" width="380" height="52" rx="14" fill="#0f172a"/>
+  <rect x="50" y="80" width="380" height="12" fill="#0f172a"/>
+  <text x="240" y="74" font-family="Georgia,serif" font-size="17" fill="#a78bfa" text-anchor="middle" font-weight="bold">Junho · Portugal</text>
+  <g font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#6d28d9">
+    <text x="90" y="108" text-anchor="middle">Dom</text><text x="144" y="108" text-anchor="middle">Seg</text>
+    <text x="198" y="108" text-anchor="middle">Ter</text><text x="252" y="108" text-anchor="middle">Qua</text>
+    <text x="306" y="108" text-anchor="middle">Qui</text><text x="360" y="108" text-anchor="middle">Sex</text>
+    <text x="414" y="108" text-anchor="middle">Sáb</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#a78bfa" text-anchor="middle">
+    <text x="252" y="142">1</text><text x="306" y="142">2</text><text x="360" y="142">3</text><text x="414" y="142">4</text>
+    <text x="90" y="180">5</text><text x="144" y="180">6</text><text x="198" y="180">7</text><text x="252" y="180">8</text>
+    <text x="306" y="180">9</text><text x="360" y="180">10</text><text x="414" y="180">11</text>
+    <text x="90" y="218">12</text>
+    <circle cx="144" cy="212" r="15" fill="#ef4444"/><text x="144" y="218" fill="white" font-weight="bold">13</text>
+    <text x="144" y="236" font-size="8" fill="#fca5a5">Sto António</text>
+    <text x="198" y="218">14</text><text x="252" y="218">15</text><text x="306" y="218">16</text><text x="360" y="218">17</text><text x="414" y="218">18</text>
+    <text x="90" y="256">19</text><text x="144" y="256">20</text><text x="198" y="256">21</text>
+    <text x="252" y="256">22</text><text x="306" y="256">23</text><text x="360" y="256">24</text><text x="414" y="256">25</text>
+    <text x="90" y="294">26</text><text x="144" y="294">27</text><text x="198" y="294">28</text>
+    <text x="252" y="294">29</text><text x="306" y="294">30</text>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <rect x="470" y="40" width="195" height="68" rx="10" fill="#7c3aed" opacity="0.65"/>
+    <text x="500" y="74" font-size="22">🎉</text><text x="538" y="70" font-size="13" fill="white" font-weight="bold">festa</text>
+    <text x="538" y="89" font-size="11" fill="#ddd6fe">party</text>
+    <rect x="690" y="40" width="185" height="68" rx="10" fill="#be185d" opacity="0.65"/>
+    <text x="718" y="74" font-size="22">⚽</text><text x="756" y="70" font-size="13" fill="white" font-weight="bold">futebol</text>
+    <text x="756" y="89" font-size="11" fill="#fbcfe8">football</text>
+    <rect x="470" y="130" width="195" height="68" rx="10" fill="#0369a1" opacity="0.7"/>
+    <text x="500" y="164" font-size="22">🎵</text><text x="538" y="160" font-size="13" fill="white" font-weight="bold">música</text>
+    <text x="538" y="179" font-size="11" fill="#bae6fd">music</text>
+    <rect x="690" y="130" width="185" height="68" rx="10" fill="#065f46" opacity="0.7"/>
+    <text x="718" y="164" font-size="22">🏖️</text><text x="756" y="160" font-size="13" fill="white" font-weight="bold">praia</text>
+    <text x="756" y="179" font-size="11" fill="#a7f3d0">beach</text>
+    <rect x="470" y="220" width="195" height="68" rx="10" fill="#92400e" opacity="0.7"/>
+    <text x="500" y="254" font-size="22">📖</text><text x="538" y="250" font-size="13" fill="white" font-weight="bold">leitura</text>
+    <text x="538" y="269" font-size="11" fill="#fde68a">reading</text>
+    <rect x="690" y="220" width="185" height="68" rx="10" fill="#374151" opacity="0.8"/>
+    <text x="718" y="254" font-size="22">🎭</text><text x="756" y="250" font-size="13" fill="white" font-weight="bold">teatro</text>
+    <text x="756" y="269" font-size="11" fill="#d1d5db">theatre</text>
+    <rect x="470" y="310" width="405" height="40" rx="8" fill="#4c1d95" opacity="0.6"/>
+    <text x="672" y="335" font-family="Georgia,serif" font-size="13" fill="#c4b5fd" text-anchor="middle">O que fazes nos tempos livres?</text>
+  </g>
+</svg>
 </div>
 <div class="container">
 
@@ -189,15 +251,7 @@
 
 </div>
 <script>
-function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
-function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
-function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
-
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -214,11 +268,7 @@ function showAnswers(btn) {
   });
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -247,134 +297,32 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-20-alimentacao.html" class="nav-prev">← Lição 20</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-22-compras-servicos.html" class="nav-next">Lição 22 →</a>
+</nav>
+
+<footer>
+  <p>Fala Bem 🇵🇹 · Lição 21 — Festas e Tempos Livres · <a href="index.html">← Voltar ao índice</a></p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

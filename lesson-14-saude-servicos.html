@@ -12,26 +12,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lição 14 — Saúde e Serviços</title>
+  <title>Lição 14 — Saúde e Serviços · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
   <style>
-    :root {
-      --primary: #c0392b;
-      --primary-light: #e74c3c;
-      --accent: #f39c12;
-      --bg: #fdfaf6;
-      --surface: #ffffff;
-      --text: #2c2c2c;
-      --text-muted: #7f8c8d;
-      --success: #27ae60;
-      --border: #e8e0d5;
-      --trans-bg: #eaf6f0;
-      --trans-border: #a8d8bb;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Open Sans', sans-serif; font-size: 18px; line-height: 1.75; background: var(--bg); color: var(--text); }
-
-    .lesson-header { background: linear-gradient(135deg, #1a6b3a 0%, #145c2f 100%); color: white; padding: 48px 24px 36px; text-align: center; }
+.lesson-header { background: linear-gradient(135deg, #1a6b3a 0%, #145c2f 100%); color: white; padding: 48px 24px 36px; text-align: center; }
     .lesson-number { font-size: 0.9rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.75; margin-bottom: 8px; }
     .lesson-title { font-family: 'Nunito', sans-serif; font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
     .lesson-subtitle { font-size: 1.1rem; opacity: 0.85; margin-bottom: 20px; }
@@ -75,18 +61,18 @@
     .spotlight ul { padding-left: 1.2em; }
 
     /* TRANSLATION TOGGLE */
-    .ex-list { list-style: none; padding: 0; }
-    .ex-item { margin-bottom: 8px; }
-    .ex-row { display: flex; align-items: flex-start; gap: 10px; background: var(--bg); border-radius: 8px; padding: 10px 14px; }
-    .ex-pt { flex: 1; }
+    
+    
+    
+    
     .pt-word { color: var(--primary); font-weight: 700; }
-    .ex-en { display: none; }
-    .ex-en.visible { display: block; font-size: 0.92rem; font-style: italic; color: #3a8c5c; background: var(--trans-bg); border-left: 3px solid var(--trans-border); border-radius: 0 6px 6px 0; padding: 6px 12px; margin: 0 0 4px 0; line-height: 1.5; }
-    .trans-btn { flex-shrink: 0; background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 3px 9px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all 0.18s; margin-top: 2px; }
-    .trans-btn:hover, .trans-btn.active { border-color: var(--success); color: var(--success); background: var(--trans-bg); }
-    .trans-controls { display: flex; justify-content: flex-end; margin-bottom: 12px; }
-    .btn-showall { background: none; border: 1.5px solid var(--border); border-radius: 6px; padding: 5px 14px; font-family: 'Open Sans', sans-serif; font-size: 0.82rem; color: var(--text-muted); cursor: pointer; }
-    .btn-showall:hover { border-color: var(--success); color: var(--success); }
+    
+    
+    
+    .trans-btn:hover, 
+    
+    
+    
 
     /* EXERCISES */
     .exercise-block { background: var(--bg); border-radius: 10px; padding: 22px; margin-top: 16px; border: 1.5px solid var(--border); }
@@ -114,9 +100,9 @@
 
     .check-btn { margin-top: 16px; background: var(--primary); color: white; border: none; border-radius: 8px; padding: 10px 24px; font-family: 'Open Sans', sans-serif; font-size: 1rem; font-weight: 700; cursor: pointer; transition: background 0.2s; }
     .check-btn:hover { background: var(--primary-light); }
-    .result-msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
-    .result-msg.good { color: var(--success); }
-    .result-msg.bad { color: var(--primary); }
+    
+    
+    
 
     /* DIALOGUE MATCH */
     .dialogue-pair { display: flex; gap: 12px; align-items: stretch; margin-bottom: 10px; }
@@ -127,16 +113,23 @@
     .dialogue-select select.wrong { border-color: var(--primary); background: #fdecea; }
     @media (max-width: 600px) { .dialogue-pair { flex-direction: column; } }
   
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 
@@ -148,9 +141,49 @@
     <span class="badge badge-level">A1</span>
     <span class="badge badge-topic">Vocabulário</span>
   </div>
-  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+  <a href="index.html" class="back-link">← Voltar ao índice</a> 
 </div>
-
+<div class="lesson-img-wrap">
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hospital com serviços de saúde e SNS">
+  <title>Saúde e Serviços — SNS Portugal</title>
+  <defs>
+    <linearGradient id="g14sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f2fe"/><stop offset="100%" style="stop-color:#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="380" fill="url(#g14sky)"/>
+  <rect x="0" y="318" width="900" height="62" fill="#86efac"/>
+  <ellipse cx="150" cy="82" rx="68" ry="30" fill="white" opacity="0.8"/>
+  <ellipse cx="200" cy="72" rx="52" ry="28" fill="white" opacity="0.8"/>
+  <ellipse cx="740" cy="62" rx="72" ry="28" fill="white" opacity="0.8"/>
+  <rect x="285" y="120" width="330" height="198" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="165" y="178" width="120" height="140" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="615" y="178" width="120" height="140" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="285" y="120" width="330" height="48" rx="4" fill="#0369a1"/>
+  <rect x="285" y="156" width="330" height="12" fill="#0369a1"/>
+  <rect x="432" y="128" width="36" height="14" rx="2" fill="white"/>
+  <rect x="440" y="120" width="20" height="30" rx="2" fill="white"/>
+  <rect x="300" y="175" width="270" height="26" rx="4" fill="#075985" opacity="0.7"/>
+  <text x="435" y="193" font-family="Arial,sans-serif" font-size="13" fill="white" text-anchor="middle" font-weight="bold">HOSPITAL · SNS</text>
+  <rect x="305" y="218" width="50" height="44" rx="3" fill="#bae6fd"/>
+  <rect x="373" y="218" width="50" height="44" rx="3" fill="#bae6fd"/>
+  <rect x="477" y="218" width="50" height="44" rx="3" fill="#bae6fd"/>
+  <rect x="545" y="218" width="50" height="44" rx="3" fill="#bae6fd"/>
+  <rect x="393" y="232" width="114" height="86" rx="4" fill="#7dd3fc" stroke="#38bdf8" stroke-width="1.5"/>
+  <line x1="450" y1="232" x2="450" y2="318" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="183" y="198" width="36" height="34" rx="3" fill="#bae6fd"/>
+  <rect x="183" y="248" width="36" height="34" rx="3" fill="#bae6fd"/>
+  <rect x="633" y="198" width="36" height="34" rx="3" fill="#bae6fd"/>
+  <rect x="633" y="248" width="36" height="34" rx="3" fill="#bae6fd"/>
+  <rect x="596" y="290" width="118" height="48" rx="6" fill="white" stroke="#ef4444" stroke-width="2"/>
+  <rect x="596" y="290" width="34" height="48" rx="6" fill="#dbeafe"/>
+  <circle cx="616" cy="340" r="10" fill="#374151"/><circle cx="698" cy="340" r="10" fill="#374151"/>
+  <rect x="636" y="304" width="56" height="9" rx="2" fill="#ef4444"/>
+  <rect x="657" y="297" width="14" height="23" rx="2" fill="#ef4444"/>
+  <rect x="300" y="68" width="300" height="36" rx="8" fill="#0369a1"/>
+  <text x="450" y="91" font-family="Arial,sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">Saúde e Serviços</text>
+</svg>
+</div>
 <div class="container">
 
   <!-- MEDICAL SPECIALISTS VOCABULARY -->
@@ -546,11 +579,7 @@ function checkDialogue() {
   else { res.textContent = `${correct}/${total} correcto. Tenta outra vez!`; res.className = correct >= total * 0.6 ? 'result-msg good' : 'result-msg bad'; }
 }
 
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -567,11 +596,7 @@ function showAnswers(btn) {
   });
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -600,134 +625,32 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-13-corpo-humano.html" class="nav-prev">← Lição 13</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-15-preterito-perfeito.html" class="nav-next">Lição 15 →</a>
+</nav>
+
+<footer>
+  <p>Fala Bem 🇵🇹 · Lição 14 — Saúde e Serviços · <a href="index.html">← Voltar ao índice</a></p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>

@@ -8,17 +8,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lição 28 – Notícias e Outros Textos</title>
+<title>Lição 28 – Notícias e Outros Textos · Fala Bem 🇵🇹</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
 <style>
-:root {
-  --primary:#c0392b; --primary-light:#e74c3c; --accent:#f39c12;
-  --bg:#fdfaf6; --surface:#fff; --text:#2c2c2c; --text-muted:#7f8c8d;
-  --success:#27ae60; --border:#e8e0d5; --trans-bg:#eaf6f0; --trans-border:#a8d8bb;
-  --h-color:#37474f;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Open Sans',sans-serif;font-size:18px;line-height:1.75;background:var(--bg);color:var(--text)}
 .header{background:linear-gradient(135deg,#546e7a,#37474f);color:#fff;padding:2.5rem 2rem;text-align:center}
 .header h1{font-family:'Nunito',sans-serif;font-size:2.2rem;margin-bottom:.3rem}
 .header .meta{opacity:.85;font-size:.95rem;display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap}
@@ -49,42 +43,38 @@ tr:nth-child(even) td{background:#f5f6f7}
 .passive-arrow .arrow{font-size:1.4rem;color:var(--h-color)}
 .passive-arrow .passive-side{flex:1;min-width:180px}
 .passive-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:.2rem}
-.ex-list{list-style:none;padding:0}
-.ex-item{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.9rem 1rem;margin-bottom:.7rem;display:flex;align-items:flex-start;gap:.7rem}
-.ex-pt{font-weight:600;flex:1}
-.ex-en{display:none;color:var(--text-muted);font-style:italic;margin-top:.3rem;font-size:.95rem}
-.ex-en.visible{display:block}
-.trans-btn{background:none;border:1px solid var(--h-color);border-radius:6px;color:var(--h-color);cursor:pointer;font-size:.82rem;font-weight:700;padding:.2rem .55rem;white-space:nowrap;transition:all .2s;flex-shrink:0;margin-top:.15rem}
-.trans-btn.active,.trans-btn:hover{background:var(--h-color);color:#fff}
-.btn-showall{background:var(--primary);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.55rem 1.2rem;margin-bottom:1rem;transition:background .2s}
-.btn-showall:hover{background:var(--primary-light)}
+
+.trans-btn.active,
+
 .fitb-block{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.5rem;margin-top:.8rem}
 .fitb-item{margin-bottom:.9rem;line-height:2}
-.blank-input{border:none;border-bottom:2px solid var(--h-color);background:transparent;font-family:'Open Sans',sans-serif;font-size:1rem;color:var(--text);width:80px;text-align:center;padding:.1rem .3rem;outline:none}
-.blank-input.wide{width:160px}
-.blank-input.correct{border-color:var(--success);background:#eaf7ef;color:var(--success)}
-.blank-input.wrong{border-color:var(--primary-light);background:#fef0ee;color:var(--primary-light)}
+
 .check-btn{background:var(--h-color);color:#fff;border:none;border-radius:8px;cursor:pointer;font-family:'Open Sans',sans-serif;font-size:.95rem;font-weight:700;padding:.5rem 1.2rem;margin-top:.8rem;transition:background .2s}
 .check-btn:hover{background:#263238}
-.result-msg{margin-top:.7rem;font-weight:700;font-size:1rem;padding:.5rem .9rem;border-radius:8px;display:inline-block}
-.result-msg.good{background:#eaf7ef;color:var(--success)}
-.result-msg.bad{background:#fef0ee;color:var(--primary-light)}
+
 .indef-table-wrapper{overflow-x:auto}
 
-  .btn-answer { background: none; border: 1.5px solid var(--success); color: var(--success); border-radius: 8px; padding: 9px 20px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 8px; }
-  .btn-answer:hover { background: var(--trans-bg); }
+  
+  
 
-  .btn-clear { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 9px 16px; font-family: 'Open Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.18s; margin-left: 4px; }
-  .btn-clear:hover { border-color: var(--text-muted); color: var(--text); }
+  
+  
 
   /* ── Hover translation tooltips (JS floating div, no ::after conflict) ── */
-  [data-en] { cursor: help; }
-  #pt-tooltip { position: fixed; background: rgba(30,30,30,0.93); color: #fff; padding: 6px 14px; border-radius: 8px; font-size: 0.76rem; font-family: 'Open Sans', sans-serif; font-weight: 400; max-width: 280px; text-align: center; pointer-events: none; z-index: 99999; box-shadow: 0 3px 12px rgba(0,0,0,0.3); line-height: 1.4; opacity: 0; transition: opacity 0.15s; white-space: normal; }
+  
+  
+
+    
+    @media (max-width: 640px) {  }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c0392b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
-<div class="header">
-  <a href="index.html" class="back-link">← Voltar ao índice</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a> <a href="settings.html" class="back-link" style="margin-left:auto;opacity:.65;font-size:.85rem">⚙️ Definições</a>
+<div class="lesson-header">
+  <a href="index.html" class="back-link">← Voltar ao índice</a> 
   <h1>Lição 28 — Notícias e Outros Textos</h1>
   <div class="meta">
     <span>📰 Módulo 11</span>
@@ -92,7 +82,56 @@ tr:nth-child(even) td{background:#f5f6f7}
     <span>📖 Gramática</span>
   </div>
 </div>
-
+<div class="lesson-img-wrap">
+<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Página de jornal português com manchetes e artigos de notícias">
+  <title>Notícias e Textos — Imprensa Portuguesa</title>
+  <rect width="900" height="380" fill="#f8fafc"/>
+  <rect x="28" y="14" width="844" height="352" rx="4" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="28" y="14" width="844" height="56" rx="4" fill="#1e3a5f"/>
+  <rect x="28" y="58" width="844" height="12" fill="#1e3a5f"/>
+  <text x="450" y="46" font-family="Georgia,serif" font-size="22" fill="white" text-anchor="middle" font-weight="bold" letter-spacing="4">DIÁRIO DE PORTUGAL</text>
+  <text x="450" y="62" font-family="Arial,sans-serif" font-size="9" fill="#93c5fd" text-anchor="middle" letter-spacing="2">NOTÍCIAS · CULTURA · ECONOMIA · DESPORTO</text>
+  <rect x="28" y="70" width="844" height="20" fill="#e2e8f0"/>
+  <text x="48" y="84" font-family="Arial,sans-serif" font-size="10" fill="#64748b">Segunda-feira, 23 de Outubro de 2024</text>
+  <text x="856" y="84" font-family="Arial,sans-serif" font-size="10" fill="#64748b" text-anchor="end">Nº 12.456 · 1,50 €</text>
+  <text x="48" y="115" font-family="Georgia,serif" font-size="19" fill="#1e293b" font-weight="bold">Portugal lidera crescimento económico</text>
+  <text x="48" y="138" font-family="Georgia,serif" font-size="19" fill="#1e293b" font-weight="bold">na Europa no terceiro trimestre</text>
+  <text x="48" y="160" font-family="Arial,sans-serif" font-size="11" fill="#64748b">O País registou crescimento de 2,8%, acima da média europeia, segundo dados do Banco de Portugal.</text>
+  <line x1="48" y1="176" x2="856" y2="176" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="56" y="198" font-family="Georgia,serif" font-size="12" fill="#1e293b" font-weight="bold">Turismo bate recordes</text>
+  <text x="56" y="215" font-family="Arial,sans-serif" font-size="10" fill="#475569">O turismo em Portugal</text>
+  <text x="56" y="230" font-family="Arial,sans-serif" font-size="10" fill="#475569">atingiu novo recorde em</text>
+  <text x="56" y="245" font-family="Arial,sans-serif" font-size="10" fill="#475569">agosto. Mais de 4 milhões</text>
+  <text x="56" y="260" font-family="Arial,sans-serif" font-size="10" fill="#475569">de visitantes estrangeiros.</text>
+  <text x="308" y="198" font-family="Georgia,serif" font-size="12" fill="#1e293b" font-weight="bold">Cultura: Lisboa distinguida</text>
+  <text x="308" y="215" font-family="Arial,sans-serif" font-size="10" fill="#475569">Capital Europeia da</text>
+  <text x="308" y="230" font-family="Arial,sans-serif" font-size="10" fill="#475569">Cultura 2027 — Lisboa</text>
+  <text x="308" y="245" font-family="Arial,sans-serif" font-size="10" fill="#475569">foi a cidade escolhida</text>
+  <text x="308" y="260" font-family="Arial,sans-serif" font-size="10" fill="#475569">pelas autoridades.</text>
+  <text x="560" y="198" font-family="Georgia,serif" font-size="12" fill="#1e293b" font-weight="bold">Desporto: Sporting vence</text>
+  <text x="560" y="215" font-family="Arial,sans-serif" font-size="10" fill="#475569">O Sporting CP ganhou</text>
+  <text x="560" y="230" font-family="Arial,sans-serif" font-size="10" fill="#475569">por 3-1 e lidera a</text>
+  <text x="560" y="245" font-family="Arial,sans-serif" font-size="10" fill="#475569">Primeira Liga com seis</text>
+  <text x="560" y="260" font-family="Arial,sans-serif" font-size="10" fill="#475569">pontos de vantagem.</text>
+  <rect x="758" y="188" width="112" height="96" rx="4" fill="#e2e8f0"/>
+  <text x="814" y="240" font-family="Arial,sans-serif" font-size="9" fill="#94a3b8" text-anchor="middle">fotografia</text>
+  <line x1="48" y1="276" x2="856" y2="276" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="56" y="290" width="105" height="42" rx="6" fill="#dbeafe"/>
+  <text x="109" y="308" font-family="Arial,sans-serif" font-size="10" fill="#1d4ed8" text-anchor="middle" font-weight="bold">manchete</text>
+  <text x="109" y="323" font-family="Arial,sans-serif" font-size="9" fill="#3b82f6" text-anchor="middle">headline</text>
+  <rect x="178" y="290" width="105" height="42" rx="6" fill="#dcfce7"/>
+  <text x="231" y="308" font-family="Arial,sans-serif" font-size="10" fill="#15803d" text-anchor="middle" font-weight="bold">artigo</text>
+  <text x="231" y="323" font-family="Arial,sans-serif" font-size="9" fill="#16a34a" text-anchor="middle">article</text>
+  <rect x="300" y="290" width="105" height="42" rx="6" fill="#fef3c7"/>
+  <text x="353" y="308" font-family="Arial,sans-serif" font-size="10" fill="#b45309" text-anchor="middle" font-weight="bold">imprensa</text>
+  <text x="353" y="323" font-family="Arial,sans-serif" font-size="9" fill="#d97706" text-anchor="middle">press / media</text>
+  <rect x="422" y="290" width="105" height="42" rx="6" fill="#fae8ff"/>
+  <text x="475" y="308" font-family="Arial,sans-serif" font-size="10" fill="#7e22ce" text-anchor="middle" font-weight="bold">notícia</text>
+  <text x="475" y="323" font-family="Arial,sans-serif" font-size="9" fill="#9333ea" text-anchor="middle">news item</text>
+  <rect x="28" y="332" width="844" height="34" rx="4" fill="#1e3a5f"/>
+  <text x="450" y="354" font-family="Arial,sans-serif" font-size="10" fill="#93c5fd" text-anchor="middle">www.diariodeportugal.pt · Assinatura anual: 95 €</text>
+</svg>
+</div>
 <div class="container">
 
   <!-- VOCAB: Types of texts -->
@@ -278,15 +317,7 @@ tr:nth-child(even) td{background:#f5f6f7}
 </div>
 
 <script>
-function toggleTrans(btn){const en=btn.closest('.ex-item').querySelector('.ex-en');const v=en.classList.contains('visible');en.classList.toggle('visible',!v);btn.classList.toggle('active',!v);btn.textContent=v?'EN':'PT';}
-function toggleAll(btn,sel){const lists=document.querySelectorAll(sel);const all=[...lists].every(l=>[...l.querySelectorAll('.ex-en')].every(e=>e.classList.contains('visible')));lists.forEach(l=>{l.querySelectorAll('.ex-en').forEach(e=>e.classList.toggle('visible',!all));l.querySelectorAll('.trans-btn').forEach(b=>{b.classList.toggle('active',!all);b.textContent=all?'EN':'PT';});});btn.textContent=all?'👁 Show all translations':'🙈 Hide all translations';}
-function checkFITB(id){const block=document.getElementById(id);const inputs=block.querySelectorAll('.blank-input');let ok=0;inputs.forEach(i=>{const a=i.dataset.answer.trim().toLowerCase();const v=i.value.trim().toLowerCase();i.classList.remove('correct','wrong');if(v===a){i.classList.add('correct');ok++;}else if(v){i.classList.add('wrong');}});const r=document.getElementById(id+'-result');r.style.display='inline-block';r.textContent=ok===inputs.length?`🎉 Perfeito! ${ok}/${inputs.length} correto!`:`${ok}/${inputs.length} correto. Tenta outra vez!`;r.className='result-msg '+(ok===inputs.length?'good':'bad');}
-
-function showAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = inp.dataset.answer;
     inp.style.borderColor = '#27ae60';
     inp.style.background = '#eaf6f0';
@@ -303,11 +334,7 @@ function showAnswers(btn) {
   });
 }
 
-function clearAnswers(btn) {
-  var scope = btn
-    ? (btn.closest('.exercise-block') || btn.closest('.fitb-block') || btn.closest('.fill-exercise') || btn.parentElement)
-    : document;
-  scope.querySelectorAll('input[data-answer]').forEach(function(inp) {
+(function(inp) {
     inp.value = '';
     inp.style.borderColor = '';
     inp.style.background = '';
@@ -336,134 +363,32 @@ function clearAnswers(btn) {
 }
 
 /* ── Auto hover-translations ── */
-(function() {
-  // 1. Vocab cards: attach EN text as data-en to the PT element
-  document.querySelectorAll('.vocab-card, .vocab-item').forEach(function(card) {
-    var ptEl = card.querySelector('.vocab-pt, .pt');
-    var enEl = card.querySelector('.vocab-en, .en');
-    if (ptEl && enEl) {
-      var t = enEl.textContent.trim();
-      if (t && !ptEl.getAttribute('data-en')) ptEl.setAttribute('data-en', t);
-    }
-  });
+</script>
 
-  // 2. Conjugation table cells: header rows have PT pronoun + EN gloss
-  document.querySelectorAll('.conj-table td, .vocab-table td').forEach(function(td) {
-    var sib = td.nextElementSibling;
-    if (sib && !td.getAttribute('data-en') && sib.textContent.trim().match(/^[a-zA-Z]/)) {
-      td.setAttribute('data-en', sib.textContent.trim());
-    }
-  });
 
-  // 3. Section titles and exercise headings — dictionary lookup
-  var dict = {
-    'Vocabul': 'Vocabulary',
-    'Gramática': 'Grammar',
-    'Frases de Exemplo': 'Example Sentences',
-    'Notas Culturais': 'Cultural Notes',
-    'Correspondência': 'Matching exercise',
-    'Diálogo': 'Dialogue',
-    'Destaque': 'Spotlight',
-    'Conjugação': 'Conjugation',
-    'Exercício': 'Exercise',
-    'Preenche': 'Fill in the blanks',
-    'Corrige': 'Correct the sentences',
-    'Liga': 'Match the pairs',
-    'Escolhe': 'Choose the correct option',
-    'Coloca': 'Place / sort the words',
-    'Completa': 'Complete the sentences',
-    'Associa': 'Match / associate',
-    'Reescreve': 'Rewrite the sentences',
-    'Seleciona': 'Select the correct answer',
-    'Género': 'Grammatical gender (M/F)',
-    'Masculino': 'Masculine',
-    'Feminino': 'Feminine',
-    'Singular': 'Singular',
-    'Plural': 'Plural',
-    'Infinitivo': 'Infinitive',
-    'Pretérito': 'Past tense',
-    'Imperativo': 'Imperative (commands)',
-    'Imperfeito': 'Imperfect past',
-    'Perfeito': 'Perfect past',
-    'Conjuntivo': 'Subjunctive',
-    'Pronome': 'Pronoun',
-    'Preposi': 'Preposition',
-    'Articulo': 'Article',
-    'Adjetivo': 'Adjective',
-    'Advérbio': 'Adverb',
-    'Conector': 'Connector / conjunction',
-  };
 
-  document.querySelectorAll(
-    '.section-title, .exercise-block h4, .exercise-block h3, ' +
-    '.match-col-title, .cat-label, .col-title, ' +
-    '.spotlight h4, .lesson-topic, .lesson-subtitle'
-  ).forEach(function(el) {
-    if (el.getAttribute('data-en')) return;
-    var text = el.textContent.trim();
-    Object.keys(dict).forEach(function(pt) {
-      if (!el.getAttribute('data-en') && text.includes(pt)) {
-        el.setAttribute('data-en', dict[pt]);
-      }
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+<!-- lesson-specific script (empty after refactor) -->
+
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-27-habitos-recentes.html" class="nav-prev">← Lição 27</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-29-cidadania.html" class="nav-next">Lição 29 →</a>
+</nav>
+
+<footer>
+  <p>Fala Bem 🇵🇹 · Lição 28 — Notícias e Textos · <a href="index.html">← Voltar ao índice</a></p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
     });
   });
-
-  // 4. Common button labels
-  var btnDict = {
-    'Verificar': 'Check your answers',
-    'Recomeçar': 'Start over / Reset',
-    'Ver respostas': 'Show answers',
-    'Limpar': 'Clear',
-    'Show all translations': 'Show all English translations',
-  };
-  document.querySelectorAll('button').forEach(function(btn) {
-    var t = btn.textContent.trim();
-    Object.keys(btnDict).forEach(function(pt) {
-      if (t === pt && !btn.getAttribute('data-en')) {
-        btn.setAttribute('data-en', btnDict[pt]);
-        btn.style.cursor = 'pointer'; // override cursor: help
-      }
-    });
-  });
-})();
-
-  // ── JS floating tooltip (setting controlled via settings.html → localStorage) ──
-  (function() {
-    var tip = document.getElementById('pt-tooltip');
-    if (!tip) { tip = document.createElement('div'); tip.id = 'pt-tooltip'; document.body.appendChild(tip); }
-    var enabled = localStorage.getItem('tooltipsEnabled') !== 'false';
-    var hideTimer;
-    document.addEventListener('mouseover', function(e) {
-      if (!enabled) return;
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      clearTimeout(hideTimer);
-      tip.textContent = el.getAttribute('data-en');
-      tip.style.opacity = '1';
-      positionTip(e);
-    });
-    document.addEventListener('mousemove', function(e) {
-      if (enabled && tip.style.opacity === '1') positionTip(e);
-    });
-    document.addEventListener('mouseout', function(e) {
-      var el = e.target.closest('[data-en]');
-      if (!el) return;
-      var to = e.relatedTarget;
-      if (to && el.contains(to)) return;
-      hideTimer = setTimeout(function() { tip.style.opacity = '0'; }, 80);
-    });
-    function positionTip(e) {
-      var x = e.clientX, y = e.clientY;
-      var tw = tip.offsetWidth, th = tip.offsetHeight;
-      var vw = window.innerWidth;
-      var left = x + 14;
-      var top = y - th - 10;
-      if (left + tw > vw - 8) left = x - tw - 14;
-      if (top < 6) top = y + 20;
-      tip.style.left = left + 'px';
-      tip.style.top = top + 'px';
-    }
-  })();
+}
 </script>
 </body>
 </html>
