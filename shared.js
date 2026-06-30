@@ -9,6 +9,28 @@
 
 'use strict';
 
+/* ── VOCAB-DATA LOADER ───────────────────────────────────────────
+   Loads vocab-data.js once (if not already present) so any part of
+   shared.js can look up Portuguese→English translations.           */
+var _vdCbs    = [];
+var _vdReady  = (typeof VOCAB_DATA !== 'undefined');
+function _onVocabReady(fn) {
+  if (_vdReady) { fn(); return; }
+  _vdCbs.push(fn);
+}
+(function() {
+  if (_vdReady) return;
+  var s    = document.createElement('script');
+  s.src    = 'vocab-data.js';
+  s.onload = function() {
+    _vdReady = true;
+    _vdCbs.forEach(function(f) { f(); });
+    _vdCbs = [];
+  };
+  s.onerror = function() { _vdReady = true; _vdCbs = []; }; /* fail silently */
+  document.head.appendChild(s);
+})();
+
 /* ── TRANSLATION TOGGLES ─────────────────────────────────────── */
 
 /** Toggle a single sentence's English translation.
@@ -248,6 +270,31 @@ function toggleCulturalBox(btn) {
       });
     });
 
+    /* 5. Enrich hover on exercise elements using global VOCAB_DATA */
+    _onVocabReady(function() {
+      if (typeof VOCAB_DATA === 'undefined') return;
+      var vd = {};
+      VOCAB_DATA.forEach(function(x) {
+        if (x.pt && x.en) vd[x.pt.toLowerCase().replace(/\s+/g,' ').trim()] = x.en;
+      });
+      /* target short text-bearing nodes that may contain vocabulary */
+      document.querySelectorAll(
+        '.wv-t, .wv-d, .match-item, .word-chip, .chip, ' +
+        '.vocab-table td, .conj-table td, ' +
+        'li, td, .ord-item > span'
+      ).forEach(function(el) {
+        if (el.getAttribute('data-en') || el.children.length > 2) return;
+        /* strip leading ordinal or letter labels (e.g. "1. ", "A — ") */
+        var t = el.textContent
+          .replace(/^\d+\.\s+/, '')
+          .replace(/^[A-Z]\s*[—–-]\s*/, '')
+          .trim().toLowerCase();
+        if (t.length < 2 || t.length > 80) return;
+        var en = vd[t];
+        if (en) el.setAttribute('data-en', en);
+      });
+    });
+
   });
 })();
 
@@ -470,6 +517,14 @@ function toggleCulturalBox(btn) {
       });
     }
     scan();
+
+    /* Also populate PV from VOCAB_DATA so any lesson gets translations */
+    _onVocabReady(function() {
+      if (typeof VOCAB_DATA === 'undefined') return;
+      VOCAB_DATA.forEach(function(x) {
+        if (x.pt && x.en) PV[nk(x.pt)] = x.en;
+      });
+    });
   });
 
   /* build popup */
