@@ -317,5 +317,71 @@
     "types": "Vocabulário Cultura",
     "badgeClass": "type-culture",
     "date": "2026-06-25"
+  },
+  {
+    "num": 30,
+    "href": "lesson-30-vf-familia-joao.html",
+    "title": "Verdadeiro ou Falso — A Família do João",
+    "topic": "Compreensão",
+    "description": "Leitura sobre horários de trabalho por turnos e família. Exercício Verdadeiro / Falso com 6 afirmações.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-06-30"
+  },
+  {
+    "num": 31,
+    "href": "lesson-31-presente-ar-familia.html",
+    "title": "Presente Indicativo — Verbos em -ar (Família)",
+    "topic": "Gramática",
+    "description": "Conjugação regular de verbos em -ar: trabalhar, gostar, adorar, ficar, perguntar, passar, falar. Contexto da família do João.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-06-30"
+  },
+  {
+    "num": 32,
+    "href": "lesson-32-vocabulario-trabalho.html",
+    "title": "Vocabulário do Trabalho",
+    "topic": "Vocabulário",
+    "description": "12 termos laborais: contratos (a termo certo/incerto), salário bruto/líquido, horas extraordinárias, entidade patronal, subsídio e mais.",
+    "level": "A2",
+    "types": "Vocabulário",
+    "badgeClass": "type-vocabulary",
+    "date": "2026-06-30"
+  },
+  {
+    "num": 33,
+    "href": "lesson-33-presente-ar-estagio.html",
+    "title": "Verbos em -ar — Contexto Profissional",
+    "topic": "Gramática",
+    "description": "Preencha frases sobre estágios e profissões com os verbos acabar, gostar, falar, trabalhar, informar, estudar e terminar.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-06-30"
+  },
+  {
+    "num": 34,
+    "href": "lesson-34-rotina-sara-santos.html",
+    "title": "Ordene a Rotina — Sara Santos",
+    "topic": "Compreensão",
+    "description": "Ordene as 8 ações da crítica gastronómica Sara Santos escritas no Pretérito Perfeito.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-06-30"
+  },
+  {
+    "num": 35,
+    "href": "lesson-35-email-preterito-perfeito.html",
+    "title": "Email — Pretérito Perfeito",
+    "topic": "Gramática",
+    "description": "Escolha a forma correta do Pretérito Perfeito (ter, demorar, ajudar, mandar) num email informal entre amigos.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-06-30"
   }
 ]
