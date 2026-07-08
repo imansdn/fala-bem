@@ -407,5 +407,27 @@ var LESSONS_DATA = [
     "types": "Compreensão",
     "badgeClass": "type-dialogue",
     "date": "2026-07-08"
+  },
+  {
+    "num": 38,
+    "href": "lesson-38-escritorio-presente-continuo.html",
+    "title": "O Escritório — Presente Contínuo",
+    "topic": "Gramática",
+    "description": "Pratique estar a + infinitivo descrevendo o que 13 pessoas estão a fazer num escritório.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-07-08"
+  },
+  {
+    "num": 39,
+    "href": "lesson-39-entrevista-jornalista.html",
+    "title": "Entrevista com o Jornalista",
+    "topic": "Compreensão",
+    "description": "Complete as perguntas de uma entrevista jornalística e responda por escrito sobre a sua própria vida.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-07-08"
   }
 ];

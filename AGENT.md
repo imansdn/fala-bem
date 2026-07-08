@@ -63,10 +63,12 @@ Lessons-Html/
 ├── lesson-35-email-preterito-perfeito.html ← Grammar: Pretérito Perfeito in email (A2)
 ├── lesson-36-carta-apresentacao.html     ← Writing: cover letter for job application (A2)
 ├── lesson-37-entrevista-emprego.html     ← Comprehension: HR interview question categories (A2)
-└── lesson-XX-[topic].html               ← Next lesson (number: 38)
+├── lesson-38-escritorio-presente-continuo.html ← Grammar: Presente Contínuo, estar a + infinitivo (A2)
+├── lesson-39-entrevista-jornalista.html  ← Comprehension: journalist interview FITB + writing (A2)
+└── lesson-XX-[topic].html               ← Next lesson (number: 40)
 ```
 
-**Total lessons: 37 · Next number: 38**
+**Total lessons: 39 · Next number: 40**
 
 ---
 
@@ -85,7 +87,7 @@ Lessons-Html/
 ```
 lesson-XX-[short-topic-slug].html
 ```
-- Next number: **38**
+- Next number: **40**
 - Lowercase, hyphens only, no spaces or special characters
 - Examples: `lesson-30-conjuntivo.html`, `lesson-30-ser-vs-estar.html`
 
@@ -249,6 +251,40 @@ Use this exact structure for every new lesson (30+):
 </body>
 </html>
 ```
+
+---
+
+## ⚡ Quick-Exercise Template (lessons 30+)
+
+For single-worksheet PDFs (one or two exercises, not a full multi-section lesson), use this **lighter template** instead of the canonical one above — it's faster to author and is what every lesson from 30 onward actually uses in practice:
+
+- Self-contained per-file `<style>` block (own `.lesson-header` gradient, own `.check-btn`/`.ti-inp` colors) — still links `shared.css`/`shared.js`/`storage.js` for tooltips, Leitner, translation toggles, `showAnswers`/`clearAnswers`.
+- **No SVG hero image.**
+- `<div class="container">` directly after the header — **not** wrapped in `<main>`.
+- Still include: badges (`Lição N`, level, topic), back-link, prev/next `.lesson-nav-bar`, footer, SW registration script.
+- **Not added to `explore.html`** (topic browser) or `leitner.html` vocab extraction — this is optional/skipped for quick-exercise lessons. Only `lessons-data.js` and `sw.js` need updating.
+
+### Header gradient colors used so far (pick a new, visually distinct one for the next lesson)
+
+| Lesson(s) | Color | Hex |
+|---|---|---|
+| 30 | blue | `#1a5276` |
+| 31 | green | `#1a7a45` |
+| 32 | purple | `#7d3c98` |
+| 33 | red | `#c0392b` |
+| 34 | orange | `#d35400` |
+| 35 | slate-blue | `#0f3460` |
+| 36 | teal | `#117864` |
+| 37 | amber/gold | `#b9770e` |
+| 38 | indigo/violet | `#5b2c6f` |
+| 39 | rust brown | `#873600` |
+
+### Badge class mapping (only 4 classes exist in index.html: `type-grammar`, `type-vocabulary`, `type-dialogue`, `type-culture`)
+
+Map non-matching topic labels to the closest class:
+- "Escrita" (writing) → `type-vocabulary`
+- "Compreensão" (comprehension/FITB/matching) → `type-dialogue`
+- When genuinely unsure, check how the most recent 2–3 quick-exercise lessons mapped a similar topic and follow precedent.
 
 ---
 
@@ -481,11 +517,28 @@ Paste output into `leitner.html` replacing `var VOCAB_DATA = [...]`.
 from pypdf import PdfReader
 text = '\n'.join(p.extract_text() or '' for p in PdfReader('file.pdf').pages)
 
-# Image PDF:
+# Image PDF (OCR — only useful for scanned TEXT, not cartoons/drawings):
 import pytesseract
 from pdf2image import convert_from_path
 text = '\n'.join(pytesseract.image_to_string(p, lang='eng') for p in convert_from_path('file.pdf', dpi=150))
 ```
+
+### Viewing picture-based worksheets (cartoons, numbered scenes, diagrams)
+
+OCR does not help when a worksheet's content is a hand-drawn scene (e.g. numbered figures to describe). To actually *see* the page, render it to PNG and use the `view` tool:
+
+```bash
+python3 -c "
+import fitz  # PyMuPDF — already installed in this environment
+doc = fitz.open('file.pdf')
+for i, page in enumerate(doc):
+    pix = page.get_pixmap(matrix=fitz.Matrix(3,3))  # 3x zoom ≈ high-res
+    pix.save(f'/tmp/pdfpage_{i+1}.png')
+"
+```
+- `qlmanage -t -s 2000 -o /tmp file.pdf` (macOS Quick Look) also works as a fallback for page 1 only, but PyMuPDF (`fitz`) handles *all* pages and is the preferred tool.
+- Use `sips -c H W --cropOffset Y X in.png --out crop.png` to zoom into sub-regions of a busy image before viewing, if needed (note: crop offset args are `Y X`, not `X Y`, based on observed sips behavior).
+- **Never embed the scanned worksheet image itself as a site asset** — this codebase has zero image-asset precedent (only 3 PWA icons exist, no lesson ever links an external image). Instead, re-author picture-matching exercises as short **descriptive Portuguese captions** per numbered item (e.g. "Está sentada a uma máquina de escrever, com as mãos sobre as teclas.") paired with a fill-in-the-blank or dropdown for the target word/phrase. This keeps the lesson self-contained, on-brand, and adds bonus reading practice. See lesson-38 for a worked example.
 
 Shell path: `/sessions/bold-festive-ride/mnt/Lessons-Html/`
 File tool path: `/Users/admin.iman.sadrian/Documents/portugues class/Lessons-Html/`
@@ -624,6 +677,7 @@ Direct DOM                 Same                   React Native components
 - **2026-06-30** — SVG hero illustrations added to all 29 lessons. Bug fix: missing `</div>` restored in lessons 05–29 (header div unclosed, all content was inside dark header). **Design system refactor**: `shared.css` + `shared.js` extracted; all 29 lessons updated to link shared files; inline duplicate CSS/JS stripped; header class standardised to `.lesson-header`; content standardised to `<main>`. AGENT.md rewritten to document new architecture. Lesson-07 oversized inline CSS trimmed (371→265 lines). **Prev/next navigation** (`← Lição N / Lição N+1 →`) added to all 29 lessons via `.lesson-nav-bar` (CSS in shared.css). **Progress tracking**: `shared.js` now marks each lesson as visited in `localStorage` (`fb_visited`); `index.html` shows a progress bar (X/29 with %) and green ✓ badges on visited lesson cards.
 - **2026-06-30 (quick exercises)** — Lessons 30–35 added from single-exercise CESAE Digital PDFs (V/F comprehension, Presente -ar verbs ×2, work vocabulary matching, routine ordering, email FITB). These use a lighter self-contained template (inline header gradient + styles per lesson, no SVG hero) rather than the full canonical template — faster to author for single-exercise worksheets. Registered in `lessons-data.js` and `sw.js` PRECACHE_URLS. Not added to `explore.html` (topic browser) — quick-exercise lessons are optional there.
 - **2026-07-08** — Lessons 36–37 added from "Carta de Apresentação / Entrevista de Emprego" CESAE PDF (Módulo 10 — Profissões), following the same lightweight lesson-30–35 template. Lesson 36: cover-letter phrases, model letter (Ema), guided writing exercise with word count, self-check checklist. Lesson 37: HR interview question-categorisation matching exercise (dados biográficos / formação académica / experiência profissional / qualidades pessoais / outros), interview vocabulary, role-play prompt. Registered in `lessons-data.js` and `sw.js` (CACHE_VERSION bumped to v12). Lesson 35's dangling nav-next fixed to point to lesson 36.
+- **2026-07-08** — Lessons 38–39 added from "Exercício_ExperiênciasProfissionais.pdf" (Módulo 8 — Estudos e Experiências Profissionais), same lightweight template. Lesson 38: presente contínuo (estar a + infinitivo) grammar spotlight + the classic "O que está a acontecer no escritório?" 13-figure exercise, re-authored as descriptive-caption fill-in-the-blank rows (no scanned image assets used) since the site has no image-asset precedent. Lesson 39: Ficha Modular 8 journalist-interview FITB (8 blanks: posso/como/que/fazer/anda/algumas/quanto/viver) plus a guided first-person written-response exercise. Registered in `lessons-data.js` and `sw.js` (CACHE_VERSION bumped to v13). Lesson 37's dangling nav-next fixed to point to lesson 38.
 
 ---
 
