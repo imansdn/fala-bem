@@ -55,10 +55,18 @@ Lessons-Html/
 ├── lesson-27-habitos-recentes.html       ← Grammar: Pretérito Perfeito Composto (A2)
 ├── lesson-28-noticias-textos.html        ← Vocab+Grammar: text types, passive voice (A2)
 ├── lesson-29-cidadania.html              ← Vocab+Culture: citizenship, civic life (A2)
-└── lesson-XX-[topic].html               ← Next lesson (number: 30)
+├── lesson-30-vf-familia-joao.html        ← Comprehension: V/F Sara Santos family text (A2)
+├── lesson-31-presente-ar-familia.html    ← Grammar: Presente -ar verbs, family context (A2)
+├── lesson-32-vocabulario-trabalho.html   ← Vocabulary: work/contracts terms (A2)
+├── lesson-33-presente-ar-estagio.html    ← Grammar: Presente -ar verbs, internship context (A2)
+├── lesson-34-rotina-sara-santos.html     ← Comprehension: order routine actions (A2)
+├── lesson-35-email-preterito-perfeito.html ← Grammar: Pretérito Perfeito in email (A2)
+├── lesson-36-carta-apresentacao.html     ← Writing: cover letter for job application (A2)
+├── lesson-37-entrevista-emprego.html     ← Comprehension: HR interview question categories (A2)
+└── lesson-XX-[topic].html               ← Next lesson (number: 38)
 ```
 
-**Total lessons: 29 · Next number: 30**
+**Total lessons: 37 · Next number: 38**
 
 ---
 
@@ -77,7 +85,7 @@ Lessons-Html/
 ```
 lesson-XX-[short-topic-slug].html
 ```
-- Next number: **30**
+- Next number: **38**
 - Lowercase, hyphens only, no spaces or special characters
 - Examples: `lesson-30-conjuntivo.html`, `lesson-30-ser-vs-estar.html`
 
@@ -614,6 +622,8 @@ Direct DOM                 Same                   React Native components
 - **2026-06-29** — settings.html. Font unification (Nunito + Open Sans, all 29 files). Ver respostas + Limpar on all exercises. Floating tooltip. Definition popup + Leitner. leitner.html (174 words). explore.html (21 topic cards).
 - **2026-06-30 (mobile prep)** — **PWA + mobile scalability refactor**: `vocab-data.json` (174 words extracted from leitner.html), `lessons.json` (29 lesson cards extracted from index.html), `storage.js` (localStorage abstraction — zero raw calls remain in app code), `manifest.json` + `sw.js` (full offline PWA, cache-first for all 42 assets, "Add to Home Screen" on iOS/Android), `icon-192.png` + `icon-512.png`, mobile touch ergonomics (44px targets via `@media (pointer: coarse)`, tooltip disabled on touch, definition popup now responds to `selectionchange` + `touchend`). AGENT.md updated with Capacitor conversion guide.
 - **2026-06-30** — SVG hero illustrations added to all 29 lessons. Bug fix: missing `</div>` restored in lessons 05–29 (header div unclosed, all content was inside dark header). **Design system refactor**: `shared.css` + `shared.js` extracted; all 29 lessons updated to link shared files; inline duplicate CSS/JS stripped; header class standardised to `.lesson-header`; content standardised to `<main>`. AGENT.md rewritten to document new architecture. Lesson-07 oversized inline CSS trimmed (371→265 lines). **Prev/next navigation** (`← Lição N / Lição N+1 →`) added to all 29 lessons via `.lesson-nav-bar` (CSS in shared.css). **Progress tracking**: `shared.js` now marks each lesson as visited in `localStorage` (`fb_visited`); `index.html` shows a progress bar (X/29 with %) and green ✓ badges on visited lesson cards.
+- **2026-06-30 (quick exercises)** — Lessons 30–35 added from single-exercise CESAE Digital PDFs (V/F comprehension, Presente -ar verbs ×2, work vocabulary matching, routine ordering, email FITB). These use a lighter self-contained template (inline header gradient + styles per lesson, no SVG hero) rather than the full canonical template — faster to author for single-exercise worksheets. Registered in `lessons-data.js` and `sw.js` PRECACHE_URLS. Not added to `explore.html` (topic browser) — quick-exercise lessons are optional there.
+- **2026-07-08** — Lessons 36–37 added from "Carta de Apresentação / Entrevista de Emprego" CESAE PDF (Módulo 10 — Profissões), following the same lightweight lesson-30–35 template. Lesson 36: cover-letter phrases, model letter (Ema), guided writing exercise with word count, self-check checklist. Lesson 37: HR interview question-categorisation matching exercise (dados biográficos / formação académica / experiência profissional / qualidades pessoais / outros), interview vocabulary, role-play prompt. Registered in `lessons-data.js` and `sw.js` (CACHE_VERSION bumped to v12). Lesson 35's dangling nav-next fixed to point to lesson 36.
 
 ---
 

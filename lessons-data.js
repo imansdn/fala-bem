@@ -385,5 +385,27 @@ var LESSONS_DATA = [
     "types": "Gramática",
     "badgeClass": "type-grammar",
     "date": "2026-06-30"
+  },
+  {
+    "num": 36,
+    "href": "lesson-36-carta-apresentacao.html",
+    "title": "Carta de Apresentação",
+    "topic": "Escrita",
+    "description": "Frases úteis, modelo de carta e exercício guiado para escrever uma carta de apresentação a uma nova empresa.",
+    "level": "A2",
+    "types": "Escrita",
+    "badgeClass": "type-vocabulary",
+    "date": "2026-07-08"
+  },
+  {
+    "num": 37,
+    "href": "lesson-37-entrevista-emprego.html",
+    "title": "Entrevista de Emprego — Secretário/a",
+    "topic": "Compreensão",
+    "description": "Categorize perguntas de entrevista (dados biográficos, formação, experiência, qualidades) e pratique um role-play de RH.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-07-08"
   }
 ];
