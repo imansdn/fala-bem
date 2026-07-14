@@ -50,12 +50,8 @@
     .scene-text { flex:1; }
     .scene-caption { font-size:0.92rem; color:var(--text-muted); font-style:italic; margin-bottom:6px; }
     .scene-answer { font-size:0.95rem; }
-    .ti-inp{font-family:'Open Sans',sans-serif;font-size:0.95rem;border:none;border-bottom:2px solid var(--border);background:transparent;width:160px;text-align:center;outline:none;padding:2px 4px;transition:border-color 0.2s;}
+    .ti-inp{width:160px;}
     .ti-inp:focus{border-bottom-color:#5b2c6f;}
-    .ti-inp.correct{border-bottom-color:var(--success);background:#eaf6f0;border-radius:4px;}
-    .ti-inp.wrong{border-bottom-color:var(--primary);background:#fdecea;border-radius:4px;}
-    .ti-row{display:flex;align-items:baseline;gap:6px;margin-bottom:12px;font-size:0.95rem;flex-wrap:wrap;}
-    .ti-bullet{color:var(--primary);flex-shrink:0;}
   </style>
 </head>
 <body>
@@ -195,6 +191,67 @@
       <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
       <div id="office-result" class="result-msg"></div>
     </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">Vocabulário Útil</h2>
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.office-list')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list office-list" style="list-style:none;padding:0;margin:0;">
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">escrever</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to write</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">digitar</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to type</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">falar ao telefone</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to talk on the phone</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">fazer cálculos</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to do calculations</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">servir café</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to serve coffee</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">beber café</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to drink coffee</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">receber cartas</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to receive letters</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">recolher a correspondência</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to collect the mail</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">tirar notas</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to take notes</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">andar</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to walk</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">receber instruções</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to receive instructions</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">dar instruções</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to give instructions</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">procurar ficheiros</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to look for files</div>
+      </li>
+    </ul>
   </div>
 
   <div class="section">

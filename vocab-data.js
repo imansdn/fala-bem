@@ -1539,6 +1539,11 @@ var VOCAB_DATA = [
         "pt": "O centro de saúde está aberto até às seis da tarde.",
         "en": "The health centre is open until six in the evening.",
         "generated": true
+      },
+      {
+        "pt": "O centro de saúde oferece consultas gratuitas.",
+        "en": "The health centre offers free consultations.",
+        "generated": true
       }
     ]
   },
@@ -1689,19 +1694,6 @@ var VOCAB_DATA = [
       {
         "pt": "O hospital da cidade tem muitos especialistas.",
         "en": "The city's hospital has many specialists.",
-        "generated": true
-      }
-    ]
-  },
-  {
-    "pt": "o centro de saúde",
-    "en": "health centre",
-    "lesson": "lesson-23-saude-sns.html",
-    "lessonTitle": "Lição 23 — Saúde e SNS",
-    "sentences": [
-      {
-        "pt": "O centro de saúde oferece consultas gratuitas.",
-        "en": "The health centre offers free consultations.",
         "generated": true
       }
     ]
@@ -1929,6 +1921,11 @@ var VOCAB_DATA = [
         "pt": "A carta de apresentação deve destacar as suas habilidades.",
         "en": "The cover letter should highlight your skills.",
         "generated": true
+      },
+      {
+        "pt": "A carta de apresentação deve destacar suas habilidades e experiências.",
+        "en": "The cover letter should highlight your skills and experiences.",
+        "generated": true
       }
     ]
   },
@@ -2115,19 +2112,6 @@ var VOCAB_DATA = [
     ]
   },
   {
-    "pt": "a carta de apresentação",
-    "en": "cover letter",
-    "lesson": "lesson-28-noticias-textos.html",
-    "lessonTitle": "Lição 28 — Notícias e Textos",
-    "sentences": [
-      {
-        "pt": "A carta de apresentação deve destacar suas habilidades e experiências.",
-        "en": "The cover letter should highlight your skills and experiences.",
-        "generated": true
-      }
-    ]
-  },
-  {
     "pt": "a nacionalidade",
     "en": "nationality",
     "lesson": "lesson-29-cidadania.html",
@@ -2201,6 +2185,526 @@ var VOCAB_DATA = [
       {
         "pt": "É necessário os imigrantes terem um número de contribuinte.",
         "en": "Immigrants need to have a tax number."
+      }
+    ]
+  },
+  {
+    "pt": "candidatar-se a",
+    "en": "to apply for",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Venho por este meio candidatar-me ao lugar de programadora.",
+        "en": "I am writing to apply for the developer position."
+      }
+    ]
+  },
+  {
+    "pt": "o currículo",
+    "en": "the CV / résumé",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Envio em anexo o meu currículo.",
+        "en": "I am attaching my CV."
+      }
+    ]
+  },
+  {
+    "pt": "em anexo",
+    "en": "attached",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Envio em anexo o meu currículo e fico ao dispor para uma entrevista.",
+        "en": "I am attaching my CV and I am available for an interview."
+      }
+    ]
+  },
+  {
+    "pt": "ficar ao dispor",
+    "en": "to remain available",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Fico ao dispor para uma entrevista.",
+        "en": "I am available for an interview."
+      }
+    ]
+  },
+  {
+    "pt": "uma empresa jovem e dinâmica",
+    "en": "a young, dynamic company",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Procuro agora um lugar numa empresa mais jovem e dinâmica.",
+        "en": "I am now looking for a role in a younger, more dynamic company."
+      }
+    ]
+  },
+  {
+    "pt": "habilitações literárias",
+    "en": "educational qualifications",
+    "lesson": "lesson-37-entrevista-emprego.html",
+    "lessonTitle": "Lição 37 — Entrevista de Emprego",
+    "sentences": [
+      {
+        "pt": "Quais são as suas habilitações literárias?",
+        "en": "What are your educational qualifications?"
+      }
+    ]
+  },
+  {
+    "pt": "disponibilidade imediata",
+    "en": "immediate availability",
+    "lesson": "lesson-37-entrevista-emprego.html",
+    "lessonTitle": "Lição 37 — Entrevista de Emprego",
+    "sentences": [
+      {
+        "pt": "Tenho disponibilidade imediata para começar.",
+        "en": "I have immediate availability to start."
+      },
+      {
+        "pt": "Procuram alguém com disponibilidade imediata.",
+        "en": "They are looking for someone with immediate availability."
+      }
+    ]
+  },
+  {
+    "pt": "trabalhar sob pressão",
+    "en": "to work under pressure",
+    "lesson": "lesson-37-entrevista-emprego.html",
+    "lessonTitle": "Lição 37 — Entrevista de Emprego",
+    "sentences": [
+      {
+        "pt": "Sei trabalhar bem sob pressão.",
+        "en": "I know how to work well under pressure."
+      }
+    ]
+  },
+  {
+    "pt": "espírito de equipa",
+    "en": "team spirit",
+    "lesson": "lesson-37-entrevista-emprego.html",
+    "lessonTitle": "Lição 37 — Entrevista de Emprego",
+    "sentences": [
+      {
+        "pt": "Tenho muito espírito de equipa.",
+        "en": "I have a lot of team spirit."
+      }
+    ]
+  },
+  {
+    "pt": "pontos fortes e pontos fracos",
+    "en": "strengths and weaknesses",
+    "lesson": "lesson-37-entrevista-emprego.html",
+    "lessonTitle": "Lição 37 — Entrevista de Emprego",
+    "sentences": [
+      {
+        "pt": "Quais são os seus pontos fortes e pontos fracos?",
+        "en": "What are your strengths and weaknesses?"
+      }
+    ]
+  },
+  {
+    "pt": "expectativas salariais",
+    "en": "salary expectations",
+    "lesson": "lesson-37-entrevista-emprego.html",
+    "lessonTitle": "Lição 37 — Entrevista de Emprego",
+    "sentences": [
+      {
+        "pt": "Quais são as suas expectativas salariais?",
+        "en": "What are your salary expectations?"
+      }
+    ]
+  },
+  {
+    "pt": "digitar",
+    "en": "to type",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ela está a digitar uma carta.",
+        "en": "She is typing a letter."
+      }
+    ]
+  },
+  {
+    "pt": "falar ao telefone",
+    "en": "to talk on the phone",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ele está a falar ao telefone.",
+        "en": "He is talking on the phone."
+      }
+    ]
+  },
+  {
+    "pt": "fazer cálculos",
+    "en": "to do calculations",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ela está a fazer cálculos.",
+        "en": "She is doing calculations."
+      }
+    ]
+  },
+  {
+    "pt": "servir café",
+    "en": "to serve coffee",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ela está a servir café aos colegas.",
+        "en": "She is serving coffee to her colleagues."
+      }
+    ]
+  },
+  {
+    "pt": "receber cartas",
+    "en": "to receive letters",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ele está a receber cartas.",
+        "en": "He is receiving letters."
+      }
+    ]
+  },
+  {
+    "pt": "recolher a correspondência",
+    "en": "to collect the mail",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ela está a recolher a correspondência.",
+        "en": "She is collecting the mail."
+      }
+    ]
+  },
+  {
+    "pt": "tirar notas",
+    "en": "to take notes",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ela está a tirar notas.",
+        "en": "She is taking notes."
+      }
+    ]
+  },
+  {
+    "pt": "receber instruções",
+    "en": "to receive instructions",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ele está a receber instruções.",
+        "en": "He is receiving instructions."
+      }
+    ]
+  },
+  {
+    "pt": "dar instruções",
+    "en": "to give instructions",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ele está a dar instruções.",
+        "en": "He is giving instructions."
+      }
+    ]
+  },
+  {
+    "pt": "procurar ficheiros",
+    "en": "to look for files",
+    "lesson": "lesson-38-escritorio-presente-continuo.html",
+    "lessonTitle": "Lição 38 — O Escritório",
+    "sentences": [
+      {
+        "pt": "Ele está a procurar ficheiros.",
+        "en": "He is looking for files."
+      }
+    ]
+  },
+  {
+    "pt": "posso fazer-lhe algumas perguntas?",
+    "en": "may I ask you a few questions?",
+    "lesson": "lesson-39-entrevista-jornalista.html",
+    "lessonTitle": "Lição 39 — Entrevista com o Jornalista",
+    "sentences": [
+      {
+        "pt": "Bom dia, posso fazer-lhe algumas perguntas?",
+        "en": "Good morning, may I ask you a few questions?"
+      }
+    ]
+  },
+  {
+    "pt": "há quanto tempo",
+    "en": "how long (since when)",
+    "lesson": "lesson-39-entrevista-jornalista.html",
+    "lessonTitle": "Lição 39 — Entrevista com o Jornalista",
+    "sentences": [
+      {
+        "pt": "Há quanto tempo vive em Lisboa?",
+        "en": "How long have you lived in Lisbon?"
+      }
+    ]
+  },
+  {
+    "pt": "andar de transportes públicos",
+    "en": "to travel by public transport",
+    "lesson": "lesson-39-entrevista-jornalista.html",
+    "lessonTitle": "Lição 39 — Entrevista com o Jornalista",
+    "sentences": [
+      {
+        "pt": "Anda de transportes públicos?",
+        "en": "Do you use public transport?"
+      }
+    ]
+  },
+  {
+    "pt": "gostar de viver em",
+    "en": "to like living in",
+    "lesson": "lesson-39-entrevista-jornalista.html",
+    "lessonTitle": "Lição 39 — Entrevista com o Jornalista",
+    "sentences": [
+      {
+        "pt": "Gosta de viver em Lisboa?",
+        "en": "Do you like living in Lisbon?"
+      }
+    ]
+  },
+  {
+    "pt": "estar a recrutar",
+    "en": "to be recruiting",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "A Embaixada da Alemanha está a recrutar um/a funcionário/a.",
+        "en": "The German Embassy is recruiting an employee."
+      }
+    ]
+  },
+  {
+    "pt": "o requisito",
+    "en": "the requirement",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "Este anúncio de emprego tem vários requisitos.",
+        "en": "This job ad has several requirements."
+      }
+    ]
+  },
+  {
+    "pt": "fluente em",
+    "en": "fluent in",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "É necessário ser fluente em inglês, alemão e português.",
+        "en": "It is necessary to be fluent in English, German and Portuguese."
+      }
+    ]
+  },
+  {
+    "pt": "o domínio de uma ferramenta",
+    "en": "proficiency in a tool",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "É preciso ter domínio das ferramentas Word e Excel.",
+        "en": "You need proficiency in Word and Excel tools."
+      }
+    ]
+  },
+  {
+    "pt": "o atendimento telefónico",
+    "en": "phone/customer service",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "Uma das tarefas é o atendimento telefónico.",
+        "en": "One of the tasks is answering phone calls."
+      }
+    ]
+  },
+  {
+    "pt": "a tarefa administrativa",
+    "en": "administrative task",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "O/a funcionário/a faz tarefas administrativas.",
+        "en": "The employee does administrative tasks."
+      }
+    ]
+  },
+  {
+    "pt": "o posto de trabalho",
+    "en": "the job position",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "A empresa tem um posto de trabalho livre.",
+        "en": "The company has an open job position."
+      }
+    ]
+  },
+  {
+    "pt": "o/a advogado/a",
+    "en": "lawyer",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "O advogado defende os seus clientes em tribunal.",
+        "en": "The lawyer defends their clients in court."
+      }
+    ]
+  },
+  {
+    "pt": "a dona de casa",
+    "en": "housewife / homemaker",
+    "lesson": "lesson-40-profissoes-candidatura.html",
+    "lessonTitle": "Lição 40 — Profissões — Recrutamento e Candidatura",
+    "sentences": [
+      {
+        "pt": "A dona de casa cuida da casa e da família.",
+        "en": "The housewife takes care of the home and family."
+      }
+    ]
+  },
+  {
+    "pt": "sublinhar",
+    "en": "to underline",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "Sublinhe os adjetivos que encontrar na frase.",
+        "en": "Underline the adjectives you find in the sentence."
+      }
+    ]
+  },
+  {
+    "pt": "o adjetivo",
+    "en": "the adjective",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "O adjetivo descreve as qualidades de um substantivo.",
+        "en": "The adjective describes the qualities of a noun."
+      }
+    ]
+  },
+  {
+    "pt": "o grau superlativo absoluto sintético",
+    "en": "the synthetic absolute superlative degree",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "\"Ótimo\" é o grau superlativo absoluto sintético de \"bom\".",
+        "en": "\"Ótimo\" is the synthetic absolute superlative degree of \"bom\" (good)."
+      }
+    ]
+  },
+  {
+    "pt": "péssimo",
+    "en": "terrible / very bad (superlative of mau)",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "O tempo, hoje, está péssimo.",
+        "en": "The weather is terrible today."
+      }
+    ]
+  },
+  {
+    "pt": "facílimo",
+    "en": "extremely easy (superlative of fácil)",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "O teste de português era facílimo.",
+        "en": "The Portuguese test was extremely easy."
+      }
+    ]
+  },
+  {
+    "pt": "paupérrimo",
+    "en": "extremely poor (superlative of pobre)",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "Aquele menino é paupérrimo.",
+        "en": "That boy is extremely poor."
+      }
+    ]
+  },
+  {
+    "pt": "o pretérito imperfeito",
+    "en": "the imperfect past tense",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "Dantes eu dizia aos meus amigos para onde ia nas férias.",
+        "en": "I used to tell my friends where I was going on holiday."
+      }
+    ]
+  },
+  {
+    "pt": "antigamente",
+    "en": "in the past / long ago",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "Antigamente os meus filhos viviam com os avós.",
+        "en": "In the past, my children used to live with their grandparents."
+      }
+    ]
+  },
+  {
+    "pt": "candidatar-se a um emprego",
+    "en": "to apply for a job",
+    "lesson": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "lessonTitle": "Lição 41 — Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "sentences": [
+      {
+        "pt": "Vou candidatar-me a este anúncio de emprego.",
+        "en": "I am going to apply for this job ad."
       }
     ]
   }

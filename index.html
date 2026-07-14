@@ -526,7 +526,7 @@
   </div>
   <div class="stats-bar">
     <div class="stats-inner">
-      <div class="stat"><strong>29</strong><span data-en="Lessons">Lições</span></div>
+      <div class="stat"><strong id="stat-lesson-count">…</strong><span data-en="Lessons">Lições</span></div>
       <div class="stat"><strong>B1</strong><span data-en="Current level">Nível atual</span></div>
       <div class="stat"><strong>PT</strong><span data-en="European Portuguese">Europeu</span></div>
     </div>
@@ -539,7 +539,7 @@
 
   <!-- PROGRESS BAR -->
   <div class="progress-section" id="progress-section">
-    <div class="progress-label" id="progress-label">0 / 29 <span>lições</span> visitadas</div>
+    <div class="progress-label" id="progress-label">0 / … <span>lições</span> visitadas</div>
     <div class="progress-bar-wrap">
       <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-fill"></div></div>
       <div class="progress-pct" id="progress-pct">0%</div>
@@ -613,7 +613,9 @@
 })();
 
 // ── Constants — must be declared before any call to renderProgress ──
-var PROGRESS_TOTAL = 35;
+// PROGRESS_TOTAL is set dynamically below, right after LESSONS_DATA loads
+// (never hardcode the lesson count — it must always match lessons-data.js).
+var PROGRESS_TOTAL = (typeof LESSONS_DATA !== 'undefined') ? LESSONS_DATA.length : 0;
 var PROGRESS_KEY   = 'fb_visited';
 
 // ── LESSON DATA — loaded from lessons.json ──
@@ -669,9 +671,6 @@ function renderLessonCards(lessons) {
   if (typeof renderProgress === 'function') renderProgress();
 }
 
-// LESSONS_DATA is pre-loaded from lessons-data.js <script> tag
-renderLessonCards(LESSONS_DATA);
-
 // ── FILTER ──
 const cards = () => document.querySelectorAll('.lesson-card');
 const countEl = document.getElementById('result-count');
@@ -702,6 +701,13 @@ function applyFilter() {
 
 // ── SORT ──
 const grid = document.getElementById('lessons-grid');
+
+// LESSONS_DATA is pre-loaded from lessons-data.js <script> tag — call this only
+// after cards()/countEl/currentFilter/grid above are declared (renderLessonCards
+// internally calls applyFilter()/updateCount()/renderProgress(), which all depend
+// on them; calling it earlier throws a "cannot access before initialization"
+// error that silently aborts the rest of this script, including renderProgress()).
+renderLessonCards(LESSONS_DATA);
 
 function sortCards(method) {
   const cardArray = [...cards()];
@@ -755,7 +761,9 @@ function renderProgress() {
   var label   = document.getElementById('progress-label');
   var fill    = document.getElementById('progress-fill');
   var pctEl   = document.getElementById('progress-pct');
+  var statEl  = document.getElementById('stat-lesson-count');
 
+  if (statEl) statEl.textContent = PROGRESS_TOTAL;
   if (!section) return;
   section.style.display = 'flex';
   label.innerHTML = count + ' / ' + PROGRESS_TOTAL + ' <span>lições</span> visitadas';

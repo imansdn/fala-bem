@@ -10,13 +10,14 @@ Read it fully before taking any action. Everything you need is here.
 ```
 Lessons-Html/
 ├── AGENT.md                              ← You are here. Read this first.
+├── build-data.py                         ← ⭐ Regenerates vocab-data.js/lessons.json, validates data, bumps CACHE_VERSION
 ├── shared.css                            ← ⭐ SHARED design system — every lesson links this
 ├── shared.js                             ← ⭐ SHARED logic — every lesson links this
 ├── storage.js                            ← ⭐ localStorage abstraction — use Storage.get/set/remove everywhere
-├── vocab-data.js                         ← ⭐ 174 vocabulary words as JS var (loaded by leitner.html)
-├── vocab-data.json                       ← Same data as JSON (for future API/server use)
-├── lessons-data.js                       ← ⭐ 29 lesson metadata cards as JS var (loaded by index.html)
-├── lessons.json                          ← Same data as JSON (for future API/server use)
+├── vocab-data.js                         ← ⭐ vocabulary words as JS var (loaded by leitner.html; count drifts, don't hardcode — see vocab-data.json)
+├── vocab-data.json                       ← Same data as JSON, source of truth (for future API/server use)
+├── lessons-data.js                       ← ⭐ lesson metadata cards as JS var, source of truth (loaded by index.html)
+├── lessons.json                          ← Same data as JSON, regenerated from lessons-data.js by build-data.py (for future API/server use)
 ├── manifest.json                         ← PWA manifest (name, icons, theme, shortcuts)
 ├── sw.js                                 ← Service worker — cache-first, full offline support
 ├── icon-32.png                           ← App icon 32×32
@@ -24,8 +25,8 @@ Lessons-Html/
 ├── icon-512.png                          ← App icon 512×512 (PWA splash)
 ├── index.html                            ← Main navigation hub (filter + sort + grid/list view)
 ├── settings.html                         ← User settings page (hover hints toggle)
-├── leitner.html                          ← Spaced repetition flashcard system (174+ words)
-├── explore.html                          ← Semantic vocabulary browser (21 topic cards)
+├── leitner.html                          ← Spaced repetition flashcard system (word count grows with vocab-data.js)
+├── explore.html                          ← Semantic vocabulary browser (topic cards, count grows over time)
 ├── lesson-01-sintra.html                 ← Dialogue: weekend in Sintra (B1)
 ├── lesson-02-sef.html                    ← Dialogue: residence permit/SEF (B1)
 ├── lesson-03-festividades.html           ← Culture: Portuguese festivals (A2)
@@ -65,10 +66,12 @@ Lessons-Html/
 ├── lesson-37-entrevista-emprego.html     ← Comprehension: HR interview question categories (A2)
 ├── lesson-38-escritorio-presente-continuo.html ← Grammar: Presente Contínuo, estar a + infinitivo (A2)
 ├── lesson-39-entrevista-jornalista.html  ← Comprehension: journalist interview FITB + writing (A2)
-└── lesson-XX-[topic].html               ← Next lesson (number: 40)
+├── lesson-40-profissoes-candidatura.html ← Comprehension: profession/workplace/vocab matching + job-ad reading V/F (A2)
+├── lesson-41-adjetivos-superlativo-imperfeito.html ← Grammar: adjective identification, superlativo absoluto sintético, pretérito imperfeito + writing (A2)
+└── lesson-XX-[topic].html               ← Next lesson (number: 42)
 ```
 
-**Total lessons: 39 · Next number: 40**
+**Total lessons: 41 · Next number: 42**
 
 ---
 
@@ -87,7 +90,7 @@ Lessons-Html/
 ```
 lesson-XX-[short-topic-slug].html
 ```
-- Next number: **40**
+- Next number: **42**
 - Lowercase, hyphens only, no spaces or special characters
 - Examples: `lesson-30-conjuntivo.html`, `lesson-30-ser-vs-estar.html`
 
@@ -258,11 +261,26 @@ Use this exact structure for every new lesson (30+):
 
 For single-worksheet PDFs (one or two exercises, not a full multi-section lesson), use this **lighter template** instead of the canonical one above — it's faster to author and is what every lesson from 30 onward actually uses in practice:
 
-- Self-contained per-file `<style>` block (own `.lesson-header` gradient, own `.check-btn`/`.ti-inp` colors) — still links `shared.css`/`shared.js`/`storage.js` for tooltips, Leitner, translation toggles, `showAnswers`/`clearAnswers`.
+- Self-contained per-file `<style>` block (own `.lesson-header` gradient, own `.check-btn` color) — still links `shared.css`/`shared.js`/`storage.js` for tooltips, Leitner, translation toggles, `showAnswers`/`clearAnswers`.
+- **Type-in fill-in-the-blank pattern** (`.ti-row`/`.ti-bullet`/`.ti-inp` — used by lessons 33, 38, 39): base styles now live in `shared.css` (added during the 2026-07 optimization pass). Each lesson only needs its own `.ti-inp:focus{border-bottom-color:#HEX;}` override (pick a color matching the lesson's header gradient) in its inline `<style>` block — do NOT redefine the full `.ti-row`/`.ti-bullet`/`.ti-inp` rules per-lesson anymore. If a lesson needs a different `.ti-inp` width, add a small `.ti-inp{width:NNNpx;}` override too (see lesson 38).
 - **No SVG hero image.**
 - `<div class="container">` directly after the header — **not** wrapped in `<main>`.
 - Still include: badges (`Lição N`, level, topic), back-link, prev/next `.lesson-nav-bar`, footer, SW registration script.
-- **Not added to `explore.html`** (topic browser) or `leitner.html` vocab extraction — this is optional/skipped for quick-exercise lessons. Only `lessons-data.js` and `sw.js` need updating.
+- **REQUIRED**: a "Vocabulário Útil" section with translation toggles (`<ul class="ex-list SOMETHING-list"><li class="ex-item"><div class="ex-row"><div class="ex-pt">…</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div><div class="ex-en">…</div></li></ul>` + a `👁 Show all translations` button calling `toggleAll(this, '.SOMETHING-list')`). Pick 5–15 key words/phrases from the lesson's source material. Do NOT skip this — lessons 38–39 initially shipped without it and had to be retrofitted.
+- **REQUIRED**: register the same words in `vocab-data.json` (append entries: `pt`, `en`, `lesson`, `lessonTitle`, `sentences: [{pt, en}]`) — do NOT add a duplicate entry if the exact same `pt` phrase already exists from another lesson; instead merge your new example sentence into that entry's `sentences` array (duplicate `pt` keys create redundant, disconnected Leitner review cards for the same word — see `o centro de saúde`/`a carta de apresentação` dedup in the changelog).
+- **REQUIRED**: keep `lessons.json` in sync with `lessons-data.js` — they must always have the same entry count.
+- `explore.html` (topic browser) registration remains optional/skipped for quick-exercise lessons — the vocab/translation requirement above is independent of this and must never be skipped.
+
+### Regenerating data files — use `build-data.py`, not ad-hoc snippets
+
+Run this from the repo root any time you edit `vocab-data.json` or `lessons-data.js`, before committing:
+
+```bash
+python3 build-data.py            # regenerates vocab-data.js + lessons.json, validates, bumps sw.js CACHE_VERSION
+python3 build-data.py --check    # validate only (CI-style), no files written, no cache bump
+```
+
+It validates: no missing `en` translations (word-level or per-sentence), no duplicate `pt` keys in `vocab-data.json`, and that `lessons-data.js`/`lessons.json` entry counts match. It exits non-zero (after still writing the regenerated files) if validation fails, so you can catch and fix issues before committing. It also auto-bumps `sw.js` `CACHE_VERSION` (e.g. `fala-bem-v14` → `fala-bem-v15`) so that step is never forgotten — do not bump it manually if you use this script.
 
 ### Header gradient colors used so far (pick a new, visually distinct one for the next lesson)
 
@@ -278,6 +296,8 @@ For single-worksheet PDFs (one or two exercises, not a full multi-section lesson
 | 37 | amber/gold | `#b9770e` |
 | 38 | indigo/violet | `#5b2c6f` |
 | 39 | rust brown | `#873600` |
+| 40 | olive green | `#556b2f` |
+| 41 | burgundy wine | `#6e2142` |
 
 ### Badge class mapping (only 4 classes exist in index.html: `type-grammar`, `type-vocabulary`, `type-dialogue`, `type-culture`)
 
@@ -375,6 +395,21 @@ Use a unique class on each `<ul>` (e.g. `.section-list`, `.grammar-list`) and pa
 
 ## 🎮 Exercise Patterns
 
+### Study-before-exercise box (collapsible lecture)
+```html
+<div class="study-block">
+  <button class="study-toggle" onclick="toggleStudy(this)" data-open-label="🔼 Fechar estudo">📖 Estudar antes do exercício</button>
+  <div class="study-box">
+    <div class="spotlight">
+      <h4>💡 Título da regra</h4>
+      <p>Explicação curta da gramática/vocabulário necessário para este exercício.</p>
+    </div>
+  </div>
+</div>
+<div class="exercise-block" id="ex1">...</div>
+```
+Place one of these immediately before an `.exercise-block`, closed by default (`.study-box` has no `open` class), so the learner studies the rule first and only then does the test. `.study-block`/`.study-toggle`/`.study-box` live in `shared.css`; `toggleStudy()` lives in `shared.js` — do not redefine. Not mandatory for every lesson — added to lessons 40–41 by explicit request; use judgement for future lessons with a clear per-section grammar/vocab rule worth studying first.
+
 ### FITB (fill in the blank)
 ```html
 <div id="ex1" class="exercise-block">
@@ -441,14 +476,16 @@ Badge classes: `type-grammar` · `type-vocabulary` · `type-dialogue` · `type-c
 
 ## 📥 New Content Procedure
 
-1. Extract content (pypdf / pytesseract)
+1. Extract content (pypdf / pytesseract / PyMuPDF for images — see PDF Processing section)
 2. Plan lesson split — prefer more shorter lessons
-3. Build lesson files using canonical template (include `.lesson-nav-bar` before `<footer>`)
-4. Add card to `index.html` (data-types, data-date, data-num)
-5. Update `explore.html` — `LESSON_SUBS` + `TOPICS`
-6. Update `leitner.html` — run vocab extraction
-7. Update `AGENT.md` — directory, next number, changelog
-8. Update `LESSONS` list in `/outputs/add_prevnext_nav.py` with new lesson entries (so nav bars stay consistent if the script is re-run)
+3. Build lesson files (canonical template for multi-section lessons, quick-exercise template for single-worksheet PDFs — see respective sections above)
+4. Register in `lessons-data.js` (source of truth) — do NOT hand-edit `lessons.json`, it's regenerated by `build-data.py` (canonical lessons also get a card added to `index.html` if not using the dynamic-render path)
+5. Update `explore.html` — `LESSON_SUBS` + `TOPICS` (optional/skippable for quick-exercise lessons, but strongly preferred — all 39 lessons are now covered as of the 2026-07-08 optimization pass, so keep it that way)
+6. Add a "Vocabulário Útil" translation-toggle section in the lesson itself AND register the same words in `vocab-data.json` (source of truth — check for existing `pt` entries first and merge sentences instead of duplicating) (NOT optional, even for quick-exercise lessons — see Quick-Exercise Template section for the exact markup)
+7. Run `python3 build-data.py` to regenerate `vocab-data.js` + `lessons.json`, validate, and bump `sw.js` CACHE_VERSION automatically
+8. Update `AGENT.md` — directory, next number, changelog
+9. Update `sw.js` — add new files to `PRECACHE_URLS` (CACHE_VERSION is already bumped by step 7)
+9. Update `LESSONS` list in `/outputs/add_prevnext_nav.py` with new lesson entries (so nav bars stay consistent if the script is re-run)
 
 Do NOT stop for confirmation between steps.
 
@@ -600,6 +637,22 @@ lesson-29-cidadania.html             → Cidadania, direitos e documentos
 - Do NOT hardcode lesson metadata or vocab arrays in HTML — load from `lessons-data.js` / `vocab-data.js` via script tag
 - Do NOT add new lesson files without also updating `sw.js` PRECACHE_URLS, `lessons.json`, AND `lessons-data.js`
 - When adding new vocab: update both `vocab-data.json` (source of truth) and regenerate `vocab-data.js` from it
+- Do NOT add a `vocab-data.json` entry without a non-empty `en` field (word-level) AND a non-empty `en` for every item in `sentences` — every leitner word must be fully bilingual. Run `python3 build-data.py --check` to validate before regenerating.
+- Do NOT add a duplicate `vocab-data.json` entry for a `pt` phrase that already exists (even from a different lesson) — merge the new example sentence into the existing entry's `sentences` array instead. `build-data.py --check` flags duplicates.
+- Do NOT redefine `.ti-row`/`.ti-bullet`/`.ti-inp` base styles per-lesson in quick-exercise lessons — they live in `shared.css` now; only override `.ti-inp:focus` (color) and, if needed, `.ti-inp` width per lesson.
+- Do NOT attempt to further merge `.lesson-header`/`.spotlight`/`.check-btn`/`.section`/`.badge`/`.back-link` between the canonical (1–29) and quick-exercise (30+) tiers — this was evaluated during the 2026-07 optimization pass and deliberately deferred: the two tiers have structurally different DOM/markup for these elements (quick-exercise lessons hardcode header gradients per-lesson instead of using the `--header-1`/`--header-2` CSS vars) and `shared.js` depends on exact class names (`.exercise-block`, `.section`, `.section-title`, `.spotlight`) via `closest()` calls and a tooltip-term scanner — retrofitting risks visual regressions that can't be verified without a browser in this environment. Only extract CSS that is byte-for-byte identical across files with zero DOM-structure risk (like `.ti-inp` was).
+- Do NOT hardcode a lesson/word count anywhere (`<strong>29</strong>`, `PROGRESS_TOTAL = 35`, etc.) — always compute it from `LESSONS_DATA.length` / `VOCAB_DATA.length` at render time. Static files that truly can't run JS (e.g. `manifest.json`) should state counts qualitatively instead of a number that will drift. This exact bug (a stale hardcoded `29`/`35` in `index.html`'s progress bar) was caught and fixed on 2026-07-08 — see changelog.
+- Do NOT call a function that depends on `const`/`let` variables declared later in the same script — unlike `var` (hoisted, just `undefined` until assigned), `const`/`let` are in the temporal dead zone until their declaration line executes, so an early call throws a `ReferenceError` that silently aborts the rest of the script. In `index.html`, `renderLessonCards(LESSONS_DATA)` must run AFTER `cards`/`countEl`/`currentFilter`/`grid` are declared — this exact ordering bug caused the progress bar to get stuck on "…" and was fixed on 2026-07-08.
+- Do NOT write English explanations/instructions using grammar jargon ("defective verb", "grammatical subject", "3rd person forms", etc.) — describe what actually happens in plain words instead (e.g. "it only changes to match the body part that hurts, not the person" rather than "grammatical subject agreement"). This applies to grammar-block explanations, exercise instructions, and `explore.html` `enHint` fields. The Portuguese teaching content itself should stay at its real course level — only the English-language scaffolding around it needs to be simple. See the 2026-07-08 changelog entry for examples of before/after rewrites.
+
+```python
+# Validate no vocab entry is missing an English translation, and no duplicate pt keys
+# (this logic is built into build-data.py --check — prefer that over running this manually):
+import json
+data = json.load(open('vocab-data.json', encoding='utf-8'))
+missing = [d['pt'] for d in data if not d.get('en','').strip() or any(not s.get('en','').strip() for s in d.get('sentences', []))]
+print('missing EN:', missing or 'none — all good')
+```
 
 ---
 
@@ -625,7 +678,7 @@ Direct DOM                 Same                   React Native components
 | M3 | Create `storage.js` — wrap all `localStorage` calls in one module | ✅ Done | `storage.js`, `shared.js`, `leitner.html`, `index.html` |
 | M4 | Add `manifest.json` + `sw.js` service worker (offline PWA) | ✅ Done | `manifest.json`, `sw.js`, all HTML files |
 | M5 | Fix mobile touch ergonomics (44px targets, tooltip touch fallback) | ✅ Done | `shared.css`, `shared.js` |
-| M6 | (Future) Extract lesson *content* to `lessons/lesson-XX.json` | ⏳ Pending | 29 lesson files |
+| M6 | (Future) Extract lesson *content* to `lessons/lesson-XX.json` | ⏳ Pending | all lesson HTML files |
 | M7 | (Future) Add Capacitor shell for iOS/Android native packaging | ⏳ Pending | New `capacitor.config.ts` |
 | M8 | (Future) Replace `fetch('vocab-data.json')` with real API calls | ⏳ Pending | `storage.js` → `api.js` |
 
@@ -633,7 +686,7 @@ Direct DOM                 Same                   React Native components
 
 - **`storage.js`** — single file to swap `localStorage` for `AsyncStorage` (React Native) or `SQLite` (Capacitor). Never call `localStorage` directly anywhere.
 - **`vocab-data.js`** + **`lessons-data.js`** — content is decoupled from HTML and loaded via `<script src>` (works over `file://` and `http://`). The `.json` twins are kept as the source of truth for future server/API use. A native app can bundle the `.js` files or switch to real API calls.
-- **Service worker** — `sw.js` uses cache-first strategy. All 29 lessons work fully offline.
+- **Service worker** — `sw.js` uses cache-first strategy. All lessons work fully offline (`PRECACHE_URLS` must list every lesson file — kept manually in sync, see "New Content Procedure").
 - **Design tokens** — all colours/sizes in `:root` CSS variables, trivially portable to React Native StyleSheet or Tailwind.
 - **Component map** (each maps 1:1 to a React Native component when the time comes):
   - `VocabCard` → `.vocab-card` + `.vocab-pt` + `.vocab-en`
@@ -650,6 +703,19 @@ Direct DOM                 Same                   React Native components
 3. Add platforms: `npx cap add ios && npx cap add android`
 4. Swap `storage.js` to use `@capacitor/preferences` instead of `localStorage`
 5. Add push notifications via `@capacitor/push-notifications` (for Leitner review reminders)
+
+---
+
+## 🏗️ Architecture Improvement Backlog (not started — for future discussion/decision)
+
+Ideas raised during the 2026-07-08 optimization pass, not yet implemented. Revisit and prioritize when doing the next round of structural cleanup.
+
+1. **Centralized computed constants** (`site-config.js` or similar) — expose `TOTAL_LESSONS`/`TOTAL_VOCAB` (derived from `LESSONS_DATA.length`/`VOCAB_DATA.length`) from one place so `index.html`, `leitner.html`, `explore.html` all read the same values instead of each computing `.length` inline ad hoc. Lower risk of a repeat of the "hardcoded 29" bug (fixed 2026-07-08) if every page shares one accessor instead of reimplementing it.
+2. **Shared state/store module** — progress tracking (`fb_visited`) and Leitner box state currently live in `localStorage` + inline `<script>` blocks duplicated per page (`index.html`, `shared.js`). Before a native/React Native port, this should become a real shared state module (mirroring what `storage.js` already did for raw `localStorage` calls) so pages aren't reimplementing the same read/write/merge logic.
+3. **AGENT.md doc-drift** — the changelog entries with historical counts (e.g. "29 lessons", "174 words") are fine to leave as-is since they describe a past state, but any *forward-looking* reference sections (directory tree, template docs) should avoid embedding current counts — prefer wording like "grows with vocab-data.js" (already applied 2026-07-08) so they don't need future edits every time content is added.
+4. **`build-data.py` as a real pre-commit/CI gate** — currently a manually-run script. Once tooling is worth the setup cost, wire it into a git pre-commit hook (or an `npm`/`make` target) so `--check` runs automatically before every commit, catching drift/duplicates before they land instead of relying on someone remembering to run it.
+5. **`.lesson-header`/`.spotlight`/`.check-btn` design-system unification** — canonical (1–29) and quick-exercise (30+) lesson tiers still style these differently (see "What NOT To Do"). Worth a deliberate, browser-verified pass later (ideally with visual regression testing / a real browser tool) rather than continuing to defer indefinitely.
+6. **Visual regression testing** — no browser automation is available in the AI agent's environment today, which is why several CSS changes have been scoped conservatively (safe extractions only). If Playwright/Puppeteer + screenshot diffing were added to the repo, future CSS refactors (like #5) could be done with actual verification instead of static reasoning alone.
 
 ---
 
@@ -678,6 +744,16 @@ Direct DOM                 Same                   React Native components
 - **2026-06-30 (quick exercises)** — Lessons 30–35 added from single-exercise CESAE Digital PDFs (V/F comprehension, Presente -ar verbs ×2, work vocabulary matching, routine ordering, email FITB). These use a lighter self-contained template (inline header gradient + styles per lesson, no SVG hero) rather than the full canonical template — faster to author for single-exercise worksheets. Registered in `lessons-data.js` and `sw.js` PRECACHE_URLS. Not added to `explore.html` (topic browser) — quick-exercise lessons are optional there.
 - **2026-07-08** — Lessons 36–37 added from "Carta de Apresentação / Entrevista de Emprego" CESAE PDF (Módulo 10 — Profissões), following the same lightweight lesson-30–35 template. Lesson 36: cover-letter phrases, model letter (Ema), guided writing exercise with word count, self-check checklist. Lesson 37: HR interview question-categorisation matching exercise (dados biográficos / formação académica / experiência profissional / qualidades pessoais / outros), interview vocabulary, role-play prompt. Registered in `lessons-data.js` and `sw.js` (CACHE_VERSION bumped to v12). Lesson 35's dangling nav-next fixed to point to lesson 36.
 - **2026-07-08** — Lessons 38–39 added from "Exercício_ExperiênciasProfissionais.pdf" (Módulo 8 — Estudos e Experiências Profissionais), same lightweight template. Lesson 38: presente contínuo (estar a + infinitivo) grammar spotlight + the classic "O que está a acontecer no escritório?" 13-figure exercise, re-authored as descriptive-caption fill-in-the-blank rows (no scanned image assets used) since the site has no image-asset precedent. Lesson 39: Ficha Modular 8 journalist-interview FITB (8 blanks: posso/como/que/fazer/anda/algumas/quanto/viver) plus a guided first-person written-response exercise. Registered in `lessons-data.js` and `sw.js` (CACHE_VERSION bumped to v13). Lesson 37's dangling nav-next fixed to point to lesson 38.
+- **2026-07-08 (vocab/translation fix)** — Discovered lessons 38–39 shipped with no "Vocabulário Útil" translation-toggle section, and lessons 36–39 had never been added to `vocab-data.json`/`vocab-data.js` (so their words were absent from `leitner.html`'s spaced-repetition deck and the site-wide select-to-translate popup). Also discovered `lessons.json` had drifted out of sync with `lessons-data.js` (stuck at 35 entries since lesson 36 was added). Fixed all three: added translation-toggle vocab sections to lessons 38–39, added 25 new vocab entries across lessons 36–39 to `vocab-data.json`/`.js`, resynced `lessons.json` to match `lessons-data.js` (39 entries), bumped `sw.js` CACHE_VERSION to v14. Updated the Quick-Exercise Template section and New Content Procedure to make the vocab/translation step explicitly REQUIRED (not skippable) going forward, with copy-paste snippets for regenerating `vocab-data.js` and `lessons.json`.
+- **2026-07-08 (optimization pass)** — Four fixes: (1) **`explore.html` coverage** — lessons 30–39 (previously entirely absent from the topic browser) added to `LESSON_SUBS` and folded into existing/new `TOPICS` entries (`preterito` += lesson-35, `profissoes` += lesson-30/32, `estudos` += lesson-36/37/39, `rotina` += lesson-34, new `verbos-ar` topic for lesson-31/33, new `presente-continuo` topic for lesson-38) — all 39 lessons are now discoverable via topic browsing, up from 29/39. (2) **Vocab dedup** — merged 2 duplicate `pt` entries (`o centro de saúde`, `a carta de apresentação`) that existed as separate rows for 2 lessons each; duplicates created redundant, disconnected Leitner review cards for the same word (Leitner box keys are `pt|lesson`, so each duplicate was tracked as an independent flashcard). Sentences from both lessons were merged into a single entry per word; `vocab-data.json` now has 197 entries (was 199). (3) **`build-data.py`** created — a real script (replacing ad-hoc copy-paste Python snippets in this file) that regenerates `vocab-data.js` from `vocab-data.json` and `lessons.json` from `lessons-data.js`, validates no missing EN translations and no duplicate `pt` keys, and auto-bumps `sw.js` `CACHE_VERSION`. Run `python3 build-data.py` after editing either source file; use `--check` for validation-only. (4) **CSS dedup** — `.ti-row`/`.ti-bullet`/`.ti-inp` (the type-in-blank pattern used by lessons 33/38/39, byte-for-byte identical except per-lesson focus color) extracted into `shared.css`; each lesson's inline `<style>` now only carries its `.ti-inp:focus` color override (and a width override for lesson 38). Deliberately did NOT touch `.lesson-header`/`.spotlight`/`.check-btn`/`.section`/`.badge` — see "What NOT To Do" for why. `sw.js` CACHE_VERSION bumped to v15.
+- **2026-07-08 (fix hardcoded lesson count)** — User caught `index.html`'s progress bar still showing "X / 29" after lessons 30–39 were added. Root cause: `PROGRESS_TOTAL = 35` was a hardcoded, already-stale JS constant, and the header's `<strong>29</strong>` lesson-count stat plus the initial "0 / 29" progress label were static HTML text — none of them derived from `LESSONS_DATA` (the actual source of truth). Fixed: `PROGRESS_TOTAL` now reads `LESSONS_DATA.length` at runtime; the header stat (`#stat-lesson-count`) and progress label are now populated by `renderProgress()` instead of hardcoded in markup. Also removed the hardcoded "29 lições" count from `manifest.json`'s PWA description (drifts the same way, no dynamic rendering available there since it's static JSON metadata, not app code). **Lesson learned / going forward**: NEVER hardcode a lesson/word count anywhere in HTML or JS — always read `.length` off `LESSONS_DATA` / `VOCAB_DATA` at render time, or state counts qualitatively in places (like `manifest.json`) that can't compute dynamically. `sw.js` CACHE_VERSION bumped to v16.
+- **2026-07-08 (fix "…" stuck on progress bar — pre-existing TDZ bug)** — After the fix above, the progress bar/stat showed a stuck "…" placeholder instead of a number. Root cause (pre-existing, unrelated to that fix): `renderLessonCards(LESSONS_DATA)` was called in `index.html` *before* `const cards`, `const countEl`, `let currentFilter`, and `const grid` were declared further down the same script. Since `renderLessonCards()` internally calls `applyFilter()` → `cards()`, this threw `ReferenceError: Cannot access 'cards' before initialization` (a temporal-dead-zone violation), silently aborting the rest of the script — including the later `renderProgress()` call that would have replaced the "…" placeholders. Fixed by moving the `renderLessonCards(LESSONS_DATA)` call to after all of `cards`/`countEl`/`currentFilter`/`grid` are declared. Verified with a headless jsdom run (`node -e "... JSDOM.fromURL(...)"`) showing zero window errors and correct `39` rendered everywhere. `sw.js` CACHE_VERSION bumped to v17. **Takeaway**: `const`/`let` declared with `var`-style forward references works by accident in `var`-based code, but breaks silently for `const`/`let` — keep initialization calls at the bottom of a script, after all declarations they depend on.
+- **2026-07-08 (simplify English explanations)** — User asked for all English-facing explanatory text to be rewritten in very simple, plain language (Portuguese content unchanged — that stays at its real CEFR difficulty level so learning value isn't lost). Rewrote grammar-block explanations and exercise instructions in lessons 1, 2, 4, 13, 14, 15, 16, 17, 18, 19 (the only lessons with English instructional text — lessons 21+ already use Portuguese instructions, which were left untouched) to remove jargon (e.g. "defective verb", "3rd person forms", "grammatical subject" → replaced with plain descriptions of what actually happens). Also rewrote all 23 `enHint` fields in `explore.html`'s `TOPICS` array to be friendlier/simpler one-liners. Checked `vocab-data.json`'s 197 `en` translations and found them already simple (direct word/phrase translations, no jargon) — no changes needed there. `sw.js` CACHE_VERSION bumped to v18.
+- **2026-07-14** — Lessons 40–41 added from CESAE Digital "Teste Módulo 6455 — Eu e o mundo do trabalho" (Grupos I–III), using the lightweight lesson-30+ template. Lesson 40 (Compreensão, olive green `#556b2f`): profession/description matching, profession/workplace matching, vocabulary-set/profession matching, and a job-ad (Embaixada da Alemanha recruitment) reading comprehension with V/F. Lesson 41 (Gramática, burgundy wine `#6e2142`): click-to-select adjective identification exercise (new interactive pattern — clickable `.word` spans, no prior precedent), superlativo absoluto sintético FITB (ótimo/paupérrimo/facílimo/amicíssimo/fidelíssimo/péssimo), pretérito imperfeito conjugation FITB, and a guided job-application writing exercise (word count) reusing the lesson 40 job ad. Registered both in `lessons-data.js`, `sw.js` PRECACHE_URLS, and `explore.html` (`lesson-40` added to the existing `profissoes` topic; new `adjetivos` topic created for `lesson-41`). Added 18 new vocab entries across lessons 40–41 to `vocab-data.json`/`.js` (215 total) and merged one new example sentence into the existing `disponibilidade imediata` entry (lesson 37) instead of duplicating it. Ran `build-data.py` to resync `lessons.json` (39→41 entries) and bump `sw.js` CACHE_VERSION to v19.
+- **2026-07-14 (study-before-exercise boxes)** — Added a new reusable, site-wide UI component: `.study-block`/`.study-toggle`/`.study-box` in `shared.css` + `toggleStudy()` in `shared.js` — a collapsible "📖 Estudar antes do exercício" lecture box that sits before an exercise's `.exercise-block`, closed by default, so a learner studies the rule first and then opens the test. Applied it to all 4 exercise sections in both lesson 40 (profession genders, `em`+artigo contractions, vocabulary-by-profession, how to read a job ad) and lesson 41 (what an adjective is, superlativo absoluto sintético — converted from an always-visible `.spotlight`, pretérito imperfeito conjugation table, job-application writing structure). Only applied to lessons 40–41 per user request; not retrofitted to earlier lessons. `sw.js` CACHE_VERSION bumped to v20 (shared.css/shared.js changed, so the whole site's cache needs refreshing, not just the two lesson files).
+- **2026-07-14 (real photos + English study boxes)** — User pointed out the source PDF's profession-matching exercise (lesson 40, Section 1) is only solvable by looking at its numbered photo grid — the invented text-clue descriptions authored on 2026-07-14 were largely wrong guesses. Extracted the two essential embedded images from the PDF via PyMuPDF (`doc.extract_image`), saved as `images/lesson-40-fotos-profissoes-1-12.jpg` and `images/lesson-40-fotos-profissoes-13-14.jpg` (first real image assets in the project — a deliberate, narrow exception to the "no image-asset precedent" note from the 2026-07-08 lesson 38–39 entry; only the two photos actually required to solve the exercise were kept, no decorative/logo images). Cross-referenced the student's handwritten answers visible in the original PDF render and **corrected the Section 1 answer key** (was: mostly-wrong invented guesses; now: Foto1=enfermeiro, Foto2=secretária, Foto3=jornalista, Foto4=engenheiro, Foto5=informático, Foto6=dona de casa, Foto7=aluno, Foto8=ator, Foto9=estudante, Foto10=advogada, Foto11=médico, Foto12=professora, Foto13=empregado de mesa, Foto14=cantor). Added `.photo-grid-wrap` CSS (inline in lesson-40, per the quick-exercise-template convention of lesson-specific styles) for the image layout. Also rewrote all 8 study-box lecture texts across lessons 40–41 from Portuguese into simple, plain English ("study it like explaining to a beginner") with English button labels ("📖 Study first (click here)" / "🔼 Close study"), per user request — exercise content itself (the Portuguese being tested) is untouched. Registered both new images in `sw.js` PRECACHE_URLS; bumped `CACHE_VERSION` to v21.
+- **2026-07-14 (deeper study-box content)** — User asked the study boxes to "teach a little more". Expanded all 8 English study-box lectures (lessons 40–41) with additional explanation: patterns/rules spelled out step-by-step (not just one example), more vocabulary with translations, tips for recognizing patterns, and the regular formation rule shown alongside the irregular exceptions being tested (e.g. lesson 41's superlativo box now explains the regular "-íssimo" rule before listing the irregular forms actually tested; lesson 41's imperfeito box now explains the "signal words" that hint at this tense). Also confirmed all 18 vocab entries from lessons 40–41 were already present in `vocab-data.json`/`vocab-data.js` (9 each) and are live in `leitner.html`'s spaced-repetition deck since it reads dynamically from `VOCAB_DATA`. `sw.js` CACHE_VERSION bumped to v22 (lesson HTML content changed).
+- **2026-07-14 (study boxes fully self-sufficient)** — User asked that each study box explain everything about its exercise so thoroughly that reading it alone is enough to answer every question (not just teach the general rule). Rewrote all 8 study boxes to explicitly walk through every single item in their exercise: lesson 40 Section 1 now describes exactly what's visible in each of the 14 numbered photos (clothing/tools/pose) tied to its correct profession word; Section 2 now lists all 8 job→workplace pairs directly; Section 4 now walks through each of the 3 V/F statements against the ad text with the reasoning for true/false spelled out. Lesson 41 Section 1 now lists the exact adjective(s) to click in each of the 10 practice sentences (a–j); Section 3 now gives the exact conjugated form needed for every verb blank in the exercise (dizer, ir, dar, ouvir, ser, acordar, viver); Section 4 (writing) now includes a full copy-and-adapt model application letter using the Embassy job ad. Section 2 (superlativo) was already fully explicit (all 6 tested words) and needed no further changes. `sw.js` CACHE_VERSION bumped to v23.
 
 ---
 

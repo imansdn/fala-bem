@@ -47,10 +47,7 @@
     .a-line { display:flex; align-items:baseline; gap:8px; }
     .a-line label { font-weight:700; color:var(--text-muted); flex-shrink:0; }
     .a-line textarea { flex:1; font-family:'Open Sans',sans-serif; font-size:0.93rem; border:1.5px solid var(--border); border-radius:8px; padding:8px 12px; resize:vertical; min-height:40px; }
-    .ti-inp{font-family:'Open Sans',sans-serif;font-size:0.95rem;border:none;border-bottom:2px solid var(--border);background:transparent;width:130px;text-align:center;outline:none;padding:2px 4px;transition:border-color 0.2s;}
     .ti-inp:focus{border-bottom-color:#873600;}
-    .ti-inp.correct{border-bottom-color:var(--success);background:#eaf6f0;border-radius:4px;}
-    .ti-inp.wrong{border-bottom-color:var(--primary);background:#fdecea;border-radius:4px;}
   </style>
 </head>
 <body>
@@ -93,6 +90,43 @@
       .ti-row{display:flex;align-items:baseline;gap:6px;margin-bottom:12px;font-size:0.98rem;flex-wrap:wrap;}
       .ti-bullet{color:var(--primary);flex-shrink:0;}
     </style>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">Vocabulário Útil</h2>
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.interview-list')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list interview-list" style="list-style:none;padding:0;margin:0;">
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">Posso fazer-lhe algumas perguntas?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">May I ask you a few questions?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">Como se chama?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">What is your name?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">O que é que faz?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">What do you do (for a living)?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">O que é que gosta de fazer nos tempos livres?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">What do you like to do in your free time?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">Há quanto tempo vive em Lisboa?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">How long have you lived in Lisbon?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">Anda de transportes públicos?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">Do you use public transport?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">Gosta de viver em Lisboa?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">Do you like living in Lisbon?</div>
+      </li>
+    </ul>
   </div>
 
   <div class="section">

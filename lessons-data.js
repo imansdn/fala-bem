@@ -429,5 +429,27 @@ var LESSONS_DATA = [
     "types": "Compreensão",
     "badgeClass": "type-dialogue",
     "date": "2026-07-08"
+  },
+  {
+    "num": 40,
+    "href": "lesson-40-profissoes-candidatura.html",
+    "title": "Profissões — Recrutamento e Candidatura",
+    "topic": "Compreensão",
+    "description": "Associe profissões, locais de trabalho e vocabulário; leia um anúncio de emprego e responda V/F.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-07-14"
+  },
+  {
+    "num": 41,
+    "href": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "title": "Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "topic": "Gramática",
+    "description": "Identifique adjetivos, forme o superlativo absoluto sintético e conjugue o pretérito imperfeito; escreva uma candidatura.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-07-14"
   }
 ];

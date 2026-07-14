@@ -177,6 +177,25 @@ function toggleCulturalBox(btn) {
   btn.textContent = v ? '🇬🇧 EN' : '🇵🇹 PT';
 }
 
+/* ── STUDY BOX TOGGLE ────────────────────────────────────────── */
+
+/** Collapsible "study before the exercise" lecture box.
+ *  Usage:
+ *  <div class="study-block">
+ *    <button class="study-toggle" onclick="toggleStudy(this)">📖 Estudar antes do exercício</button>
+ *    <div class="study-box">...lecture content...</div>
+ *  </div>
+ *  The button toggles the sibling .study-box open/closed and swaps its label. */
+function toggleStudy(btn) {
+  var block = btn.closest('.study-block');
+  var box = block ? block.querySelector('.study-box') : null;
+  if (!box) return;
+  var isOpen = box.classList.contains('open');
+  box.classList.toggle('open', !isOpen);
+  btn.classList.toggle('open', !isOpen);
+  btn.textContent = isOpen ? (btn.dataset.closedLabel || '📖 Estudar antes do exercício') : (btn.dataset.openLabel || '🔼 Fechar estudo');
+}
+
 /* ── AUTO-TOOLTIP POPULATION ─────────────────────────────────── */
 /* Scans the page and attaches data-en attributes to elements so
    the floating tooltip can display English hints on hover.      */

@@ -346,6 +346,39 @@ tr:nth-child(even) td { background: #f5f7fa; }
   color: var(--success);
 }
 
+/* ── 12b. STUDY BOX (collapsible lecture before an exercise) ──── */
+.study-block {
+  margin: 0.8rem 0 1rem;
+}
+.study-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s, opacity 0.18s;
+}
+.study-toggle:hover {
+  opacity: 0.88;
+}
+.study-toggle.open {
+  background: var(--text-muted);
+}
+.study-box {
+  display: none;
+  margin-top: 0.8rem;
+}
+.study-box.open {
+  display: block;
+}
+
 /* ── 12. EXERCISE CONTROLS ───────────────────────────────────── */
 .exercise-block {
   background: var(--bg);
@@ -396,6 +429,24 @@ tr:nth-child(even) td { background: #f5f7fa; }
   transition: border-color 0.15s;
 }
 .inline-select:focus { outline: none; border-color: var(--h-color); }
+/* Type-in fill-in-the-blank pattern (quick-exercise lessons 33+).
+   Each lesson only needs to add its own `.ti-inp:focus{border-bottom-color:#HEX;}` override. */
+.ti-row { display: flex; align-items: baseline; gap: 6px; margin-bottom: 10px; font-size: 0.95rem; flex-wrap: wrap; }
+.ti-bullet { color: var(--primary); flex-shrink: 0; }
+.ti-inp {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.95rem;
+  border: none;
+  border-bottom: 2px solid var(--border);
+  background: transparent;
+  width: 130px;
+  text-align: center;
+  outline: none;
+  padding: 2px 4px;
+  transition: border-color 0.2s;
+}
+.ti-inp.correct { border-bottom-color: var(--success); background: #eaf6f0; border-radius: 4px; }
+.ti-inp.wrong   { border-bottom-color: var(--primary); background: #fdecea; border-radius: 4px; }
 .check-btn {
   background: var(--h-color);
   color: #fff;

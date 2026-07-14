@@ -1,7 +1,7 @@
 {
   "name": "Fala Bem — Português Europeu",
   "short_name": "Fala Bem",
-  "description": "Curso interativo de Português Europeu — 29 lições com exercícios, vocabulário e sistema Leitner.",
+  "description": "Curso interativo de Português Europeu com exercícios, vocabulário e sistema Leitner.",
   "start_url": "/index.html",
   "scope": "/",
   "display": "standalone",

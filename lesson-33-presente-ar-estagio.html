@@ -68,12 +68,9 @@
       <div id="ti-result" class="result-msg"></div>
     </div>
     <style>
-      .ti-row{display:flex;align-items:baseline;gap:6px;margin-bottom:10px;font-size:0.95rem;flex-wrap:wrap;}
-      .ti-bullet{color:var(--primary);flex-shrink:0;}
-      .ti-inp{font-family:'Open Sans',sans-serif;font-size:0.95rem;border:none;border-bottom:2px solid var(--border);background:transparent;width:130px;text-align:center;outline:none;padding:2px 4px;transition:border-color 0.2s;}
+      /* .ti-row/.ti-bullet/.ti-inp base styles now live in shared.css — only the
+         lesson-specific focus color is overridden here. */
       .ti-inp:focus{border-bottom-color:#1a5276;}
-      .ti-inp.correct{border-bottom-color:var(--success);background:#eaf6f0;border-radius:4px;}
-      .ti-inp.wrong{border-bottom-color:var(--primary);background:#fdecea;border-radius:4px;}
     </style>
   </div>
 </div>

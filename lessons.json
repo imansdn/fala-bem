@@ -383,5 +383,71 @@
     "types": "Gramática",
     "badgeClass": "type-grammar",
     "date": "2026-06-30"
+  },
+  {
+    "num": 36,
+    "href": "lesson-36-carta-apresentacao.html",
+    "title": "Carta de Apresentação",
+    "topic": "Escrita",
+    "description": "Frases úteis, modelo de carta e exercício guiado para escrever uma carta de apresentação a uma nova empresa.",
+    "level": "A2",
+    "types": "Escrita",
+    "badgeClass": "type-vocabulary",
+    "date": "2026-07-08"
+  },
+  {
+    "num": 37,
+    "href": "lesson-37-entrevista-emprego.html",
+    "title": "Entrevista de Emprego — Secretário/a",
+    "topic": "Compreensão",
+    "description": "Categorize perguntas de entrevista (dados biográficos, formação, experiência, qualidades) e pratique um role-play de RH.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-07-08"
+  },
+  {
+    "num": 38,
+    "href": "lesson-38-escritorio-presente-continuo.html",
+    "title": "O Escritório — Presente Contínuo",
+    "topic": "Gramática",
+    "description": "Pratique estar a + infinitivo descrevendo o que 13 pessoas estão a fazer num escritório.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-07-08"
+  },
+  {
+    "num": 39,
+    "href": "lesson-39-entrevista-jornalista.html",
+    "title": "Entrevista com o Jornalista",
+    "topic": "Compreensão",
+    "description": "Complete as perguntas de uma entrevista jornalística e responda por escrito sobre a sua própria vida.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-07-08"
+  },
+  {
+    "num": 40,
+    "href": "lesson-40-profissoes-candidatura.html",
+    "title": "Profissões — Recrutamento e Candidatura",
+    "topic": "Compreensão",
+    "description": "Associe profissões, locais de trabalho e vocabulário; leia um anúncio de emprego e responda V/F.",
+    "level": "A2",
+    "types": "Compreensão",
+    "badgeClass": "type-dialogue",
+    "date": "2026-07-14"
+  },
+  {
+    "num": 41,
+    "href": "lesson-41-adjetivos-superlativo-imperfeito.html",
+    "title": "Adjetivos, Superlativo Absoluto e Pretérito Imperfeito",
+    "topic": "Gramática",
+    "description": "Identifique adjetivos, forme o superlativo absoluto sintético e conjugue o pretérito imperfeito; escreva uma candidatura.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-07-14"
   }
 ]

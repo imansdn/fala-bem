@@ -9,7 +9,7 @@
  * To force users to get new content, bump CACHE_VERSION below.
  */
 
-var CACHE_VERSION = 'fala-bem-v13';
+var CACHE_VERSION = 'fala-bem-v23';
 
 var PRECACHE_URLS = [
   '/index.html',
@@ -65,7 +65,11 @@ var PRECACHE_URLS = [
   '/lesson-36-carta-apresentacao.html',
   '/lesson-37-entrevista-emprego.html',
   '/lesson-38-escritorio-presente-continuo.html',
-  '/lesson-39-entrevista-jornalista.html'
+  '/lesson-39-entrevista-jornalista.html',
+  '/lesson-40-profissoes-candidatura.html',
+  '/lesson-41-adjetivos-superlativo-imperfeito.html',
+  '/images/lesson-40-fotos-profissoes-1-12.jpg',
+  '/images/lesson-40-fotos-profissoes-13-14.jpg'
 ];
 
 // ── Install: pre-cache everything ────────────────────────────────────────────
