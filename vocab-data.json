@@ -17621,5 +17621,389 @@
     ],
     "lesson": "lesson-01-sintra.html",
     "lessonTitle": "Lição 1 — Sintra"
+  },
+  {
+    "pt": "adjetivos",
+    "en": "adjectives",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Aprenda os adjetivos.",
+        "en": "Learn the adjectives."
+      }
+    ]
+  },
+  {
+    "pt": "administrativo",
+    "en": "administrative",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Vocabulário administrativo.",
+        "en": "Administrative vocabulary."
+      }
+    ]
+  },
+  {
+    "pt": "atrás",
+    "en": "behind",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "A casa fica atrás da igreja.",
+        "en": "The house is behind the church."
+      }
+    ]
+  },
+  {
+    "pt": "calendário",
+    "en": "calendar",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "As festas do calendário português.",
+        "en": "The holidays of the Portuguese calendar."
+      }
+    ]
+  },
+  {
+    "pt": "cima",
+    "en": "top / above",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Em cima da mesa.",
+        "en": "On top of the table."
+      }
+    ]
+  },
+  {
+    "pt": "comidas",
+    "en": "foods",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Comidas tradicionais.",
+        "en": "Traditional foods."
+      }
+    ]
+  },
+  {
+    "pt": "concordância",
+    "en": "agreement (grammar)",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Concordância de adjetivos.",
+        "en": "Adjective agreement."
+      }
+    ]
+  },
+  {
+    "pt": "contexto",
+    "en": "context",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Aprenda pelo contexto da frase.",
+        "en": "Learn from the context of the sentence."
+      }
+    ]
+  },
+  {
+    "pt": "debaixo",
+    "en": "under / underneath",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Debaixo da mesa.",
+        "en": "Under the table."
+      }
+    ]
+  },
+  {
+    "pt": "dentro",
+    "en": "inside",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Dentro da casa.",
+        "en": "Inside the house."
+      }
+    ]
+  },
+  {
+    "pt": "descritivo",
+    "en": "descriptive",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Vocabulário descritivo.",
+        "en": "Descriptive vocabulary."
+      }
+    ]
+  },
+  {
+    "pt": "difíceis",
+    "en": "difficult (plural)",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Palavras difíceis.",
+        "en": "Difficult words."
+      }
+    ]
+  },
+  {
+    "pt": "expressões",
+    "en": "expressions",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Expressões do quotidiano.",
+        "en": "Everyday expressions."
+      }
+    ]
+  },
+  {
+    "pt": "expressão",
+    "en": "expression",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Uma expressão comum.",
+        "en": "A common expression."
+      }
+    ]
+  },
+  {
+    "pt": "festas",
+    "en": "holidays / parties",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "As festas do calendário.",
+        "en": "The holidays of the calendar."
+      }
+    ]
+  },
+  {
+    "pt": "formal",
+    "en": "formal",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Linguagem formal.",
+        "en": "Formal language."
+      }
+    ]
+  },
+  {
+    "pt": "futuro",
+    "en": "future",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "O futuro próximo.",
+        "en": "The near future."
+      }
+    ]
+  },
+  {
+    "pt": "importantes",
+    "en": "important (plural)",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Os pontos mais importantes.",
+        "en": "The most important points."
+      }
+    ]
+  },
+  {
+    "pt": "lado",
+    "en": "side",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Ao lado de.",
+        "en": "Next to / beside."
+      }
+    ]
+  },
+  {
+    "pt": "linguagem",
+    "en": "language",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Linguagem formal.",
+        "en": "Formal language."
+      }
+    ]
+  },
+  {
+    "pt": "obrigações",
+    "en": "obligations",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Obrigações e linguagem formal.",
+        "en": "Obligations and formal language."
+      }
+    ]
+  },
+  {
+    "pt": "partir",
+    "en": "to start from / to depart",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "A partir do contexto.",
+        "en": "Based on the context."
+      }
+    ]
+  },
+  {
+    "pt": "pontos",
+    "en": "points",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Os pontos mais importantes da gramática.",
+        "en": "The most important points of grammar."
+      }
+    ]
+  },
+  {
+    "pt": "principais",
+    "en": "main (plural)",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "As principais festas.",
+        "en": "The main holidays."
+      }
+    ]
+  },
+  {
+    "pt": "prática",
+    "en": "practice",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Vida prática em Portugal.",
+        "en": "Practical life in Portugal."
+      }
+    ]
+  },
+  {
+    "pt": "próximo",
+    "en": "next / near",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "O futuro próximo.",
+        "en": "The near future."
+      }
+    ]
+  },
+  {
+    "pt": "quotidiano",
+    "en": "everyday / daily life",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Expressões do quotidiano.",
+        "en": "Everyday expressions."
+      }
+    ]
+  },
+  {
+    "pt": "significado",
+    "en": "meaning",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "O significado de palavras difíceis.",
+        "en": "The meaning of difficult words."
+      }
+    ]
+  },
+  {
+    "pt": "símbolos",
+    "en": "symbols",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Símbolos das festas.",
+        "en": "Symbols of the holidays."
+      }
+    ]
+  },
+  {
+    "pt": "tradições",
+    "en": "traditions",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Tradições e comidas.",
+        "en": "Traditions and foods."
+      }
+    ]
+  },
+  {
+    "pt": "transportes",
+    "en": "transport / transportation",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Vocabulário sobre transportes.",
+        "en": "Vocabulary about transportation."
+      }
+    ]
+  },
+  {
+    "pt": "turismo",
+    "en": "tourism",
+    "lesson": "lesson-01-sintra.html",
+    "lessonTitle": "Lição 1 — Sintra",
+    "sentences": [
+      {
+        "pt": "Expressões sobre turismo.",
+        "en": "Expressions about tourism."
+      }
+    ]
   }
 ]

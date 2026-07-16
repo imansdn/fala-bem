@@ -9,7 +9,7 @@
  * To force users to get new content, bump CACHE_VERSION below.
  */
 
-var CACHE_VERSION = 'fala-bem-v33';
+var CACHE_VERSION = 'fala-bem-v34';
 
 var PRECACHE_URLS = [
   '/index.html',
