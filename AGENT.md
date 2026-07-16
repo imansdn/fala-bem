@@ -398,17 +398,26 @@ Use a unique class on each `<ul>` (e.g. `.section-list`, `.grammar-list`) and pa
 ### Study-before-exercise box (collapsible lecture)
 ```html
 <div class="study-block">
-  <button class="study-toggle" onclick="toggleStudy(this)" data-open-label="🔼 Fechar estudo">📖 Estudar antes do exercício</button>
+  <button class="study-toggle" onclick="toggleStudy(this)" data-open-label="🔼 Close study">📖 Study first (click here)</button>
   <div class="study-box">
     <div class="spotlight">
-      <h4>💡 Título da regra</h4>
-      <p>Explicação curta da gramática/vocabulário necessário para este exercício.</p>
+      <h4>💡 Short rule title</h4>
+      <p>Plain-English explanation of the grammar/vocab needed for this exercise.</p>
     </div>
   </div>
 </div>
 <div class="exercise-block" id="ex1">...</div>
 ```
-Place one of these immediately before an `.exercise-block`, closed by default (`.study-box` has no `open` class), so the learner studies the rule first and only then does the test. `.study-block`/`.study-toggle`/`.study-box` live in `shared.css`; `toggleStudy()` lives in `shared.js` — do not redefine. Not mandatory for every lesson — added to lessons 40–41 by explicit request; use judgement for future lessons with a clear per-section grammar/vocab rule worth studying first.
+Place one of these immediately before an `.exercise-block` (or before a canonical-template quiz section), closed by default (`.study-box` has no `open` class), so the learner studies the rule first and only then does the test. `.study-block`/`.study-toggle`/`.study-box` live in `shared.css`; `toggleStudy()` lives in `shared.js` — do not redefine.
+
+**Now applied to ALL 41 lessons** (as of 2026-07-16) — this is a standard part of every lesson, not optional. New lessons should include one from the start.
+
+Content requirements (all boxes, all lessons):
+- **English, plain/ELI5 language** — no jargon, explain like to a total beginner. Button label is always exactly `📖 Study first (click here)` / `data-open-label="🔼 Close study"` (do not use the older Portuguese "📖 Estudar antes do exercício" / "🔼 Fechar estudo" labels — fully retired).
+- **Self-sufficient** — don't just restate the general grammar rule; explicitly walk through every question/blank/pair/photo in the exercise that follows, with the correct answer and a short reason, so a learner could answer everything correctly from the study box alone.
+- **Writing/composition exercises** with no single correct answer get a full copy-and-adapt model answer instead of an answer key (see lesson-41 Section 4 for the pattern).
+- For canonical-template lessons (1–29, always-visible Portuguese `.rule-card` sections before one quiz), leave the rule-cards untouched — add one study box directly before the quiz/exercise block only.
+- For quick-exercise-template lessons (30–41), add one study box before each individual exercise section.
 
 ### FITB (fill in the blank)
 ```html
@@ -575,7 +584,22 @@ for i, page in enumerate(doc):
 ```
 - `qlmanage -t -s 2000 -o /tmp file.pdf` (macOS Quick Look) also works as a fallback for page 1 only, but PyMuPDF (`fitz`) handles *all* pages and is the preferred tool.
 - Use `sips -c H W --cropOffset Y X in.png --out crop.png` to zoom into sub-regions of a busy image before viewing, if needed (note: crop offset args are `Y X`, not `X Y`, based on observed sips behavior).
-- **Never embed the scanned worksheet image itself as a site asset** — this codebase has zero image-asset precedent (only 3 PWA icons exist, no lesson ever links an external image). Instead, re-author picture-matching exercises as short **descriptive Portuguese captions** per numbered item (e.g. "Está sentada a uma máquina de escrever, com as mãos sobre as teclas.") paired with a fill-in-the-blank or dropdown for the target word/phrase. This keeps the lesson self-contained, on-brand, and adds bonus reading practice. See lesson-38 for a worked example.
+- **Embedding real worksheet photos (deliberate, narrow exception)**: as of lesson 40, this codebase DOES contain real image assets, extracted directly from the source PDF, when a picture-matching exercise is only solvable by seeing the actual photo (e.g. matching a numbered photo to a profession by what the person is wearing/holding). Use PyMuPDF's raw image extraction (not page rendering) to pull just the embedded image, not the whole page:
+  ```python
+  import fitz
+  doc = fitz.open('file.pdf')
+  for i, page in enumerate(doc):
+      for img in page.get_images(full=True):
+          xref = img[0]
+          base = doc.extract_image(xref)
+          open(f'/tmp/pdf_images/p{i}_img{xref}.{base["ext"]}', 'wb').write(base["image"])
+  ```
+  Save the cropped/relevant image(s) into the repo's `images/` directory (created for this purpose) with a descriptive name like `lesson-NN-fotos-<topic>.jpg`, reference them with a plain `<img src="images/...">` tag (add a `.photo-grid-wrap`-style wrapper inline in the lesson's `<style>` for layout), and **register the new file(s) in `sw.js` `PRECACHE_URLS`** for offline support.
+  - Only extract the specific photo(s) actually required to answer the question — never the whole worksheet page, decorative logos, or unrelated images.
+  - Cross-check the correct answer key against any handwritten student answers visible in the original PDF render (page render, not the raw image) — invented/guessed answers for picture-based items are unreliable; verify against the source.
+  - For everything else — worksheets whose content can be **fully and accurately reproduced as text** (tables, word lists, job ads, template diagrams) — still prefer the older approach below (descriptive captions, no image asset) since it's simpler and keeps the lesson self-contained.
+  - For purely decorative or non-essential worksheet images (workplace-matching template art, vocab-table screenshots, etc.), do NOT embed them — text already captures the needed content.
+- **Descriptive-caption alternative (default, no image needed)**: when a worksheet's picture content can be captured accurately in words, re-author picture-matching exercises as short **descriptive Portuguese captions** per numbered item (e.g. "Está sentada a uma máquina de escrever, com as mãos sobre as teclas.") paired with a fill-in-the-blank or dropdown for the target word/phrase. This keeps the lesson self-contained, on-brand, and adds bonus reading practice. See lesson-38 for a worked example.
 
 Shell path: `/sessions/bold-festive-ride/mnt/Lessons-Html/`
 File tool path: `/Users/admin.iman.sadrian/Documents/portugues class/Lessons-Html/`
