@@ -18007,5 +18007,185 @@ var VOCAB_DATA = [
         "en": "Expressions about tourism."
       }
     ]
+  },
+  {
+    "pt": "cara",
+    "en": "dear (formal letter greeting, feminine)",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Cara equipa de recrutamento,",
+        "en": "Dear recruitment team,"
+      }
+    ]
+  },
+  {
+    "pt": "recrutamento",
+    "en": "recruitment",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "A equipa de recrutamento.",
+        "en": "The recruitment team."
+      }
+    ]
+  },
+  {
+    "pt": "venho",
+    "en": "I come (formal letter opening)",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Venho por este meio candidatar-me.",
+        "en": "I am writing to apply."
+      }
+    ]
+  },
+  {
+    "pt": "meio",
+    "en": "means / way",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Venho por este meio.",
+        "en": "I am writing by this means."
+      }
+    ]
+  },
+  {
+    "pt": "candidatar",
+    "en": "to apply",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Quero candidatar-me à vaga.",
+        "en": "I want to apply for the position."
+      }
+    ]
+  },
+  {
+    "pt": "funcionário",
+    "en": "employee / officer",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "A vaga de funcionário.",
+        "en": "The employee position."
+      }
+    ]
+  },
+  {
+    "pt": "anunciada",
+    "en": "advertised (feminine)",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "A vaga anunciada pela Embaixada.",
+        "en": "The position advertised by the Embassy."
+      }
+    ]
+  },
+  {
+    "pt": "embaixada",
+    "en": "embassy",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "A Embaixada da Alemanha.",
+        "en": "The Embassy of Germany."
+      }
+    ]
+  },
+  {
+    "pt": "atendimento",
+    "en": "customer service / assistance",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Experiência em atendimento telefónico.",
+        "en": "Experience in phone customer service."
+      }
+    ]
+  },
+  {
+    "pt": "telefónico",
+    "en": "telephone (adjective)",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Atendimento telefónico.",
+        "en": "Telephone customer service."
+      }
+    ]
+  },
+  {
+    "pt": "tarefas",
+    "en": "tasks",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Tarefas administrativas.",
+        "en": "Administrative tasks."
+      }
+    ]
+  },
+  {
+    "pt": "administrativas",
+    "en": "administrative (feminine plural)",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Tarefas administrativas.",
+        "en": "Administrative tasks."
+      }
+    ]
+  },
+  {
+    "pt": "imediata",
+    "en": "immediate (feminine)",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Disponibilidade imediata.",
+        "en": "Immediate availability."
+      }
+    ]
+  },
+  {
+    "pt": "começar",
+    "en": "to start / begin",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Disponibilidade para começar a trabalhar.",
+        "en": "Availability to start working."
+      }
+    ]
+  },
+  {
+    "pt": "melhores",
+    "en": "best (plural)",
+    "lesson": "lesson-36-carta-apresentacao.html",
+    "lessonTitle": "Lição 36 — Carta de Apresentação",
+    "sentences": [
+      {
+        "pt": "Com os melhores cumprimentos.",
+        "en": "With best regards."
+      }
+    ]
   }
 ];
