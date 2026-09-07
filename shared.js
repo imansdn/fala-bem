@@ -9,6 +9,137 @@
 
 'use strict';
 
+/* ── BOTTOM APP NAV (mobile tab bar) ──────────────────────────
+ * Call once on page load (after the <nav class="bottom-nav"> markup
+ * exists in the DOM) to highlight the current page's tab.
+ * Each <a class="bn-item" data-page="index"> is matched against the
+ * current filename (e.g. index.html -> "index"). */
+function markActiveBottomNav() {
+  var nav = document.querySelector('.bottom-nav');
+  if (!nav) return;
+  var file = (location.pathname.split('/').pop() || 'index.html').replace('.html', '');
+  nav.querySelectorAll('.bn-item').forEach(function (item) {
+    item.classList.toggle('active', item.dataset.page === file);
+  });
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', markActiveBottomNav);
+} else {
+  markActiveBottomNav();
+}
+
+/* ── SCROLL-TO-TOP BUTTON (mobile app feel) ───────────────────
+ * Creates a floating round button once the DOM is ready — no
+ * markup needed in the page. Fades in after scrolling ~400px. */
+function initScrollTopBtn() {
+  if (document.querySelector('.scroll-top-btn')) return;
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'scroll-top-btn';
+  btn.setAttribute('aria-label', 'Voltar ao topo');
+  btn.textContent = '⬆';
+  document.body.appendChild(btn);
+  var shown = false;
+  function onScroll() {
+    var should = window.scrollY > 400;
+    if (should !== shown) {
+      shown = should;
+      btn.classList.toggle('visible', shown);
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  onScroll();
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initScrollTopBtn);
+} else {
+  initScrollTopBtn();
+}
+
+/* ── INSTALL APP BANNER (Add to Home Screen) ──────────────────
+ * Shows a dismissible bar prompting installation:
+ *  - Android/desktop Chrome/Edge: listens for `beforeinstallprompt`,
+ *    defers it, and triggers prompt() when the user taps "Instalar".
+ *  - iOS Safari has no such event; shows a one-time text hint
+ *    instead ("toque em Partilhar > Adicionar ao ecrã principal").
+ * Dismissal (or a completed install) is remembered in localStorage
+ * so the banner doesn't repeat on every visit. */
+(function initInstallBanner() {
+  var DISMISS_KEY = 'fb_install_dismissed_at';
+  var DISMISS_DAYS = 14;
+
+  function isStandalone() {
+    return window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true;
+  }
+  function recentlyDismissed() {
+    var t = localStorage.getItem(DISMISS_KEY);
+    if (!t) return false;
+    return (Date.now() - Number(t)) / 86400000 < DISMISS_DAYS;
+  }
+  function isIOS() {
+    return /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  }
+
+  function showBanner(html, onInstall) {
+    if (document.querySelector('.install-banner')) return;
+    var bar = document.createElement('div');
+    bar.className = 'install-banner';
+    bar.innerHTML =
+      '<span class="ib-icon">📲</span>' +
+      '<div class="ib-text"><strong>Instalar Fala Bem</strong>' + html + '</div>' +
+      (onInstall ? '<button type="button" class="ib-install">Instalar</button>' : '') +
+      '<button type="button" class="ib-dismiss" aria-label="Fechar">✕</button>';
+    document.body.appendChild(bar);
+    requestAnimationFrame(function () { bar.classList.add('visible'); });
+
+    function dismiss() {
+      bar.classList.remove('visible');
+      setTimeout(function () { bar.remove(); }, 250);
+      localStorage.setItem(DISMISS_KEY, String(Date.now()));
+    }
+    bar.querySelector('.ib-dismiss').addEventListener('click', dismiss);
+    if (onInstall) {
+      bar.querySelector('.ib-install').addEventListener('click', function () {
+        onInstall();
+        dismiss();
+      });
+    }
+  }
+
+  try {
+    if (isStandalone() || recentlyDismissed()) return;
+  } catch (e) { return; } // localStorage unavailable (e.g. file:// sandbox)
+
+  var deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    showBanner('Acesso rápido, offline, ecrã cheio.', function () {
+      if (deferredPrompt) deferredPrompt.prompt();
+      deferredPrompt = null;
+    });
+  });
+  window.addEventListener('appinstalled', function () {
+    localStorage.setItem(DISMISS_KEY, String(Date.now()));
+    var bar = document.querySelector('.install-banner');
+    if (bar) bar.remove();
+  });
+
+  // iOS Safari has no beforeinstallprompt — show a text hint instead,
+  // once the page has settled (avoids flashing on first paint).
+  if (isIOS()) {
+    setTimeout(function () {
+      if (!isStandalone() && !document.querySelector('.install-banner')) {
+        showBanner(' Toque em Partilhar <span aria-hidden="true">⬆️</span> e depois em "Adicionar ao ecrã principal".', null);
+      }
+    }, 4000);
+  }
+})();
+
 /* ── VOCAB-DATA LOADER ───────────────────────────────────────────
    Loads vocab-data.js once (if not already present) so any part of
    shared.js can look up Portuguese→English translations.           */

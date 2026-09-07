@@ -2693,6 +2693,10 @@ var VOCAB_DATA = [
       {
         "pt": "Antigamente os meus filhos viviam com os avós.",
         "en": "In the past, my children used to live with their grandparents."
+      },
+      {
+        "pt": "Antigamente, esta praça estava sempre cheia de carros.",
+        "en": "In the past, this square used to always be full of cars."
       }
     ]
   },
@@ -5969,6 +5973,10 @@ var VOCAB_DATA = [
       {
         "pt": "Vamos pintar o quarto no sábado.",
         "en": "We are going to paint the bedroom on Saturday."
+      },
+      {
+        "pt": "Quando a Carla tinha 17 anos pintava o cabelo de preto.",
+        "en": "When Carla was 17 she used to dye her hair black."
       }
     ]
   },
@@ -7145,6 +7153,10 @@ var VOCAB_DATA = [
       {
         "pt": "Usa óculos quando trabalha?",
         "en": "Do you wear glasses when you work?"
+      },
+      {
+        "pt": "Agora não usa óculos.",
+        "en": "Now she doesn't wear glasses."
       }
     ]
   },
@@ -7601,6 +7613,10 @@ var VOCAB_DATA = [
       {
         "pt": "Não havia telemóveis naquela época.",
         "en": "There were no mobile phones at that time."
+      },
+      {
+        "pt": "Naquela aldeia havia mais vacas do que pessoas.",
+        "en": "In that village there were more cows than people."
       }
     ]
   },
@@ -7649,6 +7665,14 @@ var VOCAB_DATA = [
       {
         "pt": "Ontem eu estava a tomar café quando encontrei a Ramila.",
         "en": "Yesterday I was having coffee when I met Ramila."
+      },
+      {
+        "pt": "Esta praça estava sempre cheia de carros.",
+        "en": "This square used to always be full of cars."
+      },
+      {
+        "pt": "Quando estava na aldeia sentia a falta do meu pequeno mundo da cidade.",
+        "en": "When I was in the village I missed my little world back in the city."
       }
     ]
   },
@@ -8705,6 +8729,10 @@ var VOCAB_DATA = [
       {
         "pt": "Eles gostam de cozinhar juntos.",
         "en": "They like cooking together."
+      },
+      {
+        "pt": "Agora os pais dela gostam da roupa que usa.",
+        "en": "Now her parents like the clothes she wears."
       }
     ]
   },
@@ -18185,6 +18213,1214 @@ var VOCAB_DATA = [
       {
         "pt": "Com os melhores cumprimentos.",
         "en": "With best regards."
+      }
+    ]
+  },
+  {
+    "pt": "quase",
+    "en": "almost",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Naquela altura, quase ninguém em Lisboa andava de bicicleta.",
+        "en": "At that time, almost nobody in Lisbon used to ride a bike."
+      }
+    ]
+  },
+  {
+    "pt": "diferentes",
+    "en": "different (plural)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As lojas de bairro são diferentes agora.",
+        "en": "The neighbourhood shops are different now."
+      }
+    ]
+  },
+  {
+    "pt": "juntas",
+    "en": "together (feminine plural)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas passavam mais tempo juntas.",
+        "en": "People used to spend more time together."
+      }
+    ]
+  },
+  {
+    "pt": "todo",
+    "en": "all / every (masc. singular)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Podiam fumar por todo o lado.",
+        "en": "They could smoke everywhere."
+      }
+    ]
+  },
+  {
+    "pt": "calor",
+    "en": "heat",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Fazia mais calor no verão.",
+        "en": "It used to be hotter in summer."
+      }
+    ]
+  },
+  {
+    "pt": "menos",
+    "en": "less / fewer",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A cidade era menos popular antigamente.",
+        "en": "The city used to be less popular in the past."
+      }
+    ]
+  },
+  {
+    "pt": "só",
+    "en": "only",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "O metro tinha só duas linhas.",
+        "en": "The metro only had two lines."
+      }
+    ]
+  },
+  {
+    "pt": "sentados",
+    "en": "seated (masculine plural)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Esta praça onde estamos sentados agora.",
+        "en": "This square where we are sitting now."
+      }
+    ]
+  },
+  {
+    "pt": "era",
+    "en": "was (imperfect of ser)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A cidade não era tão popular como agora.",
+        "en": "The city wasn't as popular as it is now."
+      },
+      {
+        "pt": "Quando a Carla tinha 17 anos era teimosa.",
+        "en": "When Carla was 17 she was stubborn."
+      }
+    ]
+  },
+  {
+    "pt": "vinham",
+    "en": "used to come (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Não vinham tantos turistas a Lisboa como agora.",
+        "en": "As many tourists didn't use to come to Lisbon as now."
+      }
+    ]
+  },
+  {
+    "pt": "viajavam",
+    "en": "used to travel (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas não viajavam tanto.",
+        "en": "People didn't use to travel as much."
+      }
+    ]
+  },
+  {
+    "pt": "fazia",
+    "en": "used to do / make (he/she/it)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Toda a gente fazia compras nas praças.",
+        "en": "Everyone used to shop in the squares."
+      }
+    ]
+  },
+  {
+    "pt": "tinha",
+    "en": "used to have / had (imperfect of ter)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora tem vida. Antes não tinha.",
+        "en": "Now it has life. Before, it didn't."
+      },
+      {
+        "pt": "Quando a Carla tinha 17 anos tinha o cabelo comprido.",
+        "en": "When Carla was 17 she had long hair."
+      }
+    ]
+  },
+  {
+    "pt": "iam",
+    "en": "used to go (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas iam para casa de carro ou de barco.",
+        "en": "People used to go home by car or by boat."
+      }
+    ]
+  },
+  {
+    "pt": "eram",
+    "en": "were (imperfect of ser, plural)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas eram iguais?",
+        "en": "Were people the same?"
+      }
+    ]
+  },
+  {
+    "pt": "passavam",
+    "en": "used to spend (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas passavam mais tempo juntas.",
+        "en": "People used to spend more time together."
+      }
+    ]
+  },
+  {
+    "pt": "vestiam-se",
+    "en": "used to dress (themselves)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Vestiam-se de uma maneira diferente.",
+        "en": "They used to dress differently."
+      }
+    ]
+  },
+  {
+    "pt": "podiam",
+    "en": "used to be able to / could (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Podiam fumar por todo o lado.",
+        "en": "They could smoke everywhere."
+      }
+    ]
+  },
+  {
+    "pt": "viajava",
+    "en": "used to travel (I / he/she/it)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Eu viajava muito antigamente.",
+        "en": "I used to travel a lot in the past."
+      }
+    ]
+  },
+  {
+    "pt": "viajavas",
+    "en": "used to travel (you, informal)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Tu viajavas muito?",
+        "en": "Did you use to travel a lot?"
+      }
+    ]
+  },
+  {
+    "pt": "viajávamos",
+    "en": "used to travel (we)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Nós viajávamos muito juntos.",
+        "en": "We used to travel a lot together."
+      }
+    ]
+  },
+  {
+    "pt": "fazias",
+    "en": "used to do / make (you, informal)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Tu fazias muitas compras?",
+        "en": "Did you use to do a lot of shopping?"
+      }
+    ]
+  },
+  {
+    "pt": "fazíamos",
+    "en": "used to do / make (we)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Nós fazíamos compras nas praças.",
+        "en": "We used to shop in the squares."
+      }
+    ]
+  },
+  {
+    "pt": "o comércio",
+    "en": "commerce / trade",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Nadia fala sobre o comércio, os hábitos, os transportes, o turismo e o clima.",
+        "en": "Nadia talks about commerce, habits, transport, tourism and the weather."
+      }
+    ]
+  },
+  {
+    "pt": "a alimentação",
+    "en": "food / diet",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A entrevista não fala sobre a alimentação.",
+        "en": "The interview doesn't talk about food."
+      }
+    ]
+  },
+  {
+    "pt": "os hábitos",
+    "en": "habits",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Os hábitos das pessoas mudaram com o tempo.",
+        "en": "People's habits have changed over time."
+      }
+    ]
+  },
+  {
+    "pt": "os transportes",
+    "en": "transport",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Os transportes também mudaram em Lisboa.",
+        "en": "Transport in Lisbon has also changed."
+      }
+    ]
+  },
+  {
+    "pt": "o turismo",
+    "en": "tourism",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "O turismo em Lisboa cresceu muito.",
+        "en": "Tourism in Lisbon has grown a lot."
+      }
+    ]
+  },
+  {
+    "pt": "os preços",
+    "en": "prices",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A entrevista não fala sobre os preços.",
+        "en": "The interview doesn't talk about prices."
+      }
+    ]
+  },
+  {
+    "pt": "o clima",
+    "en": "climate / weather",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "O clima também mudou um pouco.",
+        "en": "The climate has also changed a little."
+      }
+    ]
+  },
+  {
+    "pt": "Compare o passado com o presente: entrevista sobre como Lisboa mudou",
+    "en": "Compare the past with the present: an interview about how Lisbon has changed",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Compare o passado com o presente: entrevista sobre como Lisboa mudou",
+        "en": "Compare the past with the present: an interview about how Lisbon has changed"
+      }
+    ]
+  },
+  {
+    "pt": "praça",
+    "en": "square (town/city)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Esta praça onde estamos sentados agora.",
+        "en": "This square where we are sitting now."
+      }
+    ]
+  },
+  {
+    "pt": "carros",
+    "en": "cars",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Antigamente, esta praça estava sempre cheia de carros.",
+        "en": "In the past, this square was always full of cars."
+      }
+    ]
+  },
+  {
+    "pt": "cafés",
+    "en": "cafés",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora a praça tem pessoas, cafés e restaurantes.",
+        "en": "Now the square has people, cafés and restaurants."
+      }
+    ]
+  },
+  {
+    "pt": "mudaram",
+    "en": "changed (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Muitas coisas mudaram desde que veio para cá.",
+        "en": "Many things have changed since you came here."
+      }
+    ]
+  },
+  {
+    "pt": "claro",
+    "en": "of course / clearly",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Sim, claro.",
+        "en": "Yes, of course."
+      }
+    ]
+  },
+  {
+    "pt": "cheia",
+    "en": "full (feminine)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A praça estava sempre cheia de carros.",
+        "en": "The square was always full of cars."
+      }
+    ]
+  },
+  {
+    "pt": "estacionamento",
+    "en": "parking",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Havia um enorme parque de estacionamento aqui.",
+        "en": "There used to be an enormous parking lot here."
+      }
+    ]
+  },
+  {
+    "pt": "restaurantes",
+    "en": "restaurants",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora a praça tem pessoas, cafés e restaurantes.",
+        "en": "Now the square has people, cafés and restaurants."
+      }
+    ]
+  },
+  {
+    "pt": "lojas",
+    "en": "shops",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Ainda há lojas de bairro.",
+        "en": "There are still neighbourhood shops."
+      }
+    ]
+  },
+  {
+    "pt": "ponte",
+    "en": "bridge",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Hoje em dia, podem também atravessar a ponte de comboio.",
+        "en": "Nowadays, they can also cross the bridge by train."
+      }
+    ]
+  },
+  {
+    "pt": "coisas",
+    "en": "things",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As coisas mudaram bastante.",
+        "en": "Things have changed quite a lot."
+      }
+    ]
+  },
+  {
+    "pt": "altura",
+    "en": "time / point in time",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Naquela altura, Lisboa não era tão popular.",
+        "en": "At that time, Lisbon wasn't so popular."
+      }
+    ]
+  },
+  {
+    "pt": "diferente",
+    "en": "different (singular)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "E o que mais era diferente?",
+        "en": "And what else was different?"
+      }
+    ]
+  },
+  {
+    "pt": "rio",
+    "en": "river",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas vivem do outro lado do rio.",
+        "en": "People live on the other side of the river."
+      }
+    ]
+  },
+  {
+    "pt": "enorme",
+    "en": "huge / enormous",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Havia um enorme parque de estacionamento aqui.",
+        "en": "There used to be an enormous parking lot here."
+      }
+    ]
+  },
+  {
+    "pt": "mercados",
+    "en": "markets",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Toda a gente fazia compras nas praças e nos mercados.",
+        "en": "Everyone used to shop in the squares and markets."
+      }
+    ]
+  },
+  {
+    "pt": "centros comerciais",
+    "en": "shopping malls",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Hoje em dia, as pessoas fazem compras nos centros comerciais.",
+        "en": "Nowadays, people shop in shopping malls."
+      }
+    ]
+  },
+  {
+    "pt": "veio",
+    "en": "came (you/he/she, simple past of vir)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando é que veio para Lisboa?",
+        "en": "When did you come to Lisbon?"
+      }
+    ]
+  },
+  {
+    "pt": "vim",
+    "en": "I came (simple past of vir)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando vim para cá havia menos turistas.",
+        "en": "When I came here there were fewer tourists."
+      }
+    ]
+  },
+  {
+    "pt": "turistas",
+    "en": "tourists",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Não vinham tantos turistas a Lisboa como agora.",
+        "en": "As many tourists didn't use to come to Lisbon as now."
+      }
+    ]
+  },
+  {
+    "pt": "popular",
+    "en": "popular",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A cidade era menos popular antigamente.",
+        "en": "The city used to be less popular in the past."
+      }
+    ]
+  },
+  {
+    "pt": "antes",
+    "en": "before",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Antes chovia mais no inverno.",
+        "en": "Before, it used to rain more in winter."
+      }
+    ]
+  },
+  {
+    "pt": "acha",
+    "en": "do you think (achar, formal you)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Acha que mudou também?",
+        "en": "Do you think it changed too?"
+      }
+    ]
+  },
+  {
+    "pt": "bastante",
+    "en": "quite a lot",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As coisas mudaram bastante.",
+        "en": "Things have changed quite a lot."
+      }
+    ]
+  },
+  {
+    "pt": "proibido",
+    "en": "forbidden",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora é proibido.",
+        "en": "Now it's forbidden."
+      }
+    ]
+  },
+  {
+    "pt": "ninguém",
+    "en": "nobody",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quase ninguém em Lisboa andava de bicicleta.",
+        "en": "Almost nobody in Lisbon used to ride a bike."
+      }
+    ]
+  },
+  {
+    "pt": "andam",
+    "en": "ride / walk (they, present of andar)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Acha que as pessoas andam de bicicleta?",
+        "en": "Do you think people ride bikes?"
+      }
+    ]
+  },
+  {
+    "pt": "bicicletas",
+    "en": "bicycles",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Em Amesterdão ou Pequim há mais bicicletas.",
+        "en": "In Amsterdam or Beijing there are more bicycles."
+      }
+    ]
+  },
+  {
+    "pt": "chovia",
+    "en": "it used to rain (imperfect of chover)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Antes chovia mais no inverno.",
+        "en": "Before, it used to rain more in winter."
+      }
+    ]
+  },
+  {
+    "pt": "inverno",
+    "en": "winter",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Antes chovia mais no inverno.",
+        "en": "Before, it used to rain more in winter."
+      }
+    ]
+  },
+  {
+    "pt": "iguais",
+    "en": "the same / equal",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "E as pessoas? Eram iguais?",
+        "en": "And people? Were they the same?"
+      }
+    ]
+  },
+  {
+    "pt": "tudo",
+    "en": "everything",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Tudo muda, as pessoas também.",
+        "en": "Everything changes, people too."
+      }
+    ]
+  },
+  {
+    "pt": "conversavam",
+    "en": "used to talk / chat (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas conversavam mais.",
+        "en": "People used to talk more."
+      }
+    ]
+  },
+  {
+    "pt": "fumavam",
+    "en": "used to smoke (they)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "E fumavam mais!",
+        "en": "And they used to smoke more!"
+      }
+    ]
+  },
+  {
+    "pt": "bares",
+    "en": "bars",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Podiam fumar por todo o lado — nos cafés, restaurantes, bares.",
+        "en": "They could smoke everywhere — in cafés, restaurants, bars."
+      }
+    ]
+  },
+  {
+    "pt": "viajar",
+    "en": "to travel",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas não viajavam tanto.",
+        "en": "People didn't use to travel as much."
+      }
+    ]
+  },
+  {
+    "pt": "ir",
+    "en": "to go",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "As pessoas iam para casa de carro ou de barco.",
+        "en": "People used to go home by car or by boat."
+      }
+    ]
+  },
+  {
+    "pt": "ser",
+    "en": "to be (permanent/identity)",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A cidade não era tão popular como agora.",
+        "en": "The city wasn't as popular as it is now."
+      }
+    ]
+  },
+  {
+    "pt": "ter",
+    "en": "to have",
+    "lesson": "lesson-42-descricao-lugares-passado.html",
+    "lessonTitle": "Lição 42 — Descrição de Lugares: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora tem vida. Antes não tinha.",
+        "en": "Now it has life. Before, it didn't."
+      }
+    ]
+  },
+  {
+    "pt": "morar",
+    "en": "to live / reside",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Gábor é húngaro e mora em Budapeste.",
+        "en": "Gábor is Hungarian and lives in Budapest."
+      }
+    ]
+  },
+  {
+    "pt": "ouvir",
+    "en": "to hear / listen to",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Faça frases sobre si. Use o verbo ouvir.",
+        "en": "Write sentences about yourself. Use the verb 'to hear/listen'."
+      }
+    ]
+  },
+  {
+    "pt": "saber",
+    "en": "to know (a fact/how to)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Não sabia... Agora sei.",
+        "en": "I didn't know... Now I know."
+      }
+    ]
+  },
+  {
+    "pt": "viver",
+    "en": "to live",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A minha avó vivia numa pequena aldeia.",
+        "en": "My grandmother lived in a small village."
+      }
+    ]
+  },
+  {
+    "pt": "usava",
+    "en": "used to wear / use (imperfect of usar)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando a Carla tinha 17 anos usava óculos.",
+        "en": "When Carla was 17 she used to wear glasses."
+      }
+    ]
+  },
+  {
+    "pt": "tem",
+    "en": "has (present of ter)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora não tem o cabelo comprido.",
+        "en": "Now she doesn't have long hair."
+      }
+    ]
+  },
+  {
+    "pt": "pintava",
+    "en": "used to dye/paint (imperfect of pintar)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Pintava o cabelo de preto.",
+        "en": "She used to dye her hair black."
+      }
+    ]
+  },
+  {
+    "pt": "pinta",
+    "en": "dyes/paints (present of pintar)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora não pinta o cabelo.",
+        "en": "Now she doesn't dye her hair."
+      }
+    ]
+  },
+  {
+    "pt": "ia",
+    "en": "used to go (imperfect of ir)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Ia para a escola de botas.",
+        "en": "She used to go to school in boots."
+      }
+    ]
+  },
+  {
+    "pt": "vai",
+    "en": "goes (present of ir)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora não vai de botas.",
+        "en": "Now she doesn't go in boots."
+      }
+    ]
+  },
+  {
+    "pt": "gostavam",
+    "en": "used to like (imperfect of gostar)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Os pais dela não gostavam da roupa que usava.",
+        "en": "Her parents didn't use to like the clothes she wore."
+      }
+    ]
+  },
+  {
+    "pt": "é",
+    "en": "is (present of ser)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Agora não é teimosa.",
+        "en": "Now she isn't stubborn."
+      }
+    ]
+  },
+  {
+    "pt": "teimosa",
+    "en": "stubborn (feminine)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando a Carla tinha 17 anos era teimosa.",
+        "en": "When Carla was 17 she was stubborn."
+      }
+    ]
+  },
+  {
+    "pt": "passava",
+    "en": "used to spend (time) (imperfect of passar)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Passava sempre os verões no campo.",
+        "en": "I always used to spend the summers in the countryside."
+      }
+    ]
+  },
+  {
+    "pt": "vivia",
+    "en": "used to live (imperfect of viver)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A minha avó vivia numa pequena aldeia.",
+        "en": "My grandmother used to live in a small village."
+      }
+    ]
+  },
+  {
+    "pt": "podia",
+    "en": "used to be able to / could (imperfect of poder)",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Na aldeia não podia brincar com outras crianças.",
+        "en": "In the village I couldn't play with other children."
+      }
+    ]
+  },
+  {
+    "pt": "uma fotografia antiga",
+    "en": "an old photo",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A Verónica está a ver uma fotografia antiga da amiga, a Carla.",
+        "en": "Verónica is looking at an old photo of her friend Carla."
+      }
+    ]
+  },
+  {
+    "pt": "o cabelo comprido",
+    "en": "long hair",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando a Carla tinha 17 anos tinha o cabelo comprido.",
+        "en": "When Carla was 17 she had long hair."
+      }
+    ]
+  },
+  {
+    "pt": "o cabelo de preto",
+    "en": "hair dyed black",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Pintava o cabelo de preto.",
+        "en": "She used to dye her hair black."
+      }
+    ]
+  },
+  {
+    "pt": "ir para a escola de botas",
+    "en": "to go to school in boots",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Ia para a escola de botas.",
+        "en": "She used to go to school in boots."
+      }
+    ]
+  },
+  {
+    "pt": "não gostavam da roupa",
+    "en": "they didn't like the clothes",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Os pais dela não gostavam da roupa que usava.",
+        "en": "Her parents didn't like the clothes she wore."
+      }
+    ]
+  },
+  {
+    "pt": "passava os verões no campo",
+    "en": "used to spend the summers in the countryside",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando era pequeno, passava sempre os verões no campo.",
+        "en": "When I was little, I always used to spend the summers in the countryside."
+      }
+    ]
+  },
+  {
+    "pt": "uma pequena aldeia",
+    "en": "a small village",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A minha avó vivia numa pequena aldeia.",
+        "en": "My grandmother lived in a small village."
+      }
+    ]
+  },
+  {
+    "pt": "mais vacas do que pessoas",
+    "en": "more cows than people",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Naquela aldeia havia mais vacas do que pessoas.",
+        "en": "In that village there were more cows than people."
+      }
+    ]
+  },
+  {
+    "pt": "sentia a falta de",
+    "en": "I missed / felt the lack of",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando estava na aldeia sentia a falta do meu pequeno mundo da cidade.",
+        "en": "When I was in the village I missed my little world back in the city."
+      }
+    ]
+  },
+  {
+    "pt": "tenho muitas saudades",
+    "en": "I miss it/them a lot",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Já não posso passar o verão lá. E tenho muitas saudades daquela casa no campo.",
+        "en": "I can no longer spend the summer there. And I really miss that house in the countryside."
+      }
+    ]
+  },
+  {
+    "pt": "óculos",
+    "en": "glasses",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Quando a Carla tinha 17 anos usava óculos.",
+        "en": "When Carla was 17 she used to wear glasses."
+      }
+    ]
+  },
+  {
+    "pt": "criança",
+    "en": "child",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Mas eu era uma criança da cidade.",
+        "en": "But I was a city child."
+      }
+    ]
+  },
+  {
+    "pt": "aldeia",
+    "en": "village",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "A minha avó vivia numa pequena aldeia.",
+        "en": "My grandmother lived in a small village."
+      }
+    ]
+  },
+  {
+    "pt": "floresta",
+    "en": "forest",
+    "lesson": "lesson-43-descricao-pessoas-passado.html",
+    "lessonTitle": "Lição 43 — Descrição de Pessoas: Passado e Presente",
+    "sentences": [
+      {
+        "pt": "Perto da aldeia havia um rio e uma floresta.",
+        "en": "Near the village there was a river and a forest."
       }
     ]
   }

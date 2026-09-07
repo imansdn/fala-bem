@@ -15,6 +15,7 @@ Usage:
     python3 build-data.py            # regenerate + validate + bump cache version
     python3 build-data.py --check    # validate only, don't write anything
 """
+import glob
 import json
 import re
 import sys
@@ -24,6 +25,14 @@ VOCAB_JS = 'vocab-data.js'
 LESSONS_JS = 'lessons-data.js'
 LESSONS_JSON = 'lessons.json'
 SW_JS = 'sw.js'
+
+# Per-lesson content files: lesson-XX-*.json is the source of truth for a
+# lesson's texts/exercises/answers/vocab (portable to any future platform,
+# e.g. a native mobile app). lesson-XX-*.js is auto-generated from it here,
+# exposing `var LESSON_DATA = {...}` so lesson-XX-*.html can load it with a
+# plain <script src> tag (works over file:// and http://, no fetch/CORS
+# issues). See AGENT.md -> "Content Portability" for the authoring rule.
+LESSON_CONTENT_JSON_GLOB = 'lesson-*.json'
 
 
 def load_vocab():
@@ -68,6 +77,53 @@ def validate_lessons(lessons_data, lessons_json):
     return errors
 
 
+def load_lesson_content_files():
+    """Return {json_path: data} for every lesson-XX-*.json content file."""
+    files = sorted(glob.glob(LESSON_CONTENT_JSON_GLOB))
+    return {path: json.load(open(path, encoding='utf-8')) for path in files}
+
+
+def validate_lesson_content(path, data):
+    errors = []
+    prefix = f'{path}: '
+    if not isinstance(data.get('sections'), list):
+        errors.append(prefix + 'missing "sections" array')
+        return errors
+    for i, section in enumerate(data['sections']):
+        stype = section.get('type')
+        if not stype:
+            errors.append(prefix + f'section {i}: missing "type"')
+            continue
+        if stype == 'exercise' and not section.get('kind'):
+            errors.append(prefix + f'section {i}: exercise missing "kind"')
+        if stype == 'exercise' and section.get('kind') == 'photo-choice':
+            if 'correct' not in section:
+                errors.append(prefix + f'section {i}: photo-choice missing "correct"')
+        # any blank with an answer must not be empty
+        for key in ('lines', 'segments'):
+            segs_list = section.get(key)
+            if not segs_list:
+                continue
+            groups = segs_list if key == 'lines' else [segs_list]
+            for line in groups:
+                for seg in line:
+                    blank = seg.get('blank')
+                    if blank and not blank.get('readonly') and not blank.get('answer'):
+                        errors.append(prefix + f'section {i}: blank missing "answer"')
+    return errors
+
+
+def write_lesson_content_js(path, data):
+    out_path = path[:-len('.json')] + '.js'
+    body = json.dumps(data, ensure_ascii=False, indent=2)
+    out = ('/* ' + out_path + ' — auto-generated from ' + path + ' */\n'
+           '/* Load via <script src="' + out_path + '"> — works over file:// and http:// */\n'
+           'var LESSON_DATA = ' + body + ';\n')
+    with open(out_path, 'w', encoding='utf-8') as f:
+        f.write(out)
+    return out_path
+
+
 def write_vocab_js(data):
     body = json.dumps(data, ensure_ascii=False, indent=2)
     out = ('/* vocab-data.js — auto-generated from vocab-data.json */\n'
@@ -104,8 +160,11 @@ def main():
     vocab = load_vocab()
     lessons_data = load_lessons_data()
     lessons_json = json.load(open(LESSONS_JSON, encoding='utf-8'))
+    lesson_content = load_lesson_content_files()
 
     errors = validate_vocab(vocab) + validate_lessons(lessons_data, lessons_json)
+    for path, data in lesson_content.items():
+        errors += validate_lesson_content(path, data)
     if errors:
         print(f'Found {len(errors)} issue(s):')
         for e in errors:
@@ -123,6 +182,10 @@ def main():
 
     write_lessons_json(lessons_data)
     print(f'Wrote {LESSONS_JSON} ({len(lessons_data)} entries)')
+
+    for path, data in lesson_content.items():
+        out_path = write_lesson_content_js(path, data)
+        print(f'Wrote {out_path} (from {path})')
 
     if not no_bump:
         bump_cache_version()

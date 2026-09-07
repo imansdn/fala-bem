@@ -451,5 +451,27 @@ var LESSONS_DATA = [
     "types": "Gramática",
     "badgeClass": "type-grammar",
     "date": "2026-07-14"
+  },
+  {
+    "num": 42,
+    "href": "lesson-42-descricao-lugares-passado.html",
+    "title": "Descrição de Lugares — Passado e Presente",
+    "topic": "Gramática",
+    "description": "Entrevista sobre como Lisboa mudou: identifique temas, complete o texto com as palavras da caixa e pratique a conjugação do pretérito imperfeito.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-07-16"
+  },
+  {
+    "num": 43,
+    "href": "lesson-43-descricao-pessoas-passado.html",
+    "title": "Descrição de Pessoas — Passado e Presente",
+    "topic": "Gramática",
+    "description": "Compare a Carla aos 17 anos com a Carla de hoje, escreva frases pessoais e complete o texto de Gábor sobre a infância na aldeia — pretérito imperfeito vs. presente.",
+    "level": "A2",
+    "types": "Gramática",
+    "badgeClass": "type-grammar",
+    "date": "2026-07-17"
   }
 ];

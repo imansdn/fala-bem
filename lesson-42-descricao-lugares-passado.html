@@ -1,0 +1,409 @@
+<!--
+  LESSON: Descrição de Lugares — Como Era Esta Cidade Antigamente?
+  NUMBER: 42
+  TOPIC: Gramática
+  LEVEL: A2
+  SOURCE: CESAE Digital — "Como era esta cidade antigamente?" (entrevista com Nadia Bentahar, Praça do Comércio, Lisboa)
+  CREATED: 2026-07-16
+  AUTHOR: Claude (Anthropic)
+-->
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Lição 42 — Descrição de Lugares: Passado e Presente · Fala Bem 🇵🇹</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#34495e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <style>
+    .lesson-header { background: linear-gradient(135deg, #34495e 0%, #212f3d 100%); color: white; padding: 48px 24px 36px; text-align: center; }
+    .lesson-header .crumb { font-size:0.8rem; opacity:0.7; margin-bottom:10px; }
+    .lesson-header h1 { font-family:'Nunito',sans-serif; font-size:clamp(1.8rem,4vw,2.6rem); margin-bottom:10px; }
+    .lesson-header .sub { font-size:1rem; opacity:0.85; margin-bottom:18px; }
+    .badges { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+    .badge { padding:4px 14px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:1px; background:rgba(255,255,255,0.2); }
+    .back-link { display:inline-block; margin-top:18px; color:rgba(255,255,255,0.8); text-decoration:none; font-size:0.88rem; }
+    .back-link:hover { color:white; }
+
+    .container { max-width:900px; margin:0 auto; padding:40px 20px 60px; }
+    .section { background:var(--surface); border-radius:14px; padding:32px; margin-bottom:28px; box-shadow:0 2px 12px rgba(0,0,0,0.05); }
+    .section-title { font-family:'Nunito',sans-serif; font-size:1.4rem; color:var(--primary); margin-bottom:16px; display:flex; align-items:center; gap:10px; }
+    .section-title::after { content:''; flex:1; height:2px; background:var(--border); }
+    .exercise-block { background:var(--bg); border-radius:10px; padding:24px; margin-top:16px; border:1.5px solid var(--border); }
+    .check-btn { margin-top:16px; background:#34495e; color:white; border:none; border-radius:8px; padding:10px 24px; font-family:'Open Sans',sans-serif; font-size:1rem; font-weight:700; cursor:pointer; transition:background 0.2s; }
+    .check-btn:hover { background:#212f3d; }
+    .spotlight { background:#fff8e1; border-left:4px solid var(--accent); border-radius:0 10px 10px 0; padding:18px 22px; margin:16px 0; }
+    .spotlight h4 { font-weight:700; color:#7d5800; margin-bottom:6px; font-size:1rem; }
+    .spotlight p { font-size:0.95rem; color:#5d4200; }
+    .ti-row{display:flex;align-items:baseline;gap:6px;margin-bottom:12px;font-size:0.98rem;flex-wrap:wrap;}
+    .ti-bullet{color:var(--primary);flex-shrink:0;}
+    .ti-inp:focus{border-bottom-color:#34495e;}
+
+    .photo-caption { display:flex; gap:16px; flex-wrap:wrap; margin:14px 0; }
+    .photo-caption .pc-card { flex:1; min-width:220px; background:#fff; border:1px solid var(--border); border-radius:10px; padding:14px 16px; }
+    .photo-caption .pc-label { font-weight:700; font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; margin-bottom:6px; color:var(--text-muted); }
+    .photo-caption .pc-text { font-size:.93rem; line-height:1.6; }
+
+    .dialogue-box { background:#f9f5fe; border-radius:10px; padding:20px 22px; line-height:2; font-size:.97rem; }
+    .dialogue-box .sp { font-weight:700; color:var(--primary); }
+    .dialogue-box mark.verbform { background:#ffe9a8; color:#5d4200; padding:0 3px; border-radius:3px; font-weight:700; }
+    .word-bank { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 18px; }
+    .word-bank span { background:#fff; border:1.5px solid var(--h-color); color:var(--h-color); border-radius:20px; padding:4px 14px; font-size:.88rem; font-weight:700; }
+
+    .topic-chips { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0; }
+    .topic-chip { cursor:pointer; user-select:none; background:#fff; border:2px solid var(--border); border-radius:20px; padding:8px 18px; font-size:.92rem; font-weight:600; transition:.15s; }
+    .topic-chip:hover { border-color:var(--h-color); }
+    .topic-chip.selected { background:var(--h-color); border-color:var(--h-color); color:#fff; }
+    .topic-chip.correct { background:var(--success); border-color:var(--success); color:#fff; }
+    .topic-chip.wrong { background:var(--primary-light); border-color:var(--primary-light); color:#fff; }
+
+    .conj-table-wrap { overflow-x:auto; margin-top:10px; }
+    table.conj-table { width:100%; border-collapse:collapse; font-size:.9rem; min-width:640px; }
+    table.conj-table th { background:#34495e; color:#fff; padding:.6rem .5rem; text-align:center; font-size:.82rem; }
+    table.conj-table td { border:1px solid var(--border); padding:.4rem; text-align:center; }
+    table.conj-table td.inf-cell { font-weight:700; background:#f4f6f7; text-align:left; padding-left:.8rem; }
+    table.conj-table td.na-cell { background:#d7dbdd; color:#7b7d7d; }
+    table.conj-table input.conj-inp { width:100%; box-sizing:border-box; border:1.5px solid var(--border); border-radius:6px; padding:.35rem; font-size:.9rem; text-align:center; font-family:'Open Sans',sans-serif; }
+    table.conj-table input.conj-inp:focus { border-color:#34495e; outline:none; }
+    table.conj-table input.conj-inp.correct { border-color:var(--success); background:#eaf6f0; color:var(--success); }
+    table.conj-table input.conj-inp.wrong { border-color:var(--primary-light); background:#fdecea; color:var(--primary-light); }
+    table.conj-table input.conj-inp[readonly] { background:#fff8e1; border-color:#e0c46c; color:#5d4200; font-weight:700; }
+  </style>
+</head>
+<body>
+<div class="lesson-header">
+  <a href="index.html" class="back-link">← Voltar ao índice</a>
+  <div class="crumb">📚 CESAE Digital — Como era esta cidade antigamente?</div>
+  <h1>Descrição de Lugares — Passado e Presente</h1>
+  <p class="sub">Compare o passado com o presente: entrevista sobre como Lisboa mudou</p>
+  <div class="badges">
+    <span class="badge">Lição 42</span>
+    <span class="badge">A2</span>
+    <span class="badge">Gramática</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section">
+    <h2 class="section-title">📷 Como era esta cidade antigamente?</h2>
+    <p style="color:var(--text-muted);font-size:.93rem;margin-bottom:6px;">Duas fotografias mostram a mesma praça no centro de Lisboa — a Praça do Comércio — em duas épocas diferentes. Uma é antiga (a preto e branco, cheia de carros estacionados); a outra é atual (colorida, com pessoas, cafés e o rio Tejo ao fundo).</p>
+    <div class="photo-caption">
+      <div class="pc-card">
+        <div class="pc-label">📸 Fotografia antiga</div>
+        <div class="pc-text">A praça <strong>estava</strong> cheia de carros. Havia um enorme parque de estacionamento. Não tinha esplanadas nem vida de rua.</div>
+      </div>
+      <div class="pc-card">
+        <div class="pc-label">📸 Fotografia atual</div>
+        <div class="pc-text">Agora a praça <strong>tem</strong> pessoas, cafés e restaurantes. Já não há carros estacionados — tem vida!</div>
+      </div>
+    </div>
+    <p style="font-size:.93rem;color:var(--text-muted)">Nadia Bentahar é marroquina. Mudou-se para Lisboa em 1998 e trabalha numa universidade como professora de português. Na entrevista abaixo, ela fala sobre como a cidade mudou desde que chegou.</p>
+  </div>
+
+  <!-- EXERCISE 1: Topics discussed -->
+  <div class="section">
+    <h2 class="section-title">1️⃣ Sobre que temas fala a Nadia?</h2>
+    <p style="color:var(--text-muted);font-size:.93rem;margin-bottom:4px;">Leia a entrevista completa na secção seguinte e depois clique em todos os temas que a Nadia menciona.</p>
+    <div class="study-block">
+      <button class="study-toggle" onclick="toggleStudy(this)" data-open-label="🔼 Close study">📖 Study first (click here)</button>
+      <div class="study-box">
+        <div class="spotlight">
+          <h4>🔎 Scanning a text for topics</h4>
+          <p>You don't need to understand every single word — just look for key nouns that signal a topic. For example, if you see "lojas", "mercados", "centros comerciais", that's the topic <strong>o comércio</strong> (commerce/shopping). If you see "metro", "carro", "barco", "ponte", "comboio", that's <strong>os transportes</strong> (transport).</p>
+          <p>Read once quickly just to spot these signal words, then go back and click the topic chips that match. The correct topics here are: <strong>o comércio, os hábitos, os transportes, o turismo, o clima</strong>. The interview never mentions food (a alimentação) or prices (os preços).</p>
+        </div>
+      </div>
+    </div>
+    <div class="exercise-block" id="topics-ex">
+      <div class="topic-chips">
+        <span class="topic-chip" data-topic="comercio">o comércio</span>
+        <span class="topic-chip" data-topic="alimentacao">a alimentação</span>
+        <span class="topic-chip" data-topic="habitos">os hábitos</span>
+        <span class="topic-chip" data-topic="transportes">os transportes</span>
+        <span class="topic-chip" data-topic="turismo">o turismo</span>
+        <span class="topic-chip" data-topic="precos">os preços</span>
+        <span class="topic-chip" data-topic="clima">o clima</span>
+      </div>
+      <button class="check-btn" onclick="checkTopics()">✔ Verificar</button>
+      <button class="btn-answer" onclick="showTopics()">👁 Ver respostas</button>
+      <button class="btn-clear" onclick="clearTopics()">✕ Limpar</button>
+      <div id="topics-result" class="result-msg" style="display:none"></div>
+    </div>
+  </div>
+
+  <!-- READING TEXT + EXERCISE 2: word bank FITB -->
+  <div class="section">
+    <h2 class="section-title">2️⃣ Complete a entrevista com as palavras da caixa</h2>
+    <p style="color:var(--text-muted);font-size:.93rem;margin-bottom:8px;">As palavras destacadas <mark class="verbform" style="padding:0 6px">assim</mark> são os verbos no pretérito imperfeito que vai usar no Exercício 3. Por agora, complete apenas os espaços numerados com uma palavra da caixa.</p>
+    <div class="word-bank">
+      <span>quase</span><span>diferentes</span><span>juntas</span><span>anos</span><span>todo</span><span>calor</span><span>menos</span><span>só</span><span>sentados</span>
+    </div>
+    <div class="dialogue-box fitb-block" id="fitb-42a">
+      <p><span class="sp">A:</span> Nadia, quando é que veio para Lisboa?<br>
+      <span class="sp">B:</span> Mudei-me para esta cidade em 1998.<br>
+      <span class="sp">A:</span> Já são muitos <input class="ti-inp" data-answer="anos" style="width:80px" placeholder="1"><sup>1</sup>! Muitas coisas mudaram desde que veio para cá, não foi?<br>
+      <span class="sp">B:</span> Sim, claro. Quando vim para cá havia menos turistas.<br>
+      <span class="sp">A:</span> Quer dizer que Lisboa naquela altura não <mark class="verbform">era</mark> tão popular como agora?<br>
+      <span class="sp">B:</span> Não sei. É certo que não <mark class="verbform">vinham</mark> tantos turistas a Lisboa como agora. Se calhar a cidade era <input class="ti-inp" data-answer="menos" style="width:80px" placeholder="2"><sup>2</sup> popular. Ou se calhar as pessoas não <mark class="verbform">viajavam</mark> tanto.<br>
+      <span class="sp">A:</span> O que é que mudou mais?<br>
+      <span class="sp">B:</span> Naquele tempo, toda a gente <mark class="verbform">fazia</mark> compras principalmente nas praças, nos mercados e em pequenas lojas. Hoje em dia, as pessoas fazem compras nos centros comerciais.<br>
+      <span class="sp">A:</span> Mas ainda há lojas de bairro.<br>
+      <span class="sp">B:</span> Há, mas menos. E são <input class="ti-inp" data-answer="diferentes" style="width:110px" placeholder="3"><sup>3</sup>. São mercearias indianas, brasileiras e chinesas. Antigamente, só <mark class="verbform">havia</mark> portuguesas.<br>
+      <span class="sp">A:</span> E o que mais era diferente?<br>
+      <span class="sp">B:</span> Esta praça onde estamos <input class="ti-inp" data-answer="sentados" style="width:110px" placeholder="4"><sup>4</sup> agora. Antigamente, <mark class="verbform">estava</mark> sempre cheia de carros. Havia um enorme parque de estacionamento aqui. Agora a praça tem pessoas, cafés, restaurantes. Agora tem vida. Antes não <mark class="verbform">tinha</mark>.</p>
+      <p>Os transportes também mudaram. Quando vim para cá, o metro tinha <input class="ti-inp" data-answer="só" style="width:70px" placeholder="5"><sup>5</sup> duas linhas. Agora tem quatro. As pessoas que trabalham em Lisboa e vivem do outro lado do rio <mark class="verbform">iam</mark> para casa de carro ou de barco. Hoje em dia, podem também atravessar a ponte de comboio.<br>
+      E, também, naquela altura, <input class="ti-inp" data-answer="quase" style="width:80px" placeholder="6"><sup>6</sup> ninguém em Lisboa <mark class="verbform">andava</mark> de bicicleta.<br>
+      <span class="sp">A:</span> E agora, acha que as pessoas andam de bicicleta?<br>
+      <span class="sp">B:</span> Claro. Está a ver aquela? É minha. Claro que em Amesterdão ou Pequim há mais bicicletas, mas as coisas mudaram bastante.<br>
+      <span class="sp">A:</span> E o tempo? Acha que mudou também?<br>
+      <span class="sp">B:</span> Acho que sim. Antes chovia mais no inverno. E fazia mais <input class="ti-inp" data-answer="calor" style="width:80px" placeholder="7"><sup>7</sup> no verão.<br>
+      <span class="sp">A:</span> E as pessoas? <mark class="verbform">Eram</mark> iguais?<br>
+      <span class="sp">B:</span> Claro que não. Tudo muda, as pessoas também. Acho que no passado as pessoas conversavam mais, <mark class="verbform">passavam</mark> mais tempo <input class="ti-inp" data-answer="juntas" style="width:90px" placeholder="8"><sup>8</sup>. E também, obviamente, <mark class="verbform">vestiam-se</mark> de uma maneira diferente. E fumavam mais! <mark class="verbform">Podiam</mark> fumar por <input class="ti-inp" data-answer="todo" style="width:70px" placeholder="9"><sup>9</sup> o lado — nos cafés, restaurantes, bares. Agora é proibido.<br>
+      <span class="sp">A:</span> Felizmente! Nadia, muito obrigada pela entrevista!<br>
+      <span class="sp">B:</span> De nada.</p>
+      <button class="check-btn" onclick="checkFITB('fitb-42a')">✔ Verificar</button>
+      <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+      <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+      <div id="fitb-42a-result" class="result-msg" style="display:none"></div>
+    </div>
+  </div>
+
+  <!-- EXERCISE 3: Imperfeito conjugation table -->
+  <div class="section">
+    <h2 class="section-title">3️⃣ Pretérito Imperfeito — complete a tabela</h2>
+    <p style="color:var(--text-muted);font-size:.93rem;margin-bottom:4px;">Olhe para as formas verbais destacadas na entrevista acima. A linha "viajar" já está preenchida como exemplo. Complete as restantes colunas com a conjugação correta do pretérito imperfeito.</p>
+    <div class="study-block">
+      <button class="study-toggle" onclick="toggleStudy(this)" data-open-label="🔼 Close study">📖 Study first (click here)</button>
+      <div class="study-box">
+        <div class="spotlight">
+          <h4>⏳ Regular vs. irregular patterns</h4>
+          <p>Regular <strong>-ar</strong> verbs (viajar, estar, andar, passar) take <strong>-ava, -avas, -ava, -ávamos, -avam</strong>. Regular <strong>-er/-ir</strong> verbs (fazer, poder, vestir-se) take <strong>-ia, -ias, -ia, -íamos, -iam</strong>.</p>
+          <p>Only four verbs are truly irregular in the imperfeito: <strong>ser</strong> (era, eras, era, éramos, eram), <strong>ter</strong> (tinha, tinhas, tinha, tínhamos, tinham), <strong>vir</strong> (vinha, vinhas, vinha, vínhamos, vinham) and <strong>pôr</strong> (not used here). Notice <strong>ir</strong> also has its own short forms: ia, ias, ia, íamos, iam.</p>
+          <p><strong>haver</strong> is special: when it means "there was/were" (existential), it never changes for person — it is always <strong>havia</strong>, no matter who or what "has" something. That's why most of its row is blocked (—): this verb only really exists in this one impersonal form.</p>
+          <p><strong>vestir-se</strong> is reflexive, so the pronoun changes with the person too: vestia-<strong>me</strong>, vestias-<strong>te</strong>, vestia-<strong>se</strong>, vestíamo-<strong>nos</strong>, vestiam-<strong>se</strong>.</p>
+        </div>
+      </div>
+    </div>
+    <div class="conj-table-wrap">
+      <table class="conj-table fitb-block" id="fitb-42b">
+        <thead>
+          <tr><th rowspan="2">Infinitivo</th><th colspan="5">Imperfeito</th></tr>
+          <tr><th>eu</th><th>tu</th><th>você/ele/ela</th><th>nós</th><th>vocês/eles/elas</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="inf-cell">viajar</td>
+            <td><input class="conj-inp" value="viajava" readonly></td>
+            <td><input class="conj-inp" value="viajavas" readonly></td>
+            <td><input class="conj-inp" value="viajava" readonly></td>
+            <td><input class="conj-inp" value="viajávamos" readonly></td>
+            <td><input class="conj-inp" data-answer="viajavam" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">estar</td>
+            <td><input class="conj-inp" data-answer="estava" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="estavas" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="estava" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="estávamos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="estavam" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">andar</td>
+            <td><input class="conj-inp" data-answer="andava" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="andavas" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="andava" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="andávamos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="andavam" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">passar</td>
+            <td><input class="conj-inp" data-answer="passava" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="passavas" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="passava" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="passávamos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="passavam" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">fazer</td>
+            <td><input class="conj-inp" data-answer="fazia" placeholder="…"></td>
+            <td><input class="conj-inp" value="fazias" readonly></td>
+            <td><input class="conj-inp" data-answer="fazia" placeholder="…"></td>
+            <td><input class="conj-inp" value="fazíamos" readonly></td>
+            <td><input class="conj-inp" value="faziam" readonly></td>
+          </tr>
+          <tr><td class="inf-cell">haver</td>
+            <td class="na-cell">—</td>
+            <td class="na-cell">—</td>
+            <td><input class="conj-inp" data-answer="havia" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="havia" placeholder="…"></td>
+            <td class="na-cell">—</td>
+          </tr>
+          <tr><td class="inf-cell">poder</td>
+            <td><input class="conj-inp" data-answer="podia" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="podias" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="podia" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="podíamos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="podiam" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">vestir-se</td>
+            <td><input class="conj-inp" data-answer="vestia-me" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vestias-te" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vestia-se" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vestíamo-nos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vestiam-se" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">ir</td>
+            <td><input class="conj-inp" data-answer="ia" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="ias" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="ia" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="íamos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="iam" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">ser</td>
+            <td><input class="conj-inp" data-answer="era" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="eras" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="era" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="éramos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="eram" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">vir</td>
+            <td><input class="conj-inp" data-answer="vinha" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vinhas" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vinha" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vínhamos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="vinham" placeholder="…"></td>
+          </tr>
+          <tr><td class="inf-cell">ter</td>
+            <td><input class="conj-inp" data-answer="tinha" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="tinhas" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="tinha" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="tínhamos" placeholder="…"></td>
+            <td><input class="conj-inp" data-answer="tinham" placeholder="…"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <button class="check-btn" onclick="checkFITB('fitb-42b')">✔ Verificar</button>
+    <button class="btn-answer" onclick="showAnswers(this)">👁 Ver respostas</button>
+    <button class="btn-clear" onclick="clearAnswers(this)">✕ Limpar</button>
+    <div id="fitb-42b-result" class="result-msg" style="display:none"></div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">Vocabulário Útil</h2>
+    <div class="trans-controls">
+      <button class="btn-showall" onclick="toggleAll(this, '.lugares-list')">👁 Show all translations</button>
+    </div>
+    <ul class="ex-list lugares-list" style="list-style:none;padding:0;margin:0;">
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">Como era esta cidade antigamente?</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">What was this city like in the past?</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">Já são muitos anos!</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">That's already many years!</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">naquela altura</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">at that time / back then</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">antigamente</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">in the past / long ago</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">se calhar</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">maybe / perhaps</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">mercearia</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">grocery store</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">parque de estacionamento</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">parking lot</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">atravessar a ponte</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to cross the bridge</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">as coisas mudaram bastante</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">things have changed quite a lot</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">passar tempo juntas</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">to spend time together</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">é proibido</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">it's forbidden</div>
+      </li>
+      <li class="ex-item">
+        <div class="ex-row"><div class="ex-pt">felizmente</div><button class="trans-btn" onclick="toggleTrans(this)">EN</button></div>
+        <div class="ex-en">fortunately / luckily</div>
+      </li>
+    </ul>
+  </div>
+
+</div>
+
+<script>
+var TOPIC_ANSWERS = ['comercio','habitos','transportes','turismo','clima'];
+document.querySelectorAll('#topics-ex .topic-chip').forEach(function(chip){
+  chip.addEventListener('click', function(){ chip.classList.toggle('selected'); });
+});
+function checkTopics(){
+  var chips = document.querySelectorAll('#topics-ex .topic-chip');
+  var correct = 0;
+  chips.forEach(function(c){
+    c.classList.remove('correct','wrong');
+    var shouldBe = TOPIC_ANSWERS.indexOf(c.dataset.topic) !== -1;
+    var isSel = c.classList.contains('selected');
+    if (shouldBe === isSel) correct++;
+    if (isSel) c.classList.add(shouldBe ? 'correct' : 'wrong');
+  });
+  var r = document.getElementById('topics-result');
+  r.style.display = 'inline-block';
+  r.textContent = correct===chips.length ? '🎉 Perfeito! '+correct+'/'+chips.length+' correto!' : correct+'/'+chips.length+' correto. Tenta outra vez!';
+  r.className = 'result-msg '+(correct===chips.length?'good':'bad');
+}
+function showTopics(){
+  document.querySelectorAll('#topics-ex .topic-chip').forEach(function(c){
+    if (TOPIC_ANSWERS.indexOf(c.dataset.topic) !== -1) c.classList.add('selected');
+  });
+  checkTopics();
+}
+function clearTopics(){
+  document.querySelectorAll('#topics-ex .topic-chip').forEach(function(c){
+    c.classList.remove('selected','correct','wrong');
+  });
+  var r = document.getElementById('topics-result');
+  r.style.display = 'none';
+  r.textContent = '';
+}
+</script>
+
+<script src="storage.js"></script>
+<script src="shared.js"></script>
+
+<nav class="lesson-nav-bar" aria-label="Navegação entre lições">
+  <a href="lesson-41-adjetivos-superlativo-imperfeito.html" class="nav-prev">← Lição 41</a>
+  <a href="index.html" class="nav-index">📚 Índice</a>
+  <a href="lesson-43-descricao-pessoas-passado.html" class="nav-next">Lição 43 →</a>
+</nav>
+
+<footer>
+  <p>Fala Bem 🇵🇹 · Lição 42 — Descrição de Lugares: Passado e Presente · <a href="index.html">← Voltar ao índice</a></p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js').catch(function(e){
+      console.warn('SW registration failed:', e);
+    });
+  });
+}
+</script>
+</body>
+</html>

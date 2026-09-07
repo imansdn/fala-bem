@@ -2,7 +2,7 @@
 <html lang="pt">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Definições · Fala Bem 🇵🇹</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇵🇹</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -60,6 +60,65 @@ body { font-family: 'Open Sans', sans-serif; font-size: 17px; line-height: 1.7; 
 /* ── Reset section ── */
 .reset-btn { background: none; border: 1.5px solid var(--border); color: var(--text-muted); border-radius: 8px; padding: 8px 18px; font-family: 'Open Sans', sans-serif; font-size: .88rem; font-weight: 600; cursor: pointer; transition: all .18s; }
 .reset-btn:hover { border-color: var(--primary); color: var(--primary); }
+/* ── BOTTOM APP NAV (mobile tab bar) ── */
+body.has-bottom-nav { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+.bottom-nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 500;
+  display: flex; background: var(--surface); border-top: 1px solid var(--border);
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.06);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.bottom-nav .bn-item {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 2px; padding: 8px 4px 6px; min-height: 56px; text-decoration: none;
+  color: var(--text-muted); font-family: 'Open Sans', sans-serif; transition: color 0.15s;
+}
+.bottom-nav .bn-icon { font-size: 1.35rem; line-height: 1; }
+.bottom-nav .bn-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2px; }
+.bottom-nav .bn-item:hover, .bottom-nav .bn-item.active { color: var(--primary); }
+@media (min-width: 900px) {
+  .bottom-nav { display: none; }
+  body.has-bottom-nav { padding-bottom: 0; }
+}
+
+/* ── SCROLL-TO-TOP BUTTON (mobile app feel) ── */
+.scroll-top-btn {
+  position: fixed; right: 16px; bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 480; width: 44px; height: 44px; border-radius: 50%; border: none;
+  background: var(--primary); color: #fff; font-size: 1.15rem; line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.22); cursor: pointer;
+  opacity: 0; visibility: hidden; transform: translateY(8px);
+  transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+}
+.scroll-top-btn.visible { opacity: 1; visibility: visible; transform: none; }
+body.has-bottom-nav .scroll-top-btn { bottom: calc(64px + 16px + env(safe-area-inset-bottom, 0px)); }
+@media (min-width: 900px) {
+  body.has-bottom-nav .scroll-top-btn { bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* ── INSTALL APP BANNER (Add to Home Screen) ── */
+.install-banner {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 600;
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px;
+  padding-top: calc(10px + env(safe-area-inset-top, 0px));
+  background: var(--primary); color: #fff; font-family: 'Open Sans', sans-serif;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.18);
+  transform: translateY(-100%); transition: transform 0.25s ease;
+}
+.install-banner.visible { transform: translateY(0); }
+.install-banner .ib-icon { font-size: 1.4rem; flex-shrink: 0; }
+.install-banner .ib-text { flex: 1; font-size: 0.82rem; line-height: 1.25; }
+.install-banner .ib-text strong { display: block; font-size: 0.88rem; }
+.install-banner .ib-install {
+  flex-shrink: 0; background: #fff; color: var(--primary); border: none;
+  border-radius: 999px; padding: 7px 14px; font-weight: 800; font-size: 0.8rem; cursor: pointer;
+}
+.install-banner .ib-dismiss {
+  flex-shrink: 0; background: none; border: none; color: #fff; opacity: 0.85;
+  font-size: 1.1rem; cursor: pointer; padding: 4px 6px;
+}
+
 </style>
 <script src="storage.js"></script>
 <link rel="manifest" href="manifest.json">
@@ -67,7 +126,7 @@ body { font-family: 'Open Sans', sans-serif; font-size: 17px; line-height: 1.7; 
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
-<body>
+<body class="has-bottom-nav">
 
 <div class="header">
   <div class="header-inner">
@@ -162,6 +221,103 @@ if ('serviceWorker' in navigator) {
     });
   });
 }
+</script>
+
+<nav class="bottom-nav" aria-label="Navegação principal">
+  <a href="index.html" class="bn-item" data-page="index">
+    <span class="bn-icon">🏠</span><span class="bn-label">Início</span>
+  </a>
+  <a href="leitner.html" class="bn-item" data-page="leitner">
+    <span class="bn-icon">🃏</span><span class="bn-label">Leitner</span>
+  </a>
+  <a href="explore.html" class="bn-item" data-page="explore">
+    <span class="bn-icon">🔍</span><span class="bn-label">Explorar</span>
+  </a>
+  <a href="settings.html" class="bn-item" data-page="settings">
+    <span class="bn-icon">⚙️</span><span class="bn-label">Definições</span>
+  </a>
+</nav>
+<script>
+(function () {
+  var file = (location.pathname.split('/').pop() || 'index.html').replace('.html', '');
+  document.querySelectorAll('.bottom-nav .bn-item').forEach(function (item) {
+    item.classList.toggle('active', item.dataset.page === file);
+  });
+})();
+</script>
+<script>
+(function () {
+  if (document.querySelector('.scroll-top-btn')) return;
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'scroll-top-btn';
+  btn.setAttribute('aria-label', 'Voltar ao topo');
+  btn.textContent = '\u2B06';
+  document.body.appendChild(btn);
+  var shown = false;
+  function onScroll() {
+    var should = window.scrollY > 400;
+    if (should !== shown) { shown = should; btn.classList.toggle('visible', shown); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  onScroll();
+})();
+(function () {
+  var DISMISS_KEY = 'fb_install_dismissed_at';
+  var DISMISS_DAYS = 14;
+  function isStandalone() {
+    return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  }
+  function recentlyDismissed() {
+    var t = localStorage.getItem(DISMISS_KEY);
+    if (!t) return false;
+    return (Date.now() - Number(t)) / 86400000 < DISMISS_DAYS;
+  }
+  function isIOS() { return /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream; }
+  function showBanner(html, onInstall) {
+    if (document.querySelector('.install-banner')) return;
+    var bar = document.createElement('div');
+    bar.className = 'install-banner';
+    bar.innerHTML = '<span class="ib-icon">\uD83D\uDCF2</span>' +
+      '<div class="ib-text"><strong>Instalar Fala Bem</strong>' + html + '</div>' +
+      (onInstall ? '<button type="button" class="ib-install">Instalar</button>' : '') +
+      '<button type="button" class="ib-dismiss" aria-label="Fechar">\u2715</button>';
+    document.body.appendChild(bar);
+    requestAnimationFrame(function () { bar.classList.add('visible'); });
+    function dismiss() {
+      bar.classList.remove('visible');
+      setTimeout(function () { bar.remove(); }, 250);
+      localStorage.setItem(DISMISS_KEY, String(Date.now()));
+    }
+    bar.querySelector('.ib-dismiss').addEventListener('click', dismiss);
+    if (onInstall) {
+      bar.querySelector('.ib-install').addEventListener('click', function () { onInstall(); dismiss(); });
+    }
+  }
+  try { if (isStandalone() || recentlyDismissed()) return; } catch (e) { return; }
+  var deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    showBanner('Acesso r\u00e1pido, offline, ecr\u00e3 cheio.', function () {
+      if (deferredPrompt) deferredPrompt.prompt();
+      deferredPrompt = null;
+    });
+  });
+  window.addEventListener('appinstalled', function () {
+    localStorage.setItem(DISMISS_KEY, String(Date.now()));
+    var bar = document.querySelector('.install-banner');
+    if (bar) bar.remove();
+  });
+  if (isIOS()) {
+    setTimeout(function () {
+      if (!isStandalone() && !document.querySelector('.install-banner')) {
+        showBanner(' Toque em Partilhar <span aria-hidden="true">\u2B06\uFE0F</span> e depois em "Adicionar ao ecr\u00e3 principal".', null);
+      }
+    }, 4000);
+  }
+})();
 </script>
 </body>
 </html>

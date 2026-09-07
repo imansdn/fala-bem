@@ -13,6 +13,7 @@ Lessons-Html/
 ├── build-data.py                         ← ⭐ Regenerates vocab-data.js/lessons.json, validates data, bumps CACHE_VERSION
 ├── shared.css                            ← ⭐ SHARED design system — every lesson links this
 ├── shared.js                             ← ⭐ SHARED logic — every lesson links this
+├── lesson-render.js                      ← ⭐ SHARED renderer — turns lesson-XX-*.json content into DOM (see "Content Portability")
 ├── storage.js                            ← ⭐ localStorage abstraction — use Storage.get/set/remove everywhere
 ├── vocab-data.js                         ← ⭐ vocabulary words as JS var (loaded by leitner.html; count drifts, don't hardcode — see vocab-data.json)
 ├── vocab-data.json                       ← Same data as JSON, source of truth (for future API/server use)
@@ -68,10 +69,12 @@ Lessons-Html/
 ├── lesson-39-entrevista-jornalista.html  ← Comprehension: journalist interview FITB + writing (A2)
 ├── lesson-40-profissoes-candidatura.html ← Comprehension: profession/workplace/vocab matching + job-ad reading V/F (A2)
 ├── lesson-41-adjetivos-superlativo-imperfeito.html ← Grammar: adjective identification, superlativo absoluto sintético, pretérito imperfeito + writing (A2)
-└── lesson-XX-[topic].html               ← Next lesson (number: 42)
+├── lesson-42-descricao-lugares-passado.html ← Grammar: reading comprehension (topics), word-bank FITB, pretérito imperfeito conjugation table (A2)
+├── lesson-43-descricao-pessoas-passado.html ← Grammar: photo elimination reasoning, imperfeito-vs-presente FITB, personalized writing, reading-cloze (A2) — content-JSON reference implementation, see "Content Portability"
+└── lesson-XX-[topic].html               ← Next lesson (number: 44)
 ```
 
-**Total lessons: 41 · Next number: 42**
+**Total lessons: 43 · Next number: 44**
 
 ---
 
@@ -90,7 +93,7 @@ Lessons-Html/
 ```
 lesson-XX-[short-topic-slug].html
 ```
-- Next number: **42**
+- Next number: **44**
 - Lowercase, hyphens only, no spaces or special characters
 - Examples: `lesson-30-conjuntivo.html`, `lesson-30-ser-vs-estar.html`
 
@@ -298,6 +301,8 @@ It validates: no missing `en` translations (word-level or per-sentence), no dupl
 | 39 | rust brown | `#873600` |
 | 40 | olive green | `#556b2f` |
 | 41 | burgundy wine | `#6e2142` |
+| 42 | slate blue-grey | `#34495e` |
+| 43 | raspberry | `#a3145c` |
 
 ### Badge class mapping (only 4 classes exist in index.html: `type-grammar`, `type-vocabulary`, `type-dialogue`, `type-culture`)
 
@@ -331,6 +336,109 @@ Map non-matching topic labels to the closest class:
 **Fonts** (Nunito + Open Sans only — never Playfair Display or Source Sans 3):
 - Headings: `font-family: 'Nunito', sans-serif`
 - Body: `font-family: 'Open Sans', sans-serif` · `font-size: 18px` · `line-height: 1.75`
+
+---
+
+## 📱 Mobile App Feel — Bottom Tab Bar, Scroll-Top Button, Install Banner (MANDATORY, started 2026-09-07)
+
+> **Rule**: the 4 app-hub pages (`index.html`, `leitner.html`, `explore.html`, `settings.html`)
+> must each carry a fixed bottom tab bar (`.bottom-nav`), mimicking a native mobile app's tab
+> bar, so the site feels more like an installed app than a website. This is an ongoing
+> initiative — apply the same pattern to any NEW hub-style page, and retrofit other
+> mobile-app affordances (see below) opportunistically as pages are touched.
+
+### Markup (identical across all 4 hub pages)
+
+```html
+<body class="has-bottom-nav">
+  ...
+  <nav class="bottom-nav" aria-label="Navegação principal">
+    <a href="index.html" class="bn-item" data-page="index">
+      <span class="bn-icon">🏠</span><span class="bn-label">Início</span>
+    </a>
+    <a href="leitner.html" class="bn-item" data-page="leitner">
+      <span class="bn-icon">🃏</span><span class="bn-label">Leitner</span>
+    </a>
+    <a href="explore.html" class="bn-item" data-page="explore">
+      <span class="bn-icon">🔍</span><span class="bn-label">Explorar</span>
+    </a>
+    <a href="settings.html" class="bn-item" data-page="settings">
+      <span class="bn-icon">⚙️</span><span class="bn-label">Definições</span>
+    </a>
+  </nav>
+  <script>
+  (function () {
+    var file = (location.pathname.split('/').pop() || 'index.html').replace('.html', '');
+    document.querySelectorAll('.bottom-nav .bn-item').forEach(function (item) {
+      item.classList.toggle('active', item.dataset.page === file);
+    });
+  })();
+  </script>
+</body>
+```
+
+### CSS
+
+**Important — these 4 hub pages do NOT link `shared.css`/`shared.js`** (they're a separate,
+self-contained design system, each with its own inline `:root` tokens). The canonical
+`.bottom-nav`/`body.has-bottom-nav` CSS lives in `shared.css` (§16b) for future lesson-page
+reuse, but **must also be copied into each hub page's own inline `<style>` block** (they all
+share the same `--primary`/`--surface`/`--border`/`--text-muted` token names, so the same CSS
+block works verbatim in all 4). Hidden above 900px width (`@media (min-width: 900px)`) — a
+bottom tab bar isn't a desktop pattern; desktop keeps using each page's existing header links.
+
+### Other mobile-app affordances applied at the same time
+
+- **`viewport-fit=cover`** added to every page's viewport meta tag (all 47 HTML files) so
+  `env(safe-area-inset-bottom, 0px)` works correctly on notched/rounded-corner phones (iPhone
+  home indicator area) — required for the bottom nav to not sit under the home indicator.
+- 44px minimum touch targets (already done, see shared.css §"Mobile touch ergonomics").
+
+### Scroll-to-top button (MANDATORY, added 2026-09-07 — applies to ALL pages, hub + lesson)
+
+A floating round button (⬆, bottom-right) fades in once the user scrolls down ~400px and
+smooth-scrolls back to top on tap. **Created entirely by JS — no HTML markup needed in any
+page.** `initScrollTopBtn()` in `shared.js` runs automatically on `DOMContentLoaded` for every
+lesson page (they already load `shared.js`). Because the 4 hub pages don't load `shared.js`,
+the identical function body is duplicated into each hub page's own inline `<script>` block
+(same duplication pattern as the bottom-nav active-tab script). CSS lives in `shared.css`
+(`.scroll-top-btn`), duplicated into each hub page's inline `<style>` for the same reason.
+Automatically sits higher (`bottom: calc(64px + 16px + safe-area)`) on pages with
+`body.has-bottom-nav` so it doesn't overlap the tab bar; reverts to a lower offset above 900px
+where the bottom nav is hidden.
+
+### Install-app banner — "Add to Home Screen" (MANDATORY, added 2026-09-07 — applies to ALL pages)
+
+A dismissible bar fixed to the top of the viewport prompting PWA installation:
+- **Android / desktop Chrome / Edge**: listens for the native `beforeinstallprompt` event,
+  calls `preventDefault()` to defer it, shows the banner, and calls the deferred `prompt()`
+  when the user taps "Instalar".
+- **iOS Safari**: has no `beforeinstallprompt` event at all, so after a page has settled (4s
+  delay, to avoid flashing on first paint) it shows a one-time text hint instead ("Toque em
+  Partilhar ⬆️ e depois em 'Adicionar ao ecrã principal'").
+- Suppressed entirely if already running standalone (`display-mode: standalone` or
+  `navigator.standalone`), and suppressed for 14 days after the user dismisses it or after
+  `appinstalled` fires — remembered via `localStorage['fb_install_dismissed_at']`.
+
+Same pattern as the scroll-top button: **created entirely by JS, no markup needed.**
+`initInstallBanner()` (an IIFE) lives in `shared.js` for lesson pages; the identical logic is
+duplicated into each hub page's inline `<script>` since they don't load `shared.js`. CSS
+(`.install-banner`) lives in `shared.css`, duplicated into each hub page's inline `<style>`.
+z-index 600 (above `.bottom-nav`'s 500, below `#pt-tooltip`'s 9999).
+
+**If you ever touch `shared.js`/`shared.css` for either of these two features, remember to
+mirror the change in all 4 hub pages' inline `<style>`/`<script>` blocks too** — that's the
+established (if repetitive) convention for this project's separate hub design system.
+
+### Not yet done — future opportunities for a more native feel
+
+- Lesson pages (`lesson-XX-*.html`) still only have `.lesson-nav-bar` (in-flow prev/index/next
+  links, not fixed) — no bottom tab bar there yet. Not retrofitted yet because lesson pages are
+  content-dense and a persistent fixed bar would compete with the exercise UI; revisit if it's
+  wanted there too.
+- Pull-to-refresh, native-style page transitions, haptic feedback on button press, swipe
+  gestures between lessons — all require either JS libraries or a Capacitor/native wrapper (see
+  "Mobile App Roadmap"), not pursued yet.
 
 ---
 
@@ -487,7 +595,13 @@ Badge classes: `type-grammar` · `type-vocabulary` · `type-dialogue` · `type-c
 
 1. Extract content (pypdf / pytesseract / PyMuPDF for images — see PDF Processing section)
 2. Plan lesson split — prefer more shorter lessons
-3. Build lesson files (canonical template for multi-section lessons, quick-exercise template for single-worksheet PDFs — see respective sections above)
+3. Build lesson files: **author the lesson's content as `lesson-XX-slug.json` first** (texts,
+   exercises, answers, vocab — see "Content Portability" section for the schema), run
+   `python3 build-data.py` to generate `lesson-XX-slug.js`, then build the HTML shell
+   (canonical template for multi-section lessons, quick-exercise template for single-worksheet
+   PDFs — see respective sections above) with a `#lesson-content` container + `lesson-render.js`
+   call instead of hardcoded section markup. This is MANDATORY for every new lesson — not
+   optional, not "migrate later".
 4. Register in `lessons-data.js` (source of truth) — do NOT hand-edit `lessons.json`, it's regenerated by `build-data.py` (canonical lessons also get a card added to `index.html` if not using the dynamic-render path)
 5. Update `explore.html` — `LESSON_SUBS` + `TOPICS` (optional/skippable for quick-exercise lessons, but strongly preferred — all 39 lessons are now covered as of the 2026-07-08 optimization pass, so keep it that way)
 6. Add a "Vocabulário Útil" translation-toggle section in the lesson itself AND register the same words in `vocab-data.json` (source of truth — check for existing `pt` entries first and merge sentences instead of duplicating) (NOT optional, even for quick-exercise lessons — see Quick-Exercise Template section for the exact markup). **Also register every real Portuguese word or phrase appearing ANYWHERE on the rendered page that a learner could plausibly select** — the select-to-translate popup (`shared.js`) is a GLOBAL page-text feature: it works on any selected text anywhere on the page, doesn't distinguish UI chrome from lesson content, and does exact-string matching only (no article-stripping, no gender-slash parsing) — so a dictionary-style entry alone will NOT make a bare word (e.g. "advogado", "comboio", "barriga", "clique") translatable; it needs its own separate entry using the EXACT bare string as shown on the page. Check ALL FOUR categories, every time:
@@ -709,7 +823,7 @@ Direct DOM                 Same                   React Native components
 | M3 | Create `storage.js` — wrap all `localStorage` calls in one module | ✅ Done | `storage.js`, `shared.js`, `leitner.html`, `index.html` |
 | M4 | Add `manifest.json` + `sw.js` service worker (offline PWA) | ✅ Done | `manifest.json`, `sw.js`, all HTML files |
 | M5 | Fix mobile touch ergonomics (44px targets, tooltip touch fallback) | ✅ Done | `shared.css`, `shared.js` |
-| M6 | (Future) Extract lesson *content* to `lessons/lesson-XX.json` | ⏳ Pending | all lesson HTML files |
+| M6 | Extract lesson *content* to `lesson-XX-*.json` (renderer reads it via `lesson-render.js`) | 🟡 In progress — schema defined, lesson 43 migrated as proof of concept; lessons 1–42 still hardcoded, migrate opportunistically | `lesson-43-descricao-pessoas-passado.json/.js`, `lesson-render.js`, `build-data.py` |
 | M7 | (Future) Add Capacitor shell for iOS/Android native packaging | ⏳ Pending | New `capacitor.config.ts` |
 | M8 | (Future) Replace `fetch('vocab-data.json')` with real API calls | ⏳ Pending | `storage.js` → `api.js` |
 
@@ -734,6 +848,113 @@ Direct DOM                 Same                   React Native components
 3. Add platforms: `npx cap add ios && npx cap add android`
 4. Swap `storage.js` to use `@capacitor/preferences` instead of `localStorage`
 5. Add push notifications via `@capacitor/push-notifications` (for Leitner review reminders)
+
+---
+
+## 📦 Content Portability — Lesson Content JSON (MANDATORY for new lessons)
+
+> **Rule: every NEW lesson's actual content — texts, exercises, correct answers, feedback
+> messages, vocab list — MUST be authored as a `lesson-XX-*.json` file, not hardcoded
+> directly into the lesson's HTML.** The HTML/CSS/JS is a *renderer* for that JSON, nothing
+> more. This is what makes lesson content reusable if the project ever moves to a native
+> mobile app (Capacitor/React Native) or a backend API — a future app writes its own
+> renderer against the exact same JSON files and never touches this repo's HTML/CSS.
+
+Rationale: HTML mixes content and presentation inseparably. JSON is the portable, engine-agnostic
+representation. This mirrors the pattern the project already uses for `vocab-data.json` →
+`vocab-data.js` and `lessons-data.js` → `lessons.json` — a `.json` source of truth, regenerated
+into a `.js` global-var file by `build-data.py` so it still loads via plain `<script src>` (works
+over `file://`, no fetch/CORS issues).
+
+### How it works (see lesson 43 for a full worked example)
+
+1. Author `lesson-XX-slug.json` — the lesson's content, see schema below.
+2. Run `python3 build-data.py` — it auto-discovers every `lesson-*.json` file, validates it
+   (missing answers, missing exercise `kind`, etc.), and generates the companion
+   `lesson-XX-slug.js` (`var LESSON_DATA = {...};`).
+3. In `lesson-XX-slug.html`, replace hardcoded section markup with a single empty container
+   and load the renderer:
+   ```html
+   <div class="container">
+     <div id="lesson-content"><!-- populated by lesson-render.js from LESSON_DATA --></div>
+   </div>
+   <script src="lesson-XX-slug.js"></script>
+   <script src="storage.js"></script>
+   <script src="shared.js"></script>
+   <script src="lesson-render.js"></script>
+   <script>renderLesson(LESSON_DATA, 'lesson-content');</script>
+   ```
+   Lesson-specific CSS (colours, layout tweaks) stays in the page's own `<style>` block as
+   before — only the content markup itself moves into JSON.
+4. `lesson-render.js` (a new shared file, same status as `shared.js`/`shared.css`) generates
+   DOM that is byte-for-byte compatible with what `checkFITB()`/`showAnswers()`/
+   `clearAnswers()`/`toggleTrans()`/`toggleAll()`/`toggleStudy()` in `shared.js` already expect
+   (same classes, same `data-answer` attributes) — **zero changes needed to `shared.js`**.
+
+### JSON schema
+
+```jsonc
+{
+  "id": "lesson-XX-slug",
+  "num": 43,
+  "title": "Lesson title",
+  "topic": "Gramática",
+  "level": "A2",
+  "sections": [
+    // intro / reading text block
+    { "type": "intro", "heading": "…", "paragraphsHtml": ["… <em>may contain inline HTML</em> …"],
+      "image": { "src": "images/…jpg", "alt": "…", "wrapClass": "photo-lead" } },
+
+    // vocabulary list (translation-toggle section)
+    { "type": "vocab-list", "id": "unique-list-class", "heading": "Vocabulário Útil",
+      "items": [ { "pt": "…", "en": "…" } ] },
+
+    // exercise — one of 4 "kind" values:
+    { "type": "exercise", "kind": "photo-choice", "id": "photo-ex", "heading": "…",
+      "instructionsHtml": "…", "study": { "title": "…", "html": "…" },
+      "options": [ { "value": "1", "label": "Foto 1" } ],
+      "correct": "3",
+      "feedback": { "empty": "…", "correct": "…", "wrong": "…" } },
+
+    { "type": "exercise", "kind": "fitb-lines", "id": "fitb-x", "heading": "…",
+      "instructionsHtml": "…", "study": {...},
+      // one array of segments per numbered sentence/line
+      "lines": [ [ { "text": "1. Quando … " }, { "blank": { "answer": "tinha", "width": 90, "num": 1 } }, { "text": " o cabelo." } ] ] },
+
+    { "type": "exercise", "kind": "fitb-cloze", "id": "fitb-y", "heading": "…",
+      "instructionsHtml": "…", "wordBank": ["ser","estar"], "study": {...},
+      // ONE flat array of segments — a single running paragraph with inline blanks
+      "segments": [ { "text": "Quando era pequeno, " }, { "blank": { "answer": "passava", "width": 100, "num": 1 } }, { "text": " sempre os verões…" } ] },
+
+    { "type": "exercise", "kind": "free-write", "id": "free-x", "heading": "…",
+      "instructionsHtml": "…", "wordBank": [...], "study": {...},
+      "prompts": [ "Quando tinha … anos, usava…. Agora…" ] }
+  ]
+}
+```
+
+- A `"blank"` is either `{ "readonly": true, "value": "usava", "width": 90 }` (a worked example,
+  shown filled-in and locked) or `{ "answer": "tinha", "width": 90, "num": 2 }` (a real blank —
+  `num` renders as the small superscript hint number and must be unique/sequential within the
+  exercise).
+- `study` is optional per exercise — the collapsible "📖 Study first" box (`toggleStudy()`).
+- `wordBank` is optional — renders the pill-style word list above an exercise.
+- Every exercise needs a unique `id` (used for `checkFITB(id)` / `#id-result`).
+
+### What stays out of JSON (still hand-authored per lesson, in the HTML `<head>`)
+
+- The SVG hero illustration / hero image markup (lesson 43 uses a plain content image instead —
+  either is fine, but neither needs to live in JSON; it's presentational, not learnable content).
+- Lesson-specific CSS overrides (colours, spacing) in the `<style>` block.
+- `<title>`, header `<h1>`/badges/crumb, footer, prev/next nav — page chrome, not lesson content.
+
+### Migration status
+
+Lesson 43 is the reference implementation (`lesson-43-descricao-pessoas-passado.json` +
+`.js` + updated `.html`). Lessons 1–42 remain hardcoded HTML for now — **do not mass-migrate
+them speculatively**; migrate a lesson to this pattern only when it's being substantially
+edited anyway, to avoid a large, low-value diff. Every lesson **created from now on** must
+use this JSON-first pattern from the start.
 
 ---
 
@@ -792,6 +1013,13 @@ Ideas raised during the 2026-07-08 optimization pass, not yet implemented. Revis
 - **2026-07-16 (vocab audit round 3 — UI/instruction text)** — User reported "Clique" (a UI hint word — "💡 Clique em cada linha para ver a tradução") also had no translation. Root cause: rounds 1–2 only covered lesson *content* vocabulary (exercise words, example sentences) — a third category was still missing: recurring UI/instruction text itself (hint lines, `.ex-instructions` exercise directions, button labels like "Verificar"/"Limpar"/"Recomeçar"/"Ver respostas", placeholders). Since the popup is global and doesn't distinguish UI chrome from lesson content, these are selectable too and are real Portuguese words/phrases a learner might want translated. Manually audited hints, button labels, and instruction-div text across all lesson files (not delegated — small bounded scope) and added 42 new entries covering common recurring instruction vocabulary: clique/clicar, verificar, escolha/escolhe/seleciona, resposta/respostas, correta/corretas, frase/frases, preposição/preposições, espaço, preenche, completa/complete, observe, indica/indicam, verdadeiras/falsas, vocabulário, gramática, progresso, palavra/palavras/palavra-chave, pesquisar, tópico, imagem, direção, banco de palavras, and others. Ran `build-data.py` twice (v29 then v30) — validated cleanly each time. **`vocab-data.json` now has 1430 total entries.** **Takeaway for future lessons**: Procedure step 6 now explicitly requires THREE categories — (a) exercise content, (b) plain example/practice sentences, (c) UI/instruction text (hints, instructions, button labels, placeholders) — treat all recurring instruction phrases as vocabulary too, not just lesson-specific content.
 - **2026-07-16 (vocab audit round 4 — high-frequency common words)** — User kept finding individual missing words one at a time (e.g. "cada" inside the same hint sentence as "clique"). Ran `check_vocab_coverage.py` in aggregate mode across ALL 41 lesson files at once (not just one lesson) to rank every still-missing single word by site-wide frequency, instead of continuing to fix words one report at a time. The output is dominated by noise (English study-box text, which correctly needs no translation, and proper nouns like Ana/Pedro/Irenka/Tiago/Maria), but a real tail of common Portuguese words was still missing — added 28 more high-frequency entries: cada, linha, ver, lição, índice, poder, haver, bem, vou, sou, estou, verbo, verbos, todos, exemplo, módulo, profissões, passado, dizer, alguém, agora, artigo, simples, lugar, pessoa, normalmente, usar, onde. Ran `build-data.py` repeatedly (v31→v33) — validated cleanly each time. **`vocab-data.json` now has 1458 total entries.** **Honest caveat**: the aggregate scan still shows ~2700 distinct "missing" words site-wide, but the overwhelming majority are English text (study boxes, UI copy already in English — correctly untranslated) or proper nouns (character names, place names) that don't need entries. True 100% completeness of every rare/unique Portuguese word across all 41 lessons was not exhaustively verified word-by-word — if a specific word is still reported missing, add it the same way (check `vocab-data.json`, add entry, run `build-data.py`); for a full deep pass, re-run the aggregate scan above and triage the remaining list.
 - **2026-07-16 (vocab audit round 5 — lesson header/subtitle banner text)** — User reported "expressões" (from the lesson-01 header tagline "Vocabulário turístico, futuro próximo e expressões do quotidiano") had no translation — a FOURTH category, distinct from rounds 1–4: the descriptive `<p>` banner line right after `<h1>` inside `.lesson-header-inner` at the top of a lesson. Only 7 of the 41 lessons use this older canonical-template header pattern (lessons 1–6 and 12; lessons 7–11/13+ and the quick-exercise template don't have it). Extracted and audited all 7 subtitle lines, added 32 new entries (adjetivos, administrativo, atrás, calendário, cima, comidas, concordância, contexto, debaixo, dentro, descritivo, difíceis, expressões/expressão, festas, formal, futuro, importantes, lado, linguagem, obrigações, partir, pontos, principais, prática, próximo, quotidiano, significado, símbolos, tradições, transportes, turismo). Ran `build-data.py` — validated cleanly, bumped `sw.js` CACHE_VERSION to v34. **`vocab-data.json` now has 1490 total entries.** Procedure step 6 rewritten as a 4-category bulleted checklist (exercise content / plain sentences / UI-instruction text / header-subtitle text) to make it scannable and to fold in this new category — check all four for every new and existing lesson.
+- **2026-07-16 (Lesson 42 — Descrição de Lugares: Passado e Presente)** — Added from CESAE Digital worksheet "Como era esta cidade antigamente?" (`Exercícios_DescriçãoDeLugares_PassadoePresente.pdf`, image-based/scanned — rendered to PNG via PyMuPDF and read visually, since `pypdf` text extraction returned empty). Lightweight quick-exercise template, slate blue-grey `#34495e`. Source worksheet: an interview with Nadia Bentahar (a Moroccan professor who moved to Lisbon in 1998) describing how the city changed — old vs. new photo of Praça do Comércio, a listening-topics exercise (adapted to reading since no audio file was available), a 9-blank word-bank FITB reproducing the full interview text (quase/diferentes/juntas/anos/todo/calor/menos/só/sentados), and a pretérito imperfeito conjugation table (11 verbs × 5 persons) built around the verb forms highlighted in the interview text — the worksheet's own partially-pre-filled cells (viajar row, part of the fazer row) were kept read-only as worked examples, and the `haver` row's inapplicable person columns (eu/tu/vocês-eles-elas) rendered as blocked "—" cells since `haver` (existential "there was/were") is invariant and only exists in the impersonal 3rd-person form. Registered in `lessons-data.js`, `sw.js` PRECACHE_URLS (CACHE_VERSION → v37), and `explore.html` (folded into the existing `passado-presente` topic alongside lesson 26, since both cover the same grammar point). Added 70 new vocab entries (word-bank targets, highlighted verb forms as both bare infinitives and every conjugated form appearing as visible text, topic-chip phrases with articles, key interview vocabulary) and merged one sentence into the existing `antigamente` entry — `vocab-data.json` now has 1575 total entries. Lesson 41's dangling `nav-next` fixed to point to lesson 42. **Note**: the PDF was initially reported as inaccessible (no attachment path saved in two prior messages); the user supplied the real file path (`.../A2/session8-jul15/...pdf`) on request, which resolved it — always verify a PDF is actually readable from disk before answering from an attachment reference alone.
+- **2026-07-17 (Lesson 43 — Descrição de Pessoas: Passado e Presente)** — Added from CESAE Digital worksheet "Como eras quando tinhas 17 anos?" (`Exercício_Descriçãode Pessoas_PassadoePresente.pdf`, delivered as a native document attachment this time, not a scanned/image-only PDF requiring PyMuPDF rendering). Lightweight quick-exercise template, raspberry `#a3145c`. Source worksheet: Verónica looking at an old photo of her friend Carla among 3 similar illustrations, a 6-item imperfeito-vs-presente FITB about teenage Carla (glasses, hair, boots, parents' approval, stubbornness), a personalized writing exercise, and a reading-cloze about Gábor's childhood summers in a Hungarian village. **Adaptation**: Exercise H is a listening exercise (references an unavailable `67 Faixa 67.mp3` audio file) asking which of 3 illustrated photos matches a spoken description — with no audio and no answer key, rendered the embedded illustrations via PyMuPDF to inspect them directly: all three show glasses + long black hair, but only photo 3 wears green sneakers instead of boots, so it's the one photo that can be ruled out using the Exercise 2 clues ("ia para a escola de botas"); photos 1–2 remain indistinguishable without the audio. Reframed Exercise 1 as an elimination-reasoning exercise (click the photo that can be ruled out, not "guess the one correct photo") rather than force a guess — this is more honest than picking arbitrarily between 1 and 2. Extracted the 3-illustration image as `images/lesson-43-fotos-carla.jpg` (a narrow image-asset exception, same precedent as lesson 40's profession photos, since the visual distinction is essential to solving the exercise); registered it in `sw.js` PRECACHE_URLS. The Gábor countryside/wheat-field photo backdrop was NOT extracted as an asset since it's purely decorative and not needed to solve that exercise. Exercise 3 (personalized writing, "Faça frases sobre si") was implemented as free-writing `<textarea>` fields with example placeholders (no auto-check), following the same pattern used in lessons 39/41 for open-ended writing. Registered in `lessons-data.js`, `sw.js` PRECACHE_URLS (CACHE_VERSION → v40), and `explore.html` (folded into the existing `passado-presente` topic alongside lessons 26 and 42). Added 30 new vocab entries (glasses/hair/boots/village/forest vocabulary, both FITB target word forms, and the elimination-exercise's photo labels) and merged 7 new example sentences into existing entries (usa, tinha, havia, estava, gostam, era, pintar) instead of duplicating them — `vocab-data.json` now has 1605 total entries. Lesson 42's dangling `nav-next` fixed to point to lesson 43.
+- **2026-07-17 (Lesson 43 — study boxes for every exercise)** — User asked for study boxes to be added anywhere missing and for all of them to be richer/more attractive/easier to understand. Lesson 43 originally shipped with only 1 of 4 exercises having a study box (Exercise 1). Added self-sufficient `📖 Study first` boxes to Exercises 2–4 (previously missing) and enriched all 4 with bulleted `<ul>` breakdowns instead of dense paragraphs, plus a closing 💡 tip line each: Exercise 1 now lists each visual clue (glasses/hair/boots) against the 3 photos explicitly; Exercise 2 walks through all 6 answers with the verb/reasoning for each blank (including why "pintava" rather than "tinha" for the hair-color blank); Exercise 3 gives one full example sentence per word-bank verb (all 12) so a learner can copy-and-adapt instead of starting from a blank page; Exercise 4 walks through all 7 Gábor-text blanks in context and explains the regular (-ar/-er/-ir) vs. irregular (ser/ter) imperfeito split. No new CSS/JS needed — reused the existing `.study-block`/`.study-toggle`/`.study-box`/`.spotlight` components with inline `<ul>` styling for the bullet lists. `sw.js` CACHE_VERSION bumped to v41 (lesson HTML content changed, no vocab/lessons-data edits this round).
+- **2026-07-17 (content portability — lesson-content JSON, MANDATORY going forward)** — User raised a real concern: the site's lesson *content* (texts, exercises, answers) is hardcoded directly into HTML, making it unusable if the project ever migrates to a native mobile app. Designed and shipped a JSON content schema (`type: intro/vocab-list/exercise`, exercise `kind: photo-choice/fitb-lines/fitb-cloze/free-write`, segment-based text-with-blanks representation — see new "Content Portability" section for the full spec) and a new shared renderer, `lesson-render.js`, that turns that JSON into the exact same DOM `shared.js`'s `checkFITB()`/`showAnswers()`/`clearAnswers()`/`toggleTrans()`/`toggleAll()`/`toggleStudy()` already expect (verified with a headless jsdom smoke test simulating fill-in-blank checking, photo-choice selection, and clear/show-answers — all matched the original hardcoded page's behavior exactly, e.g. "🎉 Perfeito! 10/10 correto!"). Migrated **lesson 43** end-to-end as the reference implementation: extracted its content into `lesson-43-descricao-pessoas-passado.json`, extended `build-data.py` to auto-discover any `lesson-*.json` file, validate it (missing answers/kind), and regenerate a companion `lesson-43-descricao-pessoas-passado.js` (`var LESSON_DATA = {...}`, same `.json`-source→`.js`-generated pattern as `vocab-data`/`lessons-data`), and rewrote the lesson's HTML to load `lesson-render.js` + call `renderLesson(LESSON_DATA, 'lesson-content')` instead of hardcoding its 4 exercises + vocab list. Registered `lesson-render.js` and lesson 43's new `.json`/`.js` files in `sw.js` PRECACHE_URLS. Updated the Mobile App Roadmap's M6 row (was "Pending", now "In progress — schema defined, lesson 43 migrated"). **New mandatory rule**: every lesson created from now on MUST author its content as `lesson-XX-*.json` first (see "New Content Procedure" step 3) — lessons 1–42 stay hardoded HTML and are migrated only opportunistically when substantially edited anyway, not as a speculative mass migration. `sw.js` CACHE_VERSION bumped to v42.
+- **2026-09-07 (bottom app-tab-bar — mobile app feel, MANDATORY going forward)** — User asked for the site to feel more like an installed mobile app. Added a fixed bottom tab bar (`.bottom-nav`, 4 tabs: 🏠 Início / 🃏 Leitner / 🔍 Explorar / ⚙️ Definições, active-tab highlighting via matching the current filename) to all 4 app-hub pages (`index.html`, `leitner.html`, `explore.html`, `settings.html`). Since these 4 pages are a separate, self-contained design system that does NOT link `shared.css`/`shared.js` (each has its own inline `:root` tokens), the `.bottom-nav` CSS was added both to `shared.css` (§16b, for future lesson-page reuse) AND copied into each hub page's own inline `<style>` block (they share the same token names, so the same CSS works verbatim in all 4); `markActiveBottomNav()` added to `shared.js` for future reuse, with an equivalent small inline script duplicated in each hub page today since they don't load `shared.js`. Hidden above 900px width — a bottom tab bar isn't a desktop pattern. Also added `viewport-fit=cover` to every page's viewport meta tag (all 47 HTML files) so `env(safe-area-inset-bottom, 0px)` correctly reserves space above the iPhone home-indicator area. Verified with headless jsdom runs against all 4 real hub-page files: nav renders with 4 items and the correct tab highlights `active` on each page, zero script errors. New mandatory rule documented in AGENT.md ("Mobile App Feel — Bottom Tab Bar"): any new hub-style page must carry the same bottom nav; lesson pages (`lesson-XX-*.html`) are NOT retrofitted yet (their `.lesson-nav-bar` prev/next stays as-is — a persistent fixed bar would compete with dense exercise UI) — revisit if wanted there too. No `sw.js` CACHE_VERSION bump needed for this pass alone since no new files were added, but bump it on the next content change per usual practice.
+
+- **2026-09-07 (scroll-to-top button + install-app banner — mobile app feel, MANDATORY going forward)** — Continuing the mobile-app-feel push: added (1) a floating scroll-to-top button (`.scroll-top-btn`, appears after ~400px scroll, smooth-scrolls to top on tap) and (2) a dismissible "Add to Home Screen" install banner (`.install-banner`, listens for `beforeinstallprompt` on Android/desktop Chrome/Edge, shows a one-time text hint on iOS Safari since it has no such event, remembers dismissal for 14 days via `localStorage['fb_install_dismissed_at']`, suppressed entirely when already running standalone). **Both are created entirely by JS — no HTML markup was added to any of the 47 pages.** `initScrollTopBtn()` and `initInstallBanner()` live in `shared.js` (auto-run for all lesson pages); the identical logic is duplicated into each of the 4 hub pages' inline `<script>` blocks since they don't load `shared.js` (same established duplication pattern as the bottom-nav script). CSS (`.scroll-top-btn`, `.install-banner`) added to `shared.css` §16c/§16d and duplicated into each hub page's inline `<style>`. Verified with headless jsdom: button visibility toggles correctly on scroll; full install-banner flow (event fires → banner shows → tap "Instalar" → `prompt()` called → dismissal persisted → banner removed) confirmed end-to-end via an isolated unit-test harness. `sw.js` CACHE_VERSION bumped v42→v43 (no new files added, but `shared.js`/`shared.css`/4 hub pages changed and need refreshing for existing installs). New mandatory rule documented in AGENT.md: any future shared-UI change to these two features must be mirrored into all 4 hub pages' inline blocks.
 
 ---
 
